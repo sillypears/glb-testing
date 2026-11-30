@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.glb binary linguist-generated=true
+*.bin binary
+*.png binary linguist-generated=true
+*.jpg binary linguist-generated=true
+*.ktx2 binary

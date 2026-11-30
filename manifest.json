@@ -1,10 +1,10 @@
 {
- "baseUrl": "https://USER.github.io/REPO",
+ "baseUrl": "https://sillypears.github.io/glb-testing",
  "characters": {
   "Absa": {
    "skin": "Default",
    "baseModel": "Absa/Default/SK_Abs_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Absa/Default/SK_Abs_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Absa/Default/SK_Abs_Default.glb",
    "moves": {
     "Abs_Bair": "Absa/Default/moves-lite/Abs_Bair.glb",
     "Abs_Bthrow": "Absa/Default/moves-lite/Abs_Bthrow.glb",
@@ -43,7 +43,7 @@
   "Clairen": {
    "skin": "Default",
    "baseModel": "Clairen/Default/SK_Cla_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Clairen/Default/SK_Cla_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Clairen/Default/SK_Cla_Default.glb",
    "moves": {
     "Cla_Bair": "Clairen/Default/moves-lite/Cla_Bair.glb",
     "Cla_Bthrow": "Clairen/Default/moves-lite/Cla_Bthrow.glb",
@@ -81,7 +81,7 @@
   "Etalus": {
    "skin": "Default",
    "baseModel": "Etalus/Default/SK_Eta_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Etalus/Default/SK_Eta_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Etalus/Default/SK_Eta_Default.glb",
    "moves": {
     "Eta_Bair": "Etalus/Default/moves-lite/Eta_Bair.glb",
     "Eta_Bthrow": "Etalus/Default/moves-lite/Eta_Bthrow.glb",
@@ -120,7 +120,7 @@
   "Fleet": {
    "skin": "Default",
    "baseModel": "Fleet/Default/SK_Fle_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Fleet/Default/SK_Fle_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Fleet/Default/SK_Fle_Default.glb",
    "moves": {
     "Fle_Bair": "Fleet/Default/moves-lite/Fle_Bair.glb",
     "Fle_Bthrow": "Fleet/Default/moves-lite/Fle_Bthrow.glb",
@@ -159,7 +159,7 @@
   "Forsburn": {
    "skin": "Default",
    "baseModel": "Forsburn/Default/SK_For_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Forsburn/Default/SK_For_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Forsburn/Default/SK_For_Default.glb",
    "moves": {
     "For_Bair": "Forsburn/Default/moves-lite/For_Bair.glb",
     "For_Bthrow": "Forsburn/Default/moves-lite/For_Bthrow.glb",
@@ -199,7 +199,7 @@
   "Galvan": {
    "skin": "Default",
    "baseModel": "Galvan/Default/SK_Gal_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Galvan/Default/SK_Gal_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Galvan/Default/SK_Gal_Default.glb",
    "moves": {
     "Gal_Bair": "Galvan/Default/moves-lite/Gal_Bair.glb",
     "Gal_Bthrow": "Galvan/Default/moves-lite/Gal_Bthrow.glb",
@@ -238,7 +238,7 @@
   "Gouie": {
    "skin": "Default",
    "baseModel": "Gouie/Default/SK_Gou_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Gouie/Default/SK_Gou_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Gouie/Default/SK_Gou_Default.glb",
    "moves": {
     "Big_Bthrow": "Gouie/Default/moves-lite/Big_Bthrow.glb",
     "Big_Dair": "Gouie/Default/moves-lite/Big_Dair.glb",
@@ -276,7 +276,7 @@
   "Kragg": {
    "skin": "Default",
    "baseModel": "Kragg/Default/SK_Kra_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Kragg/Default/SK_Kra_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Kragg/Default/SK_Kra_Default.glb",
    "moves": {
     "Kra_Bair": "Kragg/Default/moves-lite/Kra_Bair.glb",
     "Kra_Bthrow": "Kragg/Default/moves-lite/Kra_Bthrow.glb",
@@ -319,7 +319,7 @@
   "LaReina": {
    "skin": "Default",
    "baseModel": "LaReina/Default/SK_Lar_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/LaReina/Default/SK_Lar_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/LaReina/Default/SK_Lar_Default.glb",
    "moves": {
     "Lar_Bair": "LaReina/Default/moves-lite/Lar_Bair.glb",
     "Lar_Bthrow": "LaReina/Default/moves-lite/Lar_Bthrow.glb",
@@ -361,7 +361,7 @@
   "Loxodont": {
    "skin": "Default",
    "baseModel": "Loxodont/Default/SK_Lox_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Loxodont/Default/SK_Lox_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Loxodont/Default/SK_Lox_Default.glb",
    "moves": {
     "Lox_Bair": "Loxodont/Default/moves-lite/Lox_Bair.glb",
     "Lox_Bthrow": "Loxodont/Default/moves-lite/Lox_Bthrow.glb",
@@ -399,7 +399,7 @@
   "Maypul": {
    "skin": "Default",
    "baseModel": "Maypul/Default/SK_May_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Maypul/Default/SK_May_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Maypul/Default/SK_May_Default.glb",
    "moves": {
     "May_Bair": "Maypul/Default/moves-lite/May_Bair.glb",
     "May_Bthrow": "Maypul/Default/moves-lite/May_Bthrow.glb",
@@ -438,7 +438,7 @@
   "Olympia": {
    "skin": "Default",
    "baseModel": "Olympia/Default/SK_Oly_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Olympia/Default/SK_Oly_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Olympia/Default/SK_Oly_Default.glb",
    "moves": {
     "Oly_Bair": "Olympia/Default/moves-lite/Oly_Bair.glb",
     "Oly_Bthrow": "Olympia/Default/moves-lite/Oly_Bthrow.glb",
@@ -476,7 +476,7 @@
   "Orcane": {
    "skin": "Default",
    "baseModel": "Orcane/Default/SK_Orc_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Orcane/Default/SK_Orc_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Orcane/Default/SK_Orc_Default.glb",
    "moves": {
     "Orc_Bair": "Orcane/Default/moves-lite/Orc_Bair.glb",
     "Orc_Bthrow": "Orcane/Default/moves-lite/Orc_Bthrow.glb",
@@ -517,7 +517,7 @@
   "Ranno": {
    "skin": "Default",
    "baseModel": "Ranno/Default/SK_Ran_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Ranno/Default/SK_Ran_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Ranno/Default/SK_Ran_Default.glb",
    "moves": {
     "Ran_Bair": "Ranno/Default/moves-lite/Ran_Bair.glb",
     "Ran_Bthrow": "Ranno/Default/moves-lite/Ran_Bthrow.glb",
@@ -556,7 +556,7 @@
   "Slade": {
    "skin": "Default",
    "baseModel": "Slade/Default/SK_Sla_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Slade/Default/SK_Sla_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Slade/Default/SK_Sla_Default.glb",
    "moves": {
     "Sla_Bair": "Slade/Default/moves-lite/Sla_Bair.glb",
     "Sla_Bthrow": "Slade/Default/moves-lite/Sla_Bthrow.glb",
@@ -597,7 +597,7 @@
   "Wrastor": {
    "skin": "Default",
    "baseModel": "Wrastor/Default/SK_Wra_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Wrastor/Default/SK_Wra_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Wrastor/Default/SK_Wra_Default.glb",
    "moves": {
     "Wra_Bair": "Wrastor/Default/moves-lite/Wra_Bair.glb",
     "Wra_Bthrow": "Wrastor/Default/moves-lite/Wra_Bthrow.glb",
@@ -636,7 +636,7 @@
   "Zetterburn": {
    "skin": "Default",
    "baseModel": "Zetterburn/Default/SK_Zet_Default.glb",
-   "baseModelUrl": "https://USER.github.io/REPO/Zetterburn/Default/SK_Zet_Default.glb",
+   "baseModelUrl": "https://sillypears.github.io/glb-testing/Zetterburn/Default/SK_Zet_Default.glb",
    "moves": {
     "Zet_Bair": "Zetterburn/Default/moves-lite/Zet_Bair.glb",
     "Zet_Bthrow": "Zetterburn/Default/moves-lite/Zet_Bthrow.glb",
