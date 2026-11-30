@@ -1,0 +1,95 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Dtilt",
+ "animation": "AN_Zet_DTilt",
+ "fps": 60.0,
+ "animFrames": 55,
+ "frames": 36,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 5,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 8,
+   "length": 28,
+   "iasa": 19
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dtilt Scapula",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 5,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Dtilt Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Dtilt Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    -0.1,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 5,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

@@ -1,0 +1,140 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Fstrong",
+ "animation": "AN_Eta_FStrong",
+ "fps": 60.0,
+ "animFrames": 140,
+ "frames": 139,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 10,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 70,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 77,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 83,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 85,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 88,
+   "length": 51,
+   "iasa": 39
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 Back Top",
+   "bone": "Jaw_M",
+   "offset": [
+    0.0,
+    0.5,
+    0.25
+   ],
+   "radius": 0.35000000000000003,
+   "start": 77,
+   "end": 77,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Back",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 32
+   }
+  },
+  {
+   "name": "Hit 1 Back Bottom",
+   "bone": "Jaw_M",
+   "offset": [
+    0.0,
+    -0.1,
+    0.2
+   ],
+   "radius": 0.35000000000000003,
+   "start": 77,
+   "end": 77,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Back",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 32
+   }
+  },
+  {
+   "name": "Hit 1 Front",
+   "bone": "Jaw_M",
+   "offset": [
+    0.0,
+    0.2,
+    -0.15
+   ],
+   "radius": 0.7000000000000001,
+   "start": 77,
+   "end": 77,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Front",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Hit 2",
+   "bone": "Jaw_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 1.0,
+   "start": 85,
+   "end": 85,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 10,
+    "bkb": 7.0,
+    "kbs": 1.2,
+    "angle": 55
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

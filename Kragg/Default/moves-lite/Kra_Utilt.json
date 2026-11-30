@@ -1,0 +1,170 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Utilt",
+ "animation": "AN_Kra_UTilt",
+ "fps": 60.0,
+ "animFrames": 30,
+ "frames": 40,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 5,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 6,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 8,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 12,
+   "length": 28,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 Arm",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 5,
+   "end": 6,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 150
+   }
+  },
+  {
+   "name": "Hit 2 Bottom",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.1,
+    -0.25,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 8,
+   "end": 11,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.7,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Hit 2 BotMid",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 8,
+   "end": 11,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.7,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Hit 2 TopMid",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.5,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 11,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.7,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Hit 2 Top",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 8,
+   "end": 11,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.7,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Hit 2 Feet",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.1,
+    -1.2,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 8,
+   "end": 11,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.7,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

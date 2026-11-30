@@ -1,0 +1,104 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Nspecial",
+ "animation": "AN_Kra_NSpecial",
+ "fps": 60.0,
+ "animFrames": 159,
+ "frames": 160,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Rock Detection",
+   "start": 6,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 15,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 38,
+   "iasa": 28
+  },
+  {
+   "name": "Hit Player",
+   "start": 65,
+   "length": 29,
+   "iasa": 16
+  },
+  {
+   "name": "Rock Grab",
+   "start": 101,
+   "length": 13,
+   "iasa": 8
+  },
+  {
+   "name": "Rock Pull",
+   "start": 126,
+   "length": 27,
+   "iasa": -1
+  },
+  {
+   "name": "Rock Pull Recovery",
+   "start": 146,
+   "length": 14,
+   "iasa": 10
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Rock Detection",
+   "bone": "Root",
+   "offset": [
+    0.2,
+    1.0,
+    0.0
+   ],
+   "radius": 1.8,
+   "start": 6,
+   "end": 14,
+   "window": "Rock Detection",
+   "clamp": false,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Command Grab",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.7,
+    0.0
+   ],
+   "radius": 0.85,
+   "start": 15,
+   "end": 16,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

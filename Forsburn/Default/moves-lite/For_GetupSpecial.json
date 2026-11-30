@@ -1,0 +1,107 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_GetupSpecial",
+ "animation": "AN_For_GetupSpecial",
+ "fps": 60.0,
+ "animFrames": 96,
+ "frames": 96,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 23,
+   "iasa": -1
+  },
+  {
+   "name": "Startup 2",
+   "start": 23,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 28,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 33,
+   "length": 48,
+   "iasa": 40
+  },
+  {
+   "name": "Clone Recovery",
+   "start": 82,
+   "length": 14,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.6
+   ],
+   "radius": 0.45,
+   "start": 28,
+   "end": 32,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 8,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 28,
+   "end": 32,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 8,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 28,
+   "end": 32,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 8,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

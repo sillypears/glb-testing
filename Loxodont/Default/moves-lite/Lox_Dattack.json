@@ -1,0 +1,185 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Dattack",
+ "animation": "AN_Lox_Dash_Attack",
+ "fps": 60.0,
+ "animFrames": 50,
+ "frames": 50,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 15,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 32,
+   "iasa": 22
+  },
+  {
+   "name": "Active (Lava)",
+   "start": 15,
+   "length": 3,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Axe Mid",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.2
+   ],
+   "radius": 0.55,
+   "start": 15,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Axe Head Early",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 15,
+   "end": 16,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Axe Head Late",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.45,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Axe Mid",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.2
+   ],
+   "radius": 0.55,
+   "start": 15,
+   "end": 17,
+   "window": "Active (Lava)",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Axe Head Early",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 15,
+   "end": 16,
+   "window": "Active (Lava)",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Axe Head Late",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 17,
+   "end": 17,
+   "window": "Active (Lava)",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.45,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Lava",
+   "bone": "Root",
+   "offset": [
+    2.9,
+    1.1,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 16,
+   "end": 17,
+   "window": "Active (Lava)",
+   "clamp": false,
+   "hit": {
+    "name": "Lava",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.4,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

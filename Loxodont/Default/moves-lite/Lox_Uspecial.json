@@ -1,0 +1,239 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Uspecial",
+ "animation": "AN_Lox_USpecial",
+ "fps": 60.0,
+ "animFrames": 105,
+ "frames": 105,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 23,
+   "iasa": -1
+  },
+  {
+   "name": "Rising Active",
+   "start": 23,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 32,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Looping Falling Active",
+   "start": 46,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Active",
+   "start": 59,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Recovery",
+   "start": 61,
+   "length": 44,
+   "iasa": 32
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Rising Front",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 23,
+   "end": 31,
+   "window": "Rising Active",
+   "clamp": true,
+   "hit": {
+    "name": "Rising Front",
+    "damage": 4,
+    "bkb": 12.0,
+    "kbs": 0.0,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Rising Back",
+   "bone": "AxeHandle_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.4
+   ],
+   "radius": 0.75,
+   "start": 23,
+   "end": 31,
+   "window": "Rising Active",
+   "clamp": true,
+   "hit": {
+    "name": "Rising Back",
+    "damage": 4,
+    "bkb": 12.0,
+    "kbs": 0.0,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Falling Front Ground",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 46,
+   "end": 57,
+   "window": "Looping Falling Active",
+   "clamp": true,
+   "hit": {
+    "name": "Falling Ground",
+    "damage": 5,
+    "bkb": 6.5,
+    "kbs": 0.1,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Falling Back Ground",
+   "bone": "AxeHandle_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "radius": 0.8,
+   "start": 46,
+   "end": 57,
+   "window": "Looping Falling Active",
+   "clamp": true,
+   "hit": {
+    "name": "Falling Ground",
+    "damage": 5,
+    "bkb": 6.5,
+    "kbs": 0.1,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Falling Front",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 46,
+   "end": 57,
+   "window": "Looping Falling Active",
+   "clamp": true,
+   "hit": {
+    "name": "Falling",
+    "damage": 5,
+    "bkb": 10.0,
+    "kbs": 0.1,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Falling Back",
+   "bone": "AxeHandle_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "radius": 0.8,
+   "start": 46,
+   "end": 57,
+   "window": "Looping Falling Active",
+   "clamp": true,
+   "hit": {
+    "name": "Falling",
+    "damage": 5,
+    "bkb": 10.0,
+    "kbs": 0.1,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Landing Front",
+   "bone": "Root",
+   "offset": [
+    2.4,
+    0.7,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 59,
+   "end": 62,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.5,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Landing Center",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    0.7,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 59,
+   "end": 62,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.5,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Landing Back",
+   "bone": "Root",
+   "offset": [
+    -0.4,
+    0.7,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 59,
+   "end": 62,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.5,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

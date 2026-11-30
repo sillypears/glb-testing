@@ -1,0 +1,218 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Dstrong",
+ "animation": "AN_Eta_DStrong",
+ "fps": 60.0,
+ "animFrames": 130,
+ "frames": 130,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 8,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 68,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 74,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 76,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 78,
+   "length": 52,
+   "iasa": 40
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Wrist L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 74,
+   "end": 74,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Early Wrist R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 74,
+   "end": 74,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Early Elbow L",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 74,
+   "end": 74,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Early Elbow R",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 74,
+   "end": 74,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Hit 2 Sour",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.9,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 76,
+   "end": 76,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 4.0,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 2 Mid",
+   "bone": "Root",
+   "offset": [
+    -0.7,
+    0.65,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 76,
+   "end": 76,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Mid",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 2 Wrist L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 76,
+   "end": 76,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 7.0,
+    "kbs": 1.15,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 2 Wrist R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 76,
+   "end": 76,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 7.0,
+    "kbs": 1.15,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

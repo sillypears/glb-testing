@@ -1,0 +1,215 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Jab",
+ "animation": "AN_Oly_Jab",
+ "fps": 60.0,
+ "animFrames": 130,
+ "frames": 130,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 2,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 5,
+   "length": 18,
+   "iasa": 14
+  },
+  {
+   "name": "Startup 2",
+   "start": 40,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 44,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 47,
+   "length": 20,
+   "iasa": 16
+  },
+  {
+   "name": "Startup 3",
+   "start": 85,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 90,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3",
+   "start": 95,
+   "length": 35,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist 1",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 2,
+   "end": 2,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Shoulder 1",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 2,
+   "end": 2,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Elbow 2",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 44,
+   "end": 44,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Shoulder 2",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 44,
+   "end": 44,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Front 3",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 90,
+   "end": 90,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 3",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back 3",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 90,
+   "end": 90,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 3",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid 3",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 90,
+   "end": 90,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 3",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

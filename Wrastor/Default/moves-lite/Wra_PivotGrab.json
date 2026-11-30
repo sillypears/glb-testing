@@ -1,0 +1,74 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_PivotGrab",
+ "animation": "AN_Wra_Pivot_Grab",
+ "fps": 60.0,
+ "animFrames": 53,
+ "frames": 53,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 11,
+   "length": 42,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Front",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 10,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Back",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 10,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

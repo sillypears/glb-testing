@@ -1,0 +1,31 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Uspecial",
+ "animation": "AN_Big_USpecial",
+ "fps": 60.0,
+ "animFrames": 68,
+ "frames": 68,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 16,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 51,
+   "iasa": 38
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Gou_Default.glb"
+}

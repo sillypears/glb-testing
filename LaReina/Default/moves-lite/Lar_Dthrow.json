@@ -1,0 +1,53 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Dthrow",
+ "animation": "AN_Lar_DThrow",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 51,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 22,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 23,
+   "length": 28,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Slam",
+   "bone": "Root",
+   "offset": [
+    0.3,
+    0.4,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 22,
+   "end": 22,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Slam",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.4,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

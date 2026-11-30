@@ -1,0 +1,137 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Bair",
+ "animation": "AN_Wra_BAir",
+ "fps": 60.0,
+ "animFrames": 35,
+ "frames": 37,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 5,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 22,
+   "iasa": 19
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweet Ankle",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 5,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 6,
+    "bkb": 4.0,
+    "kbs": 0.9,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Sweet Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 6,
+    "bkb": 4.0,
+    "kbs": 0.9,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Front Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 5,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.65,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Sour Ankle",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.65,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Sour Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.65,
+    "angle": 55
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

@@ -1,0 +1,107 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Dspecial_Clone",
+ "animation": "AN_For_DSpecial",
+ "fps": 60.0,
+ "animFrames": 154,
+ "frames": 92,
+ "windows": [
+  {
+   "name": "Detonate Startup",
+   "start": 77,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Detonate Active",
+   "start": 87,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Detonate Startup",
+   "start": 77,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Detonate Active",
+   "start": 87,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 91,
+   "length": 1,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Normal",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.05,
+    0.0
+   ],
+   "radius": 1.4000000000000001,
+   "start": 87,
+   "end": 87,
+   "window": "Detonate Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.1,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Empowered Sweet",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.05,
+    0.0
+   ],
+   "radius": 1.2,
+   "start": 87,
+   "end": 87,
+   "window": "Empowered Detonate Active",
+   "clamp": false,
+   "hit": {
+    "name": "Empowered Sweet",
+    "damage": 12,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Empowered Sour",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.05,
+    0.0
+   ],
+   "radius": 2.0,
+   "start": 87,
+   "end": 87,
+   "window": "Empowered Detonate Active",
+   "clamp": false,
+   "hit": {
+    "name": "Empowered Sour",
+    "damage": 10,
+    "bkb": 5.5,
+    "kbs": 0.6,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

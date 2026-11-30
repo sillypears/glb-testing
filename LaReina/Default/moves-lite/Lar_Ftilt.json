@@ -1,0 +1,95 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Ftilt",
+ "animation": "AN_Lar_FTilt",
+ "fps": 60.0,
+ "animFrames": 41,
+ "frames": 41,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 11,
+   "length": 30,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Ftilt",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    -0.05,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Ftilt",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Ftilt",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

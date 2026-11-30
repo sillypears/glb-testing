@@ -1,0 +1,119 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Dspecial",
+ "animation": "AN_Eta_DSpecial",
+ "fps": 60.0,
+ "animFrames": 108,
+ "frames": 108,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Rising Active",
+   "start": 13,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Aerial Startup",
+   "start": 21,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Stalled",
+   "start": 30,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Falling Active",
+   "start": 46,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Active",
+   "start": 60,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 68,
+   "length": 40,
+   "iasa": 32
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Rising",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 13,
+   "end": 13,
+   "window": "Rising Active",
+   "clamp": false,
+   "hit": {
+    "name": "Rising",
+    "damage": 4,
+    "bkb": 9.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Falling",
+   "bone": "Root_M",
+   "offset": [
+    0.0,
+    -0.5,
+    0.0
+   ],
+   "radius": 1.0,
+   "start": 46,
+   "end": 46,
+   "window": "Falling Active",
+   "clamp": true,
+   "hit": {
+    "name": "Falling",
+    "damage": 12,
+    "bkb": 8.0,
+    "kbs": 1.1,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Landing",
+   "bone": "Root",
+   "offset": [
+    -1.7,
+    0.5,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 60,
+   "end": 60,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

@@ -1,0 +1,185 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Dthrow",
+ "animation": "AN_Sla_DThrow",
+ "fps": 60.0,
+ "animFrames": 90,
+ "frames": 90,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 19,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 19,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 20,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 28,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 29,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 37,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Between 3",
+   "start": 38,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 46,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Between 4",
+   "start": 47,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Active 5",
+   "start": 61,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 62,
+   "length": 28,
+   "iasa": 17
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Multihit",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 19,
+   "end": 19,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 28,
+   "end": 28,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 37,
+   "end": 37,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 46,
+   "end": 46,
+   "window": "Active 4",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Final",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 61,
+   "end": 61,
+   "window": "Active 5",
+   "clamp": true,
+   "hit": {
+    "name": "Final",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.38,
+    "angle": 72
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

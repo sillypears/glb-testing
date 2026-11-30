@@ -1,0 +1,67 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_NspecialAir",
+ "animation": "AN_Ran_NSpecialAir",
+ "fps": 60.0,
+ "animFrames": 157,
+ "frames": 157,
+ "windows": [
+  {
+   "name": "Charge Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Charging 1",
+   "start": 9,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Charging 2",
+   "start": 33,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Charging 3",
+   "start": 57,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Fully Charged",
+   "start": 81,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Startup",
+   "start": 106,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 108,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 115,
+   "length": 24,
+   "iasa": 16
+  },
+  {
+   "name": "Cancel",
+   "start": 151,
+   "length": 6,
+   "iasa": 6
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Ran_Default.glb"
+}

@@ -1,0 +1,95 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Bair",
+ "animation": "AN_Sla_BAir",
+ "fps": 60.0,
+ "animFrames": 42,
+ "frames": 42,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 5,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 9,
+   "length": 33,
+   "iasa": 17
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 5,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 3.75,
+    "kbs": 0.52,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Ankle",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 5,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 6,
+    "bkb": 3.75,
+    "kbs": 0.68,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Knee",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 5,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 3.75,
+    "kbs": 0.52,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

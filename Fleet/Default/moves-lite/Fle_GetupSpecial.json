@@ -1,0 +1,31 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_GetupSpecial",
+ "animation": "AN_Fle_GetupSpecial",
+ "fps": 60.0,
+ "animFrames": 68,
+ "frames": 68,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 22,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 23,
+   "length": 45,
+   "iasa": 37
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Fle_Default.glb"
+}

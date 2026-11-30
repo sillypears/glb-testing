@@ -1,0 +1,104 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_LedgeSpecial",
+ "animation": "AN_Sla_LedgeSpeical",
+ "fps": 60.0,
+ "animFrames": 356,
+ "frames": 360,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 20,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Casting Active",
+   "start": 24,
+   "length": 45,
+   "iasa": -1
+  },
+  {
+   "name": "Fishing",
+   "start": 80,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Hooked",
+   "start": 150,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Reeling In",
+   "start": 210,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 230,
+   "length": 55,
+   "iasa": 14
+  },
+  {
+   "name": "Recovery Fail",
+   "start": 300,
+   "length": 60,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Swing Tip",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 20,
+   "end": 20,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Swing",
+    "damage": 6,
+    "bkb": 9.5,
+    "kbs": 0.2,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Swing Base",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 20,
+   "end": 20,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Swing",
+    "damage": 6,
+    "bkb": 9.5,
+    "kbs": 0.2,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

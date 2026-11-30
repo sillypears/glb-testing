@@ -1,0 +1,31 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Intro",
+ "animation": "AN_Fle_Intro",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Ride",
+   "start": 0,
+   "length": 56,
+   "iasa": -1
+  },
+  {
+   "name": "Land",
+   "start": 56,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 76,
+   "length": 44,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Fle_Default.glb"
+}

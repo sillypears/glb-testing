@@ -1,0 +1,158 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Utilt",
+ "animation": "AN_Ran_UTilt",
+ "fps": 60.0,
+ "animFrames": 35,
+ "frames": 44,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 8,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 12,
+   "length": 32,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Ankle",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 8,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Utilt Early",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 92
+   }
+  },
+  {
+   "name": "Early Knee",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Utilt Early",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 92
+   }
+  },
+  {
+   "name": "Early Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Utilt Early",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 92
+   }
+  },
+  {
+   "name": "Late Ankle",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 10,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Utilt Late",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Late Knee",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 10,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Utilt Late",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Late Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 10,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Utilt Late",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 135
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

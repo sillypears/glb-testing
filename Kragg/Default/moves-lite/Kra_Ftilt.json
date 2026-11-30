@@ -1,0 +1,95 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Ftilt",
+ "animation": "AN_Kra_FTilt",
+ "fps": 60.0,
+ "animFrames": 40,
+ "frames": 40,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 11,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 14,
+   "length": 26,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.64,
+   "start": 11,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Ftilt KB",
+    "damage": 7,
+    "bkb": 6.25,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.3
+   ],
+   "radius": 0.55,
+   "start": 11,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Ftilt KB",
+    "damage": 7,
+    "bkb": 6.25,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 11,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Ftilt KB",
+    "damage": 7,
+    "bkb": 6.25,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

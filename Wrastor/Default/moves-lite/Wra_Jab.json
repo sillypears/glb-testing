@@ -1,0 +1,257 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Jab",
+ "animation": "AN_Wra_Jab",
+ "fps": 60.0,
+ "animFrames": 87,
+ "frames": 93,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 3,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 5,
+   "length": 21,
+   "iasa": 16
+  },
+  {
+   "name": "Startup 2",
+   "start": 30,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 34,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 36,
+   "length": 17,
+   "iasa": 17
+  },
+  {
+   "name": "Startup 3",
+   "start": 62,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 67,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3",
+   "start": 69,
+   "length": 24,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Jab 1 Front",
+   "bone": "MiddleFinger1_L",
+   "offset": [
+    0.2,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 3,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 1 Middle",
+   "bone": "Elbow_L",
+   "offset": [
+    0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 3,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 1 Back",
+   "bone": "Scapula_L",
+   "offset": [
+    0.2,
+    -0.35,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 3,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Front",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 34,
+   "end": 35,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Middle",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 34,
+   "end": 35,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Back",
+   "bone": "Hip_L",
+   "offset": [
+    -0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 34,
+   "end": 35,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 3 Top",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 67,
+   "end": 68,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 3",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Jab 3 Middle",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    -0.3,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 67,
+   "end": 68,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 3",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Jab 3 Bottom",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    -0.6,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 67,
+   "end": 68,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 3",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

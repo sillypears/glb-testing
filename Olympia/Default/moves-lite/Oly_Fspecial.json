@@ -1,0 +1,254 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Fspecial",
+ "animation": "AN_Oly_FSpecial",
+ "fps": 60.0,
+ "animFrames": 326,
+ "frames": 326,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Leap",
+   "start": 12,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 16,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Start",
+   "start": 31,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Grounded Recovery",
+   "start": 70,
+   "length": 25,
+   "iasa": 22
+  },
+  {
+   "name": "Aerial Recovery",
+   "start": 36,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 314,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Landing",
+   "start": 70,
+   "length": 25,
+   "iasa": 22
+  },
+  {
+   "name": "On Hit Startup",
+   "start": 100,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "On Hit Leap",
+   "start": 108,
+   "length": 36,
+   "iasa": -1
+  },
+  {
+   "name": "Air Slam",
+   "start": 200,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Air Slam Recovery",
+   "start": 203,
+   "length": 30,
+   "iasa": 12
+  },
+  {
+   "name": "Landing Active",
+   "start": 200,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Recovery",
+   "start": 203,
+   "length": 30,
+   "iasa": 16
+  },
+  {
+   "name": "Gem Hit Startup",
+   "start": 240,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Gem Hit Leap",
+   "start": 248,
+   "length": 40,
+   "iasa": -1
+  },
+  {
+   "name": "Gem Toss",
+   "start": 284,
+   "length": 28,
+   "iasa": 20
+  },
+  {
+   "name": "Gem Landing Active",
+   "start": 200,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Gem Landing Recovery",
+   "start": 202,
+   "length": 31,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Top",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.3,
+    0.25,
+    0.05
+   ],
+   "radius": 0.4,
+   "start": 16,
+   "end": 16,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Bottom",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.3,
+    -0.25,
+    -0.05
+   ],
+   "radius": 0.4,
+   "start": 16,
+   "end": 16,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Top Detect",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.3,
+    0.25,
+    0.05
+   ],
+   "radius": 0.4,
+   "start": 16,
+   "end": 16,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Bottom Detect",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.3,
+    -0.25,
+    -0.05
+   ],
+   "radius": 0.4,
+   "start": 16,
+   "end": 16,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Air Slam",
+   "bone": "Root",
+   "offset": [
+    -0.5,
+    0.5,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 200,
+   "end": 200,
+   "window": "Air Slam",
+   "clamp": false,
+   "hit": {
+    "name": "Slam",
+    "damage": 10,
+    "bkb": 4.875,
+    "kbs": 0.8,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Slam",
+   "bone": "Root",
+   "offset": [
+    -1.5,
+    0.5,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 200,
+   "end": 200,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Slam",
+    "damage": 10,
+    "bkb": 4.875,
+    "kbs": 0.8,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

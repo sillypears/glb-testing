@@ -1,0 +1,31 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Fthrow",
+ "animation": "AN_Ran_FThrow",
+ "fps": 60.0,
+ "animFrames": 54,
+ "frames": 54,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 23,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 23,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 24,
+   "length": 30,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Ran_Default.glb"
+}

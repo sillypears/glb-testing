@@ -1,0 +1,230 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Dair",
+ "animation": "AN_Ran_DAir",
+ "fps": 60.0,
+ "animFrames": 93,
+ "frames": 92,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 15,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Whiff Recovery",
+   "start": 30,
+   "length": 24,
+   "iasa": 15
+  },
+  {
+   "name": "Between 1",
+   "start": 56,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 62,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 64,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 70,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 72,
+   "length": 20,
+   "iasa": 10
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 Bottom",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 15,
+   "end": 17,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Hit 1 Top",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 17,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Hit 1 Bottom Late",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 18,
+   "end": 18,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Hit 1 Top Late",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 18,
+   "end": 18,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Hit 2 Bottom",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 62,
+   "end": 63,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Hit 2 Top",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 62,
+   "end": 63,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Hit 3 Bottom",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 70,
+   "end": 71,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Hit 3 Top",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 70,
+   "end": 71,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

@@ -1,0 +1,53 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_LedgeSpecial",
+ "animation": "AN_Big_LedgeSpecial",
+ "fps": 60.0,
+ "animFrames": 87,
+ "frames": 87,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 32,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 32,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 47,
+   "length": 40,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Lspecial",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 32,
+   "end": 32,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lspecial",
+    "damage": 8,
+    "bkb": 10.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

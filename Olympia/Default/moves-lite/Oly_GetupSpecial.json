@@ -1,0 +1,43 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_GetupSpecial",
+ "animation": "AN_Oly_GetupSpecial",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 126,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 18,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 78,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 83,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 85,
+   "length": 41,
+   "iasa": 33
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Oly_Default.glb"
+}

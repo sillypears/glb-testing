@@ -1,0 +1,95 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Dtilt",
+ "animation": "AN_For_DTilt",
+ "fps": 60.0,
+ "animFrames": 31,
+ "frames": 35,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 9,
+   "length": 26,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Body",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 4.8,
+    "kbs": 0.55,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Tip",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.6
+   ],
+   "radius": 0.45,
+   "start": 6,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 8,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 8,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

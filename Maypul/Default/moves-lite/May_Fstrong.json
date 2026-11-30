@@ -1,0 +1,86 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Fstrong",
+ "animation": "AN_May_FStrong",
+ "fps": 60.0,
+ "animFrames": 123,
+ "frames": 123,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 10,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 70,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 80,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 83,
+   "length": 40,
+   "iasa": 32
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Whip Close",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    1.25,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 80,
+   "end": 80,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 10,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Whip Far",
+   "bone": "Root",
+   "offset": [
+    2.3,
+    1.3,
+    0.0
+   ],
+   "radius": 0.85,
+   "start": 80,
+   "end": 80,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 11,
+    "bkb": 7.0,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

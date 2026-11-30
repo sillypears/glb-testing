@@ -1,0 +1,65 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Uspecial",
+ "animation": "AN_Eta_USpecial",
+ "fps": 60.0,
+ "animFrames": 117,
+ "frames": 116,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Charging",
+   "start": 10,
+   "length": 50,
+   "iasa": -1
+  },
+  {
+   "name": "Launch Startup",
+   "start": 60,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 62,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Launch",
+   "start": 64,
+   "length": 52,
+   "iasa": 32
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front",
+   "bone": "Root",
+   "offset": [
+    -0.7,
+    -0.3,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 62,
+   "end": 62,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Spike",
+    "damage": 8,
+    "bkb": 3.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

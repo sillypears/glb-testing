@@ -1,0 +1,74 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_LedgeAttack",
+ "animation": "AN_Oly_LedgeAttack",
+ "fps": 60.0,
+ "animFrames": 65,
+ "frames": 64,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 23,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 23,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 28,
+   "length": 36,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Foot",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 23,
+   "end": 23,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lattack",
+    "damage": 9,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 23,
+   "end": 23,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lattack",
+    "damage": 9,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

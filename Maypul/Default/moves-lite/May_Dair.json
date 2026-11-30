@@ -1,0 +1,31 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Dair",
+ "animation": "AN_May_DAir",
+ "fps": 60.0,
+ "animFrames": 48,
+ "frames": 48,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 30,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_May_Default.glb"
+}

@@ -1,0 +1,128 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Fstrong",
+ "animation": "AN_Oly_FStrong",
+ "fps": 60.0,
+ "animFrames": 125,
+ "frames": 125,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 15,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 75,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 82,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 89,
+   "length": 36,
+   "iasa": 29
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Front",
+   "bone": "Root",
+   "offset": [
+    1.55,
+    0.5,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 82,
+   "end": 84,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 15,
+    "bkb": 6.0,
+    "kbs": 1.2,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Early Back",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 82,
+   "end": 84,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 15,
+    "bkb": 6.0,
+    "kbs": 1.2,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Front",
+   "bone": "Root",
+   "offset": [
+    1.5,
+    0.5,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 85,
+   "end": 85,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 11,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Back",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 85,
+   "end": 85,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 11,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

@@ -1,0 +1,55 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Nspecial",
+ "animation": "AN_Sla_NSpecial",
+ "fps": 60.0,
+ "animFrames": 180,
+ "frames": 180,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Charge 1",
+   "start": 20,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Charge 2",
+   "start": 44,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Charge 3",
+   "start": 68,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Pull Item",
+   "start": 92,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 93,
+   "length": 27,
+   "iasa": 18
+  },
+  {
+   "name": "Fail",
+   "start": 150,
+   "length": 30,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Sla_Default.glb"
+}

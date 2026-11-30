@@ -1,0 +1,200 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Dair",
+ "animation": "AN_Cla_DAir",
+ "fps": 60.0,
+ "animFrames": 59,
+ "frames": 59,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 16,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 21,
+   "length": 38,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sour Early Body",
+   "bone": "Shoulder_L",
+   "offset": [
+    -0.15,
+    0.0,
+    -0.05
+   ],
+   "radius": 0.48,
+   "start": 16,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Early",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Sour Early Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.42,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Early",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Tipper Early",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.42,
+   "start": 16,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Tipper Early",
+    "damage": 12,
+    "bkb": 5.0,
+    "kbs": 0.6,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Tipper Early Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 16,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Tipper Early",
+    "damage": 12,
+    "bkb": 5.0,
+    "kbs": 0.6,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Sour Early Tip",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.15,
+    0.0,
+    0.0
+   ],
+   "radius": 0.33,
+   "start": 16,
+   "end": 16,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Early",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Sour Late Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 18,
+   "end": 18,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Late",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sour Late Body",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 18,
+   "end": 18,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Late",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tipper Late",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.42,
+   "start": 18,
+   "end": 18,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Tipper Late",
+    "damage": 12,
+    "bkb": 5.0,
+    "kbs": 0.6,
+    "angle": 290
+   }
+  }
+ ],
+ "baseModel": "SK_Cla_Default.glb"
+}

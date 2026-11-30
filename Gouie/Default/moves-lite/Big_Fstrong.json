@@ -1,0 +1,140 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Fstrong",
+ "animation": "AN_Big_FStrong",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 9,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 69,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 75,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 78,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 82,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 85,
+   "length": 35,
+   "iasa": 29
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    -0.3,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 75,
+   "end": 75,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Hit 1 Inner",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 75,
+   "end": 75,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Hit 2",
+   "bone": "Ankle_R",
+   "offset": [
+    -0.2,
+    0.3,
+    -0.2
+   ],
+   "radius": 0.7000000000000001,
+   "start": 82,
+   "end": 82,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 8,
+    "bkb": 6.5,
+    "kbs": 1.08,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 2 Inner",
+   "bone": "Ankle_R",
+   "offset": [
+    -0.2,
+    -0.2,
+    0.1
+   ],
+   "radius": 0.7000000000000001,
+   "start": 82,
+   "end": 82,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 8,
+    "bkb": 6.5,
+    "kbs": 1.08,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

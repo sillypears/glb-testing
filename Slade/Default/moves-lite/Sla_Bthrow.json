@@ -1,0 +1,53 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Bthrow",
+ "animation": "AN_Sla_BThrow",
+ "fps": 60.0,
+ "animFrames": 50,
+ "frames": 50,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 7,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 8,
+   "length": 42,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Trip",
+   "bone": "Root",
+   "offset": [
+    -0.3,
+    0.5,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Trip",
+    "damage": 3,
+    "bkb": 8.0,
+    "kbs": 0.25,
+    "angle": 63
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

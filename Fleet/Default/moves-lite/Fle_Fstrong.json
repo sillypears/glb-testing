@@ -1,0 +1,43 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Fstrong",
+ "animation": "AN_Fle_FStrong",
+ "fps": 60.0,
+ "animFrames": 125,
+ "frames": 124,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 18,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 78,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 82,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 83,
+   "length": 41,
+   "iasa": 32
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Fle_Default.glb"
+}

@@ -1,0 +1,95 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Dattack",
+ "animation": "AN_Ran_Dash_Attack",
+ "fps": 60.0,
+ "animFrames": 48,
+ "frames": 45,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 9,
+   "length": 36,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Shoulder",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.7,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Trail",
+   "bone": "Root",
+   "offset": [
+    -0.4,
+    0.6,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 4.5,
+    "kbs": 0.65,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 4.5,
+    "kbs": 0.65,
+    "angle": 55
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

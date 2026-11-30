@@ -1,0 +1,170 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_LedgeSpecial",
+ "animation": "AN_Cla_LedgeSpecial",
+ "fps": 60.0,
+ "animFrames": 96,
+ "frames": 110,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Jumping Startup",
+   "start": 20,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 32,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 37,
+   "length": 32,
+   "iasa": 32
+  },
+  {
+   "name": "Landing",
+   "start": 70,
+   "length": 40,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sour Sword Ground",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 32,
+   "end": 36,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Ground",
+    "damage": 4,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Sour Sword Air",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 32,
+   "end": 36,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Air",
+    "damage": 4,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Sour Body Ground",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 32,
+   "end": 36,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Ground",
+    "damage": 4,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Sour Body Air",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 32,
+   "end": 36,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Air",
+    "damage": 4,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tipper Ground",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 32,
+   "end": 36,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Ground",
+    "damage": 4,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tipper Air",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 32,
+   "end": 36,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Air",
+    "damage": 4,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Cla_Default.glb"
+}

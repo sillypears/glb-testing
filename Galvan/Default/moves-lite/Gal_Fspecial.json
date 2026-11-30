@@ -1,0 +1,362 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Fspecial",
+ "animation": "AN_Gal_FSpecial",
+ "fps": 60.0,
+ "animFrames": 147,
+ "frames": 139,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 24,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 27,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 30,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 33,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 5",
+   "start": 36,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 6",
+   "start": 39,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 42,
+   "length": 50,
+   "iasa": 32
+  },
+  {
+   "name": "Reinforced Active 1",
+   "start": 100,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Reinforced Active 2",
+   "start": 103,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Reinforced Active 3",
+   "start": 106,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Reinforced Active 4",
+   "start": 109,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Reinforced Active 5",
+   "start": 112,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Reinforced Active 6",
+   "start": 115,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Jump Cancel Squat",
+   "start": 120,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Jump Cancel",
+   "start": 124,
+   "length": 15,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Multihit Normal Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 24,
+   "end": 24,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Normal",
+    "damage": 2,
+    "bkb": 8.65,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Multihit Normal Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 27,
+   "end": 27,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Normal",
+    "damage": 2,
+    "bkb": 8.65,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Multihit Normal Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 30,
+   "end": 30,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Normal",
+    "damage": 2,
+    "bkb": 8.65,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Multihit Normal Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 33,
+   "end": 33,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Normal",
+    "damage": 2,
+    "bkb": 8.65,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Multihit Normal Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 36,
+   "end": 36,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Normal",
+    "damage": 2,
+    "bkb": 8.65,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Final Normal Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 39,
+   "end": 39,
+   "window": "Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Final Normal",
+    "damage": 4,
+    "bkb": 7.0,
+    "kbs": 0.55,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Multihit Reinforced Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 100,
+   "end": 100,
+   "window": "Reinforced Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Reinforced",
+    "damage": 2,
+    "bkb": 8.65,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Multihit Reinforced Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 103,
+   "end": 103,
+   "window": "Reinforced Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Reinforced",
+    "damage": 2,
+    "bkb": 8.65,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Multihit Reinforced Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 106,
+   "end": 106,
+   "window": "Reinforced Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Reinforced",
+    "damage": 2,
+    "bkb": 8.65,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Multihit Reinforced Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 109,
+   "end": 109,
+   "window": "Reinforced Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Reinforced",
+    "damage": 2,
+    "bkb": 8.65,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Multihit Reinforced Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 112,
+   "end": 112,
+   "window": "Reinforced Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Reinforced",
+    "damage": 2,
+    "bkb": 8.65,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Final Reinforced Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.86,
+    0.0
+   ],
+   "radius": 1.0,
+   "start": 115,
+   "end": 115,
+   "window": "Reinforced Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Final Reinforced",
+    "damage": 4,
+    "bkb": 7.0,
+    "kbs": 0.65,
+    "angle": 40
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

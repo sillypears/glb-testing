@@ -1,0 +1,191 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Ustrong",
+ "animation": "AN_May_UStrong",
+ "fps": 60.0,
+ "animFrames": 127,
+ "frames": 126,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 14,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 74,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 82,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 86,
+   "length": 40,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Leaf Mid Early",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 82,
+   "end": 82,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 11,
+    "bkb": 7.5,
+    "kbs": 1.1,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Leaf Base Early",
+   "bone": "Grab_M",
+   "offset": [
+    0.4,
+    1.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 82,
+   "end": 82,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 11,
+    "bkb": 7.5,
+    "kbs": 1.1,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Leaf Bottom",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 82,
+   "end": 82,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 11,
+    "bkb": 7.5,
+    "kbs": 1.1,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 82,
+   "end": 82,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 11,
+    "bkb": 7.5,
+    "kbs": 1.1,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Leaf Base Large",
+   "bone": "Grab_M",
+   "offset": [
+    0.15,
+    0.7,
+    0.0
+   ],
+   "radius": 1.0,
+   "start": 83,
+   "end": 83,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 10,
+    "bkb": 6.5,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Leaf Mid Late",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 83,
+   "end": 85,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 10,
+    "bkb": 6.5,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Leaf Base Late",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 84,
+   "end": 84,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 10,
+    "bkb": 6.5,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

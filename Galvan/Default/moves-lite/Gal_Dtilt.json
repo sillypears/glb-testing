@@ -1,0 +1,95 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Dtilt",
+ "animation": "AN_Gal_DTilt",
+ "fps": 60.0,
+ "animFrames": 38,
+ "frames": 38,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 11,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 14,
+   "length": 24,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Base",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 11,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 3.5,
+    "kbs": 0.55,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "Tail3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 11,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 3.5,
+    "kbs": 0.55,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Tip",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 11,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 4.5,
+    "kbs": 0.55,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

@@ -1,0 +1,80 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Dthrow",
+ "animation": "AN_Eta_DThrow",
+ "fps": 60.0,
+ "animFrames": 73,
+ "frames": 77,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 38,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 38,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Armored Active",
+   "start": 38,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 39,
+   "length": 38,
+   "iasa": 34
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Slam",
+   "bone": "Root",
+   "offset": [
+    1.3,
+    0.5,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 38,
+   "end": 38,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Slam",
+    "damage": 6,
+    "bkb": 7.5,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Armored Slam",
+   "bone": "Root",
+   "offset": [
+    1.3,
+    0.5,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 38,
+   "end": 38,
+   "window": "Armored Active",
+   "clamp": false,
+   "hit": {
+    "name": "Armored Slam",
+    "damage": 10,
+    "bkb": 8.5,
+    "kbs": 0.75,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

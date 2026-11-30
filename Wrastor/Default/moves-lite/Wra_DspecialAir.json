@@ -1,0 +1,173 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_DspecialAir",
+ "animation": "AN_Wra_DSpecialAir",
+ "fps": 60.0,
+ "animFrames": 169,
+ "frames": 169,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 16,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 34,
+   "length": 21,
+   "iasa": 15
+  },
+  {
+   "name": "Landing Active",
+   "start": 56,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Recovery",
+   "start": 57,
+   "length": 29,
+   "iasa": 25
+  },
+  {
+   "name": "Whiff Landing",
+   "start": 87,
+   "length": 10,
+   "iasa": 10
+  },
+  {
+   "name": "Throw",
+   "start": 98,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Recovery",
+   "start": 118,
+   "length": 15,
+   "iasa": 12
+  },
+  {
+   "name": "Shield Bounce",
+   "start": 134,
+   "length": 35,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 16,
+   "end": 33,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Object",
+    "damage": 14,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 300
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 16,
+   "end": 33,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Object",
+    "damage": 14,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 300
+   }
+  },
+  {
+   "name": "Landing Center",
+   "bone": "Root",
+   "offset": [
+    0.3,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 56,
+   "end": 56,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Landing Front",
+   "bone": "Root",
+   "offset": [
+    1.3,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 56,
+   "end": 56,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Landing Back",
+   "bone": "Root",
+   "offset": [
+    -0.7,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 56,
+   "end": 56,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

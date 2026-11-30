@@ -1,0 +1,242 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Fstrong",
+ "animation": "AN_Lar_FStrong",
+ "fps": 60.0,
+ "animFrames": 315,
+ "frames": 286,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 14,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 74,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 76,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 78,
+   "length": 40,
+   "iasa": 32
+  },
+  {
+   "name": "Hit Startup F",
+   "start": 120,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Leap F",
+   "start": 130,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Fall F",
+   "start": 140,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active F",
+   "start": 160,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery F",
+   "start": 161,
+   "length": 30,
+   "iasa": 12
+  },
+  {
+   "name": "Recovery F Special",
+   "start": 161,
+   "length": 45,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Startup B",
+   "start": 200,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Leap B",
+   "start": 210,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Fall B",
+   "start": 220,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active B",
+   "start": 240,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery B",
+   "start": 241,
+   "length": 30,
+   "iasa": 12
+  },
+  {
+   "name": "Recovery B Special",
+   "start": 241,
+   "length": 45,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Front",
+   "bone": "Head_M",
+   "offset": [
+    0.7,
+    -0.25,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 76,
+   "end": 76,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hitgrab KB",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Grab Back",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    -0.25,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 76,
+   "end": 76,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hitgrab KB",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hitgrab Front",
+   "bone": "Head_M",
+   "offset": [
+    0.7,
+    -0.25,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 76,
+   "end": 76,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hitgrab KB",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hitgrab Back",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    -0.25,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 76,
+   "end": 76,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hitgrab KB",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Slam F",
+   "bone": "Root",
+   "offset": [
+    -0.6,
+    0.35,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 160,
+   "end": 160,
+   "window": "Active F",
+   "clamp": false,
+   "hit": {
+    "name": "Slam",
+    "damage": 13,
+    "bkb": 7.5,
+    "kbs": 1.1,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Slam B",
+   "bone": "Root",
+   "offset": [
+    -1.1,
+    0.35,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 240,
+   "end": 240,
+   "window": "Active B",
+   "clamp": false,
+   "hit": {
+    "name": "Slam",
+    "damage": 13,
+    "bkb": 7.5,
+    "kbs": 1.1,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

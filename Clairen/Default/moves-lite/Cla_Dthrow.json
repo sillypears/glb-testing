@@ -1,0 +1,74 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Dthrow",
+ "animation": "AN_Cla_DThrow",
+ "fps": 60.0,
+ "animFrames": 55,
+ "frames": 55,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 16,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 37,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tipper",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 16,
+   "end": 17,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Tipper",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.45,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Sour",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 16,
+   "end": 17,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.45,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Cla_Default.glb"
+}

@@ -1,0 +1,53 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Dthrow",
+ "animation": "AN_Orc_DThrow",
+ "fps": 60.0,
+ "animFrames": 40,
+ "frames": 41,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 12,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 13,
+   "length": 28,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dthrow",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.65,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dthrow",
+    "damage": 5,
+    "bkb": 8.0,
+    "kbs": 0.2,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

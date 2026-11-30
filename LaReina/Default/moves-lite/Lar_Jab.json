@@ -1,0 +1,194 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Jab",
+ "animation": "AN_Lar_Jab",
+ "fps": 60.0,
+ "animFrames": 110,
+ "frames": 110,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 5,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 7,
+   "length": 30,
+   "iasa": 20
+  },
+  {
+   "name": "Startup 2",
+   "start": 40,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 44,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 46,
+   "length": 24,
+   "iasa": 15
+  },
+  {
+   "name": "Startup 3",
+   "start": 80,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 84,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3",
+   "start": 86,
+   "length": 24,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Jab 1 Front",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    1.1,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Jab 1 Back",
+   "bone": "Root",
+   "offset": [
+    0.75,
+    0.85,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multijab Front",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    1.1,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 44,
+   "end": 44,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multijab",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Multijab Back",
+   "bone": "Root",
+   "offset": [
+    0.75,
+    0.85,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 44,
+   "end": 44,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multijab",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Multijab Front",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    1.1,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 84,
+   "end": 84,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multijab",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Multijab Back",
+   "bone": "Root",
+   "offset": [
+    0.75,
+    0.85,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 84,
+   "end": 84,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multijab",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

@@ -1,0 +1,413 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_UspecialAir",
+ "animation": "AN_Sla_USpecialAir",
+ "fps": 60.0,
+ "animFrames": 178,
+ "frames": 175,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 9,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 14,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 16,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 21,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 24,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Between 3",
+   "start": 30,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 34,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Between 4",
+   "start": 40,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 5",
+   "start": 45,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 50,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall Start",
+   "start": 70,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 85,
+   "length": 25,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 120,
+   "length": 55,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip 1",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Outer",
+    "damage": 2,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 95
+   }
+  },
+  {
+   "name": "Arm 1",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Inner High",
+    "damage": 2,
+    "bkb": 5.5,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base 1",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.7000000000000001,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Inner Low",
+    "damage": 2,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Tip 2",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 16,
+   "end": 16,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2 Outer",
+    "damage": 2,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 95
+   }
+  },
+  {
+   "name": "Arm 2",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 16,
+   "end": 16,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2 Inner High",
+    "damage": 2,
+    "bkb": 5.5,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base 2",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.7000000000000001,
+   "start": 16,
+   "end": 16,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2 Inner Low",
+    "damage": 2,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Tip 3",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 24,
+   "end": 24,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3 Outer",
+    "damage": 2,
+    "bkb": 7.5,
+    "kbs": 0.0,
+    "angle": 95
+   }
+  },
+  {
+   "name": "Arm 3",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 24,
+   "end": 24,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3 Inner High",
+    "damage": 2,
+    "bkb": 4.5,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base 3",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.7000000000000001,
+   "start": 24,
+   "end": 24,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3 Inner Low",
+    "damage": 2,
+    "bkb": 7.5,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Tip 4",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 34,
+   "end": 34,
+   "window": "Active 4",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4 Outer",
+    "damage": 2,
+    "bkb": 5.5,
+    "kbs": 0.0,
+    "angle": 95
+   }
+  },
+  {
+   "name": "Arm 4",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 34,
+   "end": 34,
+   "window": "Active 4",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4 Inner High",
+    "damage": 2,
+    "bkb": 4.25,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base 4",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.7000000000000001,
+   "start": 34,
+   "end": 34,
+   "window": "Active 4",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4 Inner Low",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Tip 5",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.05
+   ],
+   "radius": 0.65,
+   "start": 45,
+   "end": 45,
+   "window": "Active 5",
+   "clamp": true,
+   "hit": {
+    "name": "Final",
+    "damage": 4,
+    "bkb": 6.5,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arm 5",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 45,
+   "end": 45,
+   "window": "Active 5",
+   "clamp": true,
+   "hit": {
+    "name": "Final",
+    "damage": 4,
+    "bkb": 6.5,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base 5",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.7000000000000001,
+   "start": 45,
+   "end": 45,
+   "window": "Active 5",
+   "clamp": true,
+   "hit": {
+    "name": "Final",
+    "damage": 4,
+    "bkb": 6.5,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

@@ -1,0 +1,86 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Ustrong",
+ "animation": "AN_Big_UStrong",
+ "fps": 60.0,
+ "animFrames": 112,
+ "frames": 112,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 5,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 65,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 69,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 72,
+   "length": 40,
+   "iasa": 33
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Clap Top",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    2.55,
+    0.0
+   ],
+   "radius": 1.1,
+   "start": 69,
+   "end": 69,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Clap",
+    "damage": 13,
+    "bkb": 7.0,
+    "kbs": 1.1,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Clap Bottom",
+   "bone": "Root",
+   "offset": [
+    0.1,
+    1.4,
+    0.0
+   ],
+   "radius": 0.9500000000000001,
+   "start": 69,
+   "end": 69,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Clap",
+    "damage": 13,
+    "bkb": 7.0,
+    "kbs": 1.1,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

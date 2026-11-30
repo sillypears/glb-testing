@@ -1,0 +1,416 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_GetupSpecial",
+ "animation": "AN_Wra_GetupSpecial",
+ "fps": 60.0,
+ "animFrames": 147,
+ "frames": 147,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 23,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 23,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 27,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active Final 1",
+   "start": 31,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 35,
+   "length": 39,
+   "iasa": 32
+  },
+  {
+   "name": "Active 3",
+   "start": 75,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 79,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 5",
+   "start": 83,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 6",
+   "start": 87,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active Final 2",
+   "start": 91,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 95,
+   "length": 52,
+   "iasa": 38
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Multihit Thin",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.96,
+    0.0
+   ],
+   "radius": 0.96,
+   "start": 23,
+   "end": 26,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Multihit Thin",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.96,
+    0.0
+   ],
+   "radius": 0.96,
+   "start": 27,
+   "end": 30,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Final Hit Thin",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.96,
+    0.0
+   ],
+   "radius": 0.96,
+   "start": 31,
+   "end": 34,
+   "window": "Active Final 1",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit Front Med",
+   "bone": "Root",
+   "offset": [
+    0.85,
+    1.47,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 75,
+   "end": 78,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Multihit Back Med",
+   "bone": "Root",
+   "offset": [
+    -0.85,
+    1.47,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 75,
+   "end": 78,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Multihit Front Med",
+   "bone": "Root",
+   "offset": [
+    0.85,
+    1.47,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 79,
+   "end": 82,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Multihit Back Med",
+   "bone": "Root",
+   "offset": [
+    -0.85,
+    1.47,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 79,
+   "end": 82,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Multihit Front Wide",
+   "bone": "Root",
+   "offset": [
+    1.25,
+    1.47,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 83,
+   "end": 86,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Multihit Back Wide",
+   "bone": "Root",
+   "offset": [
+    -1.25,
+    1.47,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 83,
+   "end": 86,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Multihit Center Wide",
+   "bone": "Root",
+   "offset": [
+    0.85,
+    0.45,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 83,
+   "end": 83,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Multihit Front Wide",
+   "bone": "Root",
+   "offset": [
+    1.25,
+    1.47,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 87,
+   "end": 90,
+   "window": "Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Multihit Back Wide",
+   "bone": "Root",
+   "offset": [
+    -1.25,
+    1.47,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 87,
+   "end": 90,
+   "window": "Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Multihit Center Wide",
+   "bone": "Root",
+   "offset": [
+    0.85,
+    0.45,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 87,
+   "end": 87,
+   "window": "Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Final Hit Front Wide",
+   "bone": "Root",
+   "offset": [
+    1.25,
+    1.47,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 91,
+   "end": 94,
+   "window": "Active Final 2",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Final Hit Back Wide",
+   "bone": "Root",
+   "offset": [
+    -1.25,
+    1.47,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 91,
+   "end": 94,
+   "window": "Active Final 2",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Final Hit Center Wide",
+   "bone": "Root",
+   "offset": [
+    0.85,
+    0.45,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 91,
+   "end": 91,
+   "window": "Active Final 2",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

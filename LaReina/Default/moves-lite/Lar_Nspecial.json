@@ -1,0 +1,104 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Nspecial",
+ "animation": "AN_Lar_NSpecial",
+ "fps": 60.0,
+ "animFrames": 180,
+ "frames": 180,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 24,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 27,
+   "length": 24,
+   "iasa": 16
+  },
+  {
+   "name": "Recall Startup",
+   "start": 60,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Recall Loop",
+   "start": 69,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Recall Recovery",
+   "start": 86,
+   "length": 24,
+   "iasa": 14
+  },
+  {
+   "name": "Chair Grab",
+   "start": 116,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Cooldown",
+   "start": 140,
+   "length": 40,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweet",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 24,
+   "end": 25,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Sour",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 26,
+   "end": 26,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.42,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

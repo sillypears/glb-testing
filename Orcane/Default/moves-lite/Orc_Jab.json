@@ -1,0 +1,194 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Jab",
+ "animation": "AN_Orc_Jab",
+ "fps": 60.0,
+ "animFrames": 98,
+ "frames": 97,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 3,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 5,
+   "length": 22,
+   "iasa": 16
+  },
+  {
+   "name": "Startup 2",
+   "start": 29,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 33,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 36,
+   "length": 27,
+   "iasa": 18
+  },
+  {
+   "name": "Startup 3",
+   "start": 64,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 69,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3",
+   "start": 72,
+   "length": 25,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Jab 1 Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 3,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 1 Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 3,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 33,
+   "end": 34,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 33,
+   "end": 34,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 3 Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 69,
+   "end": 71,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Jab Final",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 3 Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 69,
+   "end": 71,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Jab Final",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

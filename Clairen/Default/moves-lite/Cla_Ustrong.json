@@ -1,0 +1,128 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Ustrong",
+ "animation": "AN_Cla_UStrong",
+ "fps": 60.0,
+ "animFrames": 112,
+ "frames": 114,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 9,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 69,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 71,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 74,
+   "length": 40,
+   "iasa": 33
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sour Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 71,
+   "end": 73,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.85,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Sour Body",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 71,
+   "end": 73,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.85,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Sour Base",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    -0.25,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 71,
+   "end": 73,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Super Sour",
+    "damage": 7,
+    "bkb": 8.0,
+    "kbs": 0.5,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Tipper",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 71,
+   "end": 73,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Tipper",
+    "damage": 13,
+    "bkb": 8.5,
+    "kbs": 1.1,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Cla_Default.glb"
+}

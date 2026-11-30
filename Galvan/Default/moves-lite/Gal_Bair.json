@@ -1,0 +1,158 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Bair",
+ "animation": "AN_Gal_BAir",
+ "fps": 60.0,
+ "animFrames": 41,
+ "frames": 40,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 20,
+   "length": 20,
+   "iasa": 13
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Ankle Early",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early Sweet",
+    "damage": 8,
+    "bkb": 5.0,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hip Early",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early Sour",
+    "damage": 6,
+    "bkb": 3.0,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Reverse Early",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early Sour",
+    "damage": 6,
+    "bkb": 3.0,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Ankle Late",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late Sweet",
+    "damage": 6,
+    "bkb": 3.5,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hip Late",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late Sour",
+    "damage": 4,
+    "bkb": 2.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Reverse Late",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 8,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late Sour",
+    "damage": 4,
+    "bkb": 2.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

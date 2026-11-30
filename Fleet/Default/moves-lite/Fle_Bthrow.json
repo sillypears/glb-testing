@@ -1,0 +1,43 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Bthrow",
+ "animation": "AN_Fle_BThrow",
+ "fps": 60.0,
+ "animFrames": 56,
+ "frames": 56,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Release",
+   "start": 8,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Drawing Bow",
+   "start": 9,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 14,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 41,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Fle_Default.glb"
+}

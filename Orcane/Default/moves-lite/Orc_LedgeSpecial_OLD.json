@@ -1,0 +1,31 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_LedgeSpecial_OLD",
+ "animation": "AN_Orc_LedgeSpecial",
+ "fps": 60.0,
+ "animFrames": 124,
+ "frames": 75,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 30,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 50,
+   "length": 25,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Orc_Default.glb"
+}

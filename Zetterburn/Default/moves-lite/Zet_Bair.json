@@ -1,0 +1,116 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Bair",
+ "animation": "AN_Zet_BAir",
+ "fps": 60.0,
+ "animFrames": 32,
+ "frames": 34,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 12,
+   "length": 22,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tail Center",
+   "bone": "Tail2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Tail Base",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Tail Tip",
+   "bone": "Tail5_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Tipper",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arc Coverage",
+   "bone": "Root",
+   "offset": [
+    -0.7,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 10,
+   "end": 10,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Tipper",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

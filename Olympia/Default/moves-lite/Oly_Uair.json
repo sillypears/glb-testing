@@ -1,0 +1,158 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Uair",
+ "animation": "AN_Oly_UAir",
+ "fps": 60.0,
+ "animFrames": 38,
+ "frames": 38,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 14,
+   "length": 24,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Foot",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.5,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Early Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.5,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Mid Foot",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 7,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Mid",
+    "damage": 6,
+    "bkb": 6.5,
+    "kbs": 0.6,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Mid Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 7,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Mid",
+    "damage": 6,
+    "bkb": 6.5,
+    "kbs": 0.6,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Late Foot",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 12,
+   "end": 13,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 4.0,
+    "kbs": 0.425,
+    "angle": 300
+   }
+  },
+  {
+   "name": "Late Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 12,
+   "end": 13,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 4.0,
+    "kbs": 0.425,
+    "angle": 300
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

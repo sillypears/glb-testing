@@ -1,0 +1,74 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_LedgeAttack",
+ "animation": "AN_Abs_LedgeAttack",
+ "fps": 60.0,
+ "animFrames": 83,
+ "frames": 82,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 26,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 26,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 31,
+   "length": 51,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 26,
+   "end": 26,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 26,
+   "end": 26,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Abs_Default.glb"
+}

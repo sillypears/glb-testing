@@ -1,0 +1,116 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_LedgeAttack",
+ "animation": "AN_Fle_LedgeAttack",
+ "fps": 60.0,
+ "animFrames": 77,
+ "frames": 77,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 28,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 28,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 31,
+   "length": 46,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front Bow",
+   "bone": "BowLimb2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 28,
+   "end": 30,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back Bow",
+   "bone": "BowLimb3_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 28,
+   "end": 30,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Inner",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 28,
+   "end": 30,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Coverage",
+   "bone": "Root",
+   "offset": [
+    -0.25,
+    0.5,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 28,
+   "end": 28,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

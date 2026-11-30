@@ -1,0 +1,95 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_GetupAttack",
+ "animation": "AN_Zet_Getup_Attack",
+ "fps": 60.0,
+ "animFrames": 56,
+ "frames": 55,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 15,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 22,
+   "length": 33,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Gattack Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 15,
+   "end": 21,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gattack Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 15,
+   "end": 21,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gattack Scapula",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.2,
+   "start": 15,
+   "end": 21,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

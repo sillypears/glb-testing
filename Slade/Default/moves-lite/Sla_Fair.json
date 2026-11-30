@@ -1,0 +1,170 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Fair",
+ "animation": "AN_Sla_FAir",
+ "fps": 60.0,
+ "animFrames": 66,
+ "frames": 66,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 13,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 16,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 27,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 31,
+   "length": 35,
+   "iasa": 19
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip 1",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.25
+   ],
+   "radius": 0.4,
+   "start": 13,
+   "end": 13,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base 1",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 13,
+   "end": 13,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arm 1",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 13,
+   "end": 13,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip 2",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.25
+   ],
+   "radius": 0.4,
+   "start": 27,
+   "end": 27,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.4,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Base 2",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 27,
+   "end": 27,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.4,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Arm 2",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 27,
+   "end": 27,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.4,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

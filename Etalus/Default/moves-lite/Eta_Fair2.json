@@ -1,0 +1,101 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Fair2",
+ "animation": "AN_Eta_FAir",
+ "fps": 60.0,
+ "animFrames": 92,
+ "frames": 92,
+ "windows": [
+  {
+   "name": "Placeholder to avoid autocancels",
+   "start": 0,
+   "length": 0,
+   "iasa": -1
+  },
+  {
+   "name": "Punch Startup",
+   "start": 50,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 58,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 62,
+   "length": 30,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 58,
+   "end": 58,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 10,
+    "bkb": 5.5,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Fist",
+   "bone": "Palm_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 58,
+   "end": 58,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 13,
+    "bkb": 5.5,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 58,
+   "end": 58,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 13,
+    "bkb": 5.5,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

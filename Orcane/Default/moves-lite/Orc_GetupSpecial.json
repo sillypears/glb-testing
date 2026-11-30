@@ -1,0 +1,149 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_GetupSpecial",
+ "animation": "AN_Orc_GetupSpecial",
+ "fps": 60.0,
+ "animFrames": 160,
+ "frames": 160,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 25,
+   "iasa": -1
+  },
+  {
+   "name": "Puddle Jump Startup",
+   "start": 25,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 30,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 40,
+   "length": 70,
+   "iasa": 60
+  },
+  {
+   "name": "Landing Recovery",
+   "start": 120,
+   "length": 40,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 30,
+   "end": 39,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 8,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Spine3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 30,
+   "end": 39,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 8,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tail 1",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 30,
+   "end": 39,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 8,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tail 2",
+   "bone": "Tail3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 30,
+   "end": 39,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 8,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tail 3",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 33,
+   "end": 33,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 8,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

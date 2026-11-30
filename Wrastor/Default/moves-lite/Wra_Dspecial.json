@@ -1,0 +1,83 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Dspecial",
+ "animation": "AN_Wra_DSpecial",
+ "fps": 60.0,
+ "animFrames": 177,
+ "frames": 177,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 16,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 34,
+   "length": 41,
+   "iasa": 33
+  },
+  {
+   "name": "Recovery (Air)",
+   "start": 69,
+   "length": 19,
+   "iasa": 15
+  },
+  {
+   "name": "Throw",
+   "start": 90,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Recovery",
+   "start": 110,
+   "length": 15,
+   "iasa": 12
+  },
+  {
+   "name": "Throw Recovery (Air)",
+   "start": 126,
+   "length": 15,
+   "iasa": 12
+  },
+  {
+   "name": "Shield Bounce",
+   "start": 142,
+   "length": 35,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 16,
+   "end": 33,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Object",
+    "damage": 14,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

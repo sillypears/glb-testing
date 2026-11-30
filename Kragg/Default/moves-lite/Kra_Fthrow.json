@@ -1,0 +1,53 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Fthrow",
+ "animation": "AN_Kra_FThrow",
+ "fps": 60.0,
+ "animFrames": 41,
+ "frames": 41,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 13,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 14,
+   "length": 27,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Chest",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.525,
+    "angle": 40
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

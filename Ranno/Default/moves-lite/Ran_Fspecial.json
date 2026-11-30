@@ -1,0 +1,103 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Fspecial",
+ "animation": "AN_Ran_FSpecial",
+ "fps": 60.0,
+ "animFrames": 355,
+ "frames": 354,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active (Ground)",
+   "start": 116,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Tongue Whiff (Ground)",
+   "start": 136,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Sling (Ground)",
+   "start": 100,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active (Air)",
+   "start": 20,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Tongue Whiff (Air)",
+   "start": 40,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Sling (Air)",
+   "start": 200,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Sling Recovery",
+   "start": 216,
+   "length": 24,
+   "iasa": 8
+  },
+  {
+   "name": "Sling Jump",
+   "start": 250,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Player (Ground)",
+   "start": 270,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Player (Air)",
+   "start": 290,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Consume",
+   "start": 305,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Consume Recovery",
+   "start": 329,
+   "length": 25,
+   "iasa": 9
+  },
+  {
+   "name": "Recovery (Ground)",
+   "start": 146,
+   "length": 42,
+   "iasa": 32
+  },
+  {
+   "name": "Recovery (Air)",
+   "start": 50,
+   "length": 54,
+   "iasa": 40
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Ran_Default.glb"
+}

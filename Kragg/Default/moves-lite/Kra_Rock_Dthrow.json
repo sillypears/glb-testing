@@ -1,0 +1,25 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Rock_Dthrow",
+ "animation": "AN_Kra_Rock_Throw_Down",
+ "fps": 60.0,
+ "animFrames": 26,
+ "frames": 26,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 6,
+   "length": 20,
+   "iasa": 12
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Kra_Default.glb"
+}

@@ -1,0 +1,145 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Nspecial",
+ "animation": "AN_Cla_NSpecial",
+ "fps": 60.0,
+ "animFrames": 571,
+ "frames": 571,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Charging Loop",
+   "start": 8,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Strafe Forward",
+   "start": 39,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Strafe Stop Forward",
+   "start": 100,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Strafe Backward",
+   "start": 109,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Strafe Stop Backward",
+   "start": 170,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Release",
+   "start": 179,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 183,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 185,
+   "length": 34,
+   "iasa": 26
+  },
+  {
+   "name": "Charged Recovery",
+   "start": 185,
+   "length": 57,
+   "iasa": 38
+  },
+  {
+   "name": "Release Upward",
+   "start": 229,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active Upward",
+   "start": 233,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Upward",
+   "start": 235,
+   "length": 34,
+   "iasa": 26
+  },
+  {
+   "name": "Charged Recovery Upward",
+   "start": 235,
+   "length": 57,
+   "iasa": 38
+  },
+  {
+   "name": "Release Downward",
+   "start": 279,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active Downward",
+   "start": 283,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Downward",
+   "start": 285,
+   "length": 34,
+   "iasa": 26
+  },
+  {
+   "name": "Charged Recovery Downward",
+   "start": 285,
+   "length": 57,
+   "iasa": 38
+  },
+  {
+   "name": "Fully Charged Release",
+   "start": 329,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Fully Charged Active",
+   "start": 359,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Fully Charged Whiff Recovery",
+   "start": 361,
+   "length": 100,
+   "iasa": 90
+  },
+  {
+   "name": "Fully Charged Hit Recovery",
+   "start": 471,
+   "length": 100,
+   "iasa": 90
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Cla_Default.glb"
+}

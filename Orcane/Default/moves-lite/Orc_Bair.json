@@ -1,0 +1,149 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Bair",
+ "animation": "AN_Orc_BAir",
+ "fps": 60.0,
+ "animFrames": 37,
+ "frames": 41,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 8,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 11,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 12,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 14,
+   "length": 27,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sour Tip",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sour Mid",
+   "bone": "Tail4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sour Base",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sweetspot",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    -0.45
+   ],
+   "radius": 0.25,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 8,
+    "bkb": 7.5,
+    "kbs": 0.95,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sweetspot 2",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    -0.45
+   ],
+   "radius": 0.25,
+   "start": 12,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 8,
+    "bkb": 7.5,
+    "kbs": 0.95,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

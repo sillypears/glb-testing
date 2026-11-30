@@ -1,0 +1,197 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Uspecial",
+ "animation": "AN_Wra_USpecial",
+ "fps": 60.0,
+ "animFrames": 69,
+ "frames": 75,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 4,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 5,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 13,
+   "length": 25,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 32,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 45,
+   "length": 30,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweetspot",
+   "bone": "Root",
+   "offset": [
+    0.55,
+    0.6,
+    -0.6
+   ],
+   "radius": 0.15,
+   "start": 4,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 14,
+    "bkb": 6.5,
+    "kbs": 1.2,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Sour Early Tip",
+   "bone": "MiddleFinger1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.7000000000000001,
+   "start": 5,
+   "end": 8,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Early",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.35,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Sour Early Mid",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 8,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Early",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.35,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Sour Early Base",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 5,
+   "end": 8,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Early",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.35,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Sour Late Tip",
+   "bone": "MiddleFinger1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.7000000000000001,
+   "start": 9,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Late",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.35,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Sour Late Mid",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Late",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.35,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Sour Late Base",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 9,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sour Late",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.35,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

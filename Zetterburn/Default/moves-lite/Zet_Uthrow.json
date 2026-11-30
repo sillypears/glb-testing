@@ -1,0 +1,95 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Uthrow",
+ "animation": "AN_Zet_UThrow",
+ "fps": 60.0,
+ "animFrames": 48,
+ "frames": 48,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 13,
+   "length": 35,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Uthrow Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.36,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 4,
+    "bkb": 10.0,
+    "kbs": 0.35,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Uthrow Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 4,
+    "bkb": 10.0,
+    "kbs": 0.35,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Uthrow Scapula",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 4,
+    "bkb": 10.0,
+    "kbs": 0.35,
+    "angle": 85
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

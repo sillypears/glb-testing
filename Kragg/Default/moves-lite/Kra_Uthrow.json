@@ -1,0 +1,92 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Uthrow",
+ "animation": "AN_Kra_UThrow",
+ "fps": 60.0,
+ "animFrames": 87,
+ "frames": 87,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Rising",
+   "start": 16,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Falling",
+   "start": 32,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 48,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 49,
+   "length": 38,
+   "iasa": 30
+  },
+  {
+   "name": "Aerial Recovery",
+   "start": 49,
+   "length": 25,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Slam Front",
+   "bone": "Root",
+   "offset": [
+    0.8,
+    0.7,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 48,
+   "end": 48,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 5,
+    "bkb": 10.0,
+    "kbs": 0.35,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Slam Back",
+   "bone": "Root",
+   "offset": [
+    -0.4,
+    0.7,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 48,
+   "end": 48,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 5,
+    "bkb": 10.0,
+    "kbs": 0.35,
+    "angle": 85
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

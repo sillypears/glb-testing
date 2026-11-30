@@ -1,0 +1,74 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_GetupAttack",
+ "animation": "AN_Abs_GetupAttack",
+ "fps": 60.0,
+ "animFrames": 70,
+ "frames": 70,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 19,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 19,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 35,
+   "length": 35,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Center",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.6,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 19,
+   "end": 19,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Bottom",
+   "bone": "Root",
+   "offset": [
+    -0.65,
+    0.5,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 19,
+   "end": 19,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Abs_Default.glb"
+}

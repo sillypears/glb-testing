@@ -1,0 +1,31 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Bthrow",
+ "animation": "AN_Eta_BThrow",
+ "fps": 60.0,
+ "animFrames": 56,
+ "frames": 56,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 18,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 37,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Eta_Default.glb"
+}

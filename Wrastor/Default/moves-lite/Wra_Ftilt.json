@@ -1,0 +1,245 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Ftilt",
+ "animation": "AN_Wra_FTilt",
+ "fps": 60.0,
+ "animFrames": 47,
+ "frames": 49,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 9,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 11,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 13,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 15,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 17,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 30,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.2,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 9,
+   "end": 10,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Back",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Hit 1 Hand",
+   "bone": "MiddleFinger1_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.55,
+   "start": 9,
+   "end": 10,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Front",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Hit 1 Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 10,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Front",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Hit 2 Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.2,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 14,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Back",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Hit 2 Hand",
+   "bone": "MiddleFinger1_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 14,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Front",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Hit 2 Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 13,
+   "end": 14,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Front",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Hit 3 Hand",
+   "bone": "MiddleFinger1_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.6,
+   "start": 17,
+   "end": 18,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 5.5,
+    "kbs": 0.8,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Hit 3 Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.45,
+   "start": 17,
+   "end": 18,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 5.5,
+    "kbs": 0.8,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Hit 3 Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.2,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 17,
+   "end": 18,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 5.5,
+    "kbs": 0.8,
+    "angle": 75
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

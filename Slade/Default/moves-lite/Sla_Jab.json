@@ -1,0 +1,569 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Jab",
+ "animation": "AN_Sla_Jab",
+ "fps": 60.0,
+ "animFrames": 212,
+ "frames": 211,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 5,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 8,
+   "length": 21,
+   "iasa": 15
+  },
+  {
+   "name": "Startup 2",
+   "start": 50,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 54,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 57,
+   "length": 24,
+   "iasa": 17
+  },
+  {
+   "name": "Rapid Start",
+   "start": 100,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Startup 1",
+   "start": 102,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 1",
+   "start": 112,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Startup 2",
+   "start": 114,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 2",
+   "start": 124,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Startup 3",
+   "start": 126,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 3",
+   "start": 136,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Startup 4",
+   "start": 138,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 4",
+   "start": 148,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Startup 5",
+   "start": 150,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 5",
+   "start": 160,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Startup 6",
+   "start": 162,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Recovery",
+   "start": 175,
+   "length": 36,
+   "iasa": 14
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Base 1",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip 1",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arm 1",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base 2",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 54,
+   "end": 54,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.25,
+    "kbs": 0.15,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Tip 2",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 54,
+   "end": 54,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.25,
+    "kbs": 0.15,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Arm 2",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 54,
+   "end": 54,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.25,
+    "kbs": 0.15,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Base Rapid",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 112,
+   "end": 112,
+   "window": "Rapid Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip Rapid",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 112,
+   "end": 112,
+   "window": "Rapid Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Arm Rapid",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 112,
+   "end": 112,
+   "window": "Rapid Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base Rapid",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 124,
+   "end": 124,
+   "window": "Rapid Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip Rapid",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 124,
+   "end": 124,
+   "window": "Rapid Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Arm Rapid",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 124,
+   "end": 124,
+   "window": "Rapid Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base Rapid",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 136,
+   "end": 136,
+   "window": "Rapid Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip Rapid",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 136,
+   "end": 136,
+   "window": "Rapid Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Arm Rapid",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 136,
+   "end": 136,
+   "window": "Rapid Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base Rapid",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 148,
+   "end": 148,
+   "window": "Rapid Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip Rapid",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 148,
+   "end": 148,
+   "window": "Rapid Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Arm Rapid",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 148,
+   "end": 148,
+   "window": "Rapid Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base Rapid",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 160,
+   "end": 160,
+   "window": "Rapid Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip Rapid",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 160,
+   "end": 160,
+   "window": "Rapid Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Arm Rapid",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 160,
+   "end": 160,
+   "window": "Rapid Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 2.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

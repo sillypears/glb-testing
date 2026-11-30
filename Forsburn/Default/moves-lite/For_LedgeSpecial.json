@@ -1,0 +1,197 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_LedgeSpecial",
+ "animation": "AN_For_LedgeSpecial",
+ "fps": 60.0,
+ "animFrames": 245,
+ "frames": 245,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Leap",
+   "start": 7,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Startup",
+   "start": 20,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Recovery",
+   "start": 40,
+   "length": 45,
+   "iasa": 45
+  },
+  {
+   "name": "Throw Landing",
+   "start": 85,
+   "length": 26,
+   "iasa": 20
+  },
+  {
+   "name": "Thrown Startup",
+   "start": 126,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Thrown Active",
+   "start": 146,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Active",
+   "start": 161,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 164,
+   "length": 32,
+   "iasa": 25
+  },
+  {
+   "name": "Throw Recovery Clone",
+   "start": 220,
+   "length": 25,
+   "iasa": -1
+  },
+  {
+   "name": "Thrown Active Clone",
+   "start": 146,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Explosion",
+   "start": 211,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Explosion Recovery",
+   "start": 214,
+   "length": 14,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Travel",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.85,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 146,
+   "end": 159,
+   "window": "Thrown Active",
+   "clamp": false,
+   "hit": {
+    "name": "Travel",
+    "damage": 4,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 320
+   }
+  },
+  {
+   "name": "Landing Dagger",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 161,
+   "end": 163,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 5,
+    "bkb": 10.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Landing Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 161,
+   "end": 163,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 5,
+    "bkb": 10.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Travel",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.85,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 146,
+   "end": 159,
+   "window": "Thrown Active Clone",
+   "clamp": false,
+   "hit": {
+    "name": "Travel",
+    "damage": 4,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 320
+   }
+  },
+  {
+   "name": "Explosion",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 1.4000000000000001,
+   "start": 211,
+   "end": 211,
+   "window": "Explosion",
+   "clamp": false,
+   "hit": {
+    "name": "Explosion",
+    "damage": 8,
+    "bkb": 10.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

@@ -1,0 +1,113 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Fthrow",
+ "animation": "AN_Lox_FThrow",
+ "fps": 60.0,
+ "animFrames": 99,
+ "frames": 98,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Release",
+   "start": 10,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Charging Up",
+   "start": 11,
+   "length": 40,
+   "iasa": -1
+  },
+  {
+   "name": "Swing Start",
+   "start": 50,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 53,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 58,
+   "length": 40,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Axe Inner",
+   "bone": "Root",
+   "offset": [
+    0.65,
+    1.55,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 53,
+   "end": 62,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Axe Head",
+   "bone": "Root",
+   "offset": [
+    2.8,
+    1.35,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 53,
+   "end": 62,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 8,
+    "bkb": 9.0,
+    "kbs": 0.7,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Axe Mid",
+   "bone": "Root",
+   "offset": [
+    1.6,
+    1.45,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 53,
+   "end": 62,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

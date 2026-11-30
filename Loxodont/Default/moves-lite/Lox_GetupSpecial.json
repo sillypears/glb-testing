@@ -1,0 +1,128 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_GetupSpecial",
+ "animation": "AN_Lox_GetupSpecial",
+ "fps": 60.0,
+ "animFrames": 126,
+ "frames": 126,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 20,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 25,
+   "length": 41,
+   "iasa": 25
+  },
+  {
+   "name": "Failed Active",
+   "start": 75,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Failed Recovery",
+   "start": 76,
+   "length": 50,
+   "iasa": 39
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Bottom Front",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "radius": 1.2,
+   "start": 20,
+   "end": 24,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Explosion",
+    "damage": 12,
+    "bkb": 10.0,
+    "kbs": 0.4,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Bottom Back",
+   "bone": "Root",
+   "offset": [
+    -1.0,
+    1.0,
+    0.0
+   ],
+   "radius": 1.2,
+   "start": 20,
+   "end": 24,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Explosion",
+    "damage": 12,
+    "bkb": 10.0,
+    "kbs": 0.4,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Top",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    2.9,
+    0.0
+   ],
+   "radius": 1.2,
+   "start": 20,
+   "end": 24,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Explosion",
+    "damage": 12,
+    "bkb": 10.0,
+    "kbs": 0.4,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Flub",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.9,
+    0.0
+   ],
+   "radius": 1.0,
+   "start": 75,
+   "end": 75,
+   "window": "Failed Active",
+   "clamp": false,
+   "hit": {
+    "name": "Flub",
+    "damage": 3,
+    "bkb": 6.0,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

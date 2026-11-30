@@ -1,0 +1,236 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Jab",
+ "animation": "AN_Zet_Jab",
+ "fps": 60.0,
+ "animFrames": 141,
+ "frames": 137,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 3,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 5,
+   "length": 23,
+   "iasa": 14
+  },
+  {
+   "name": "Startup 2",
+   "start": 50,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 53,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 55,
+   "length": 30,
+   "iasa": 16
+  },
+  {
+   "name": "Startup 3",
+   "start": 100,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 106,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3",
+   "start": 107,
+   "length": 30,
+   "iasa": 17
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Jab 1 Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.3,
+   "start": 3,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 1 Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 3,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 1 Scapula",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 3,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 53,
+   "end": 54,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Jab 2 Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.3,
+   "start": 53,
+   "end": 54,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Jab 2 Scapula",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 53,
+   "end": 54,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Jab 3 Front",
+   "bone": "Head_M",
+   "offset": [
+    0.1,
+    0.1,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 106,
+   "end": 107,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Jab Final",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Jab 3 Back",
+   "bone": "Spine2_M",
+   "offset": [
+    -0.08,
+    0.36,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 106,
+   "end": 107,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Jab Final",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 55
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

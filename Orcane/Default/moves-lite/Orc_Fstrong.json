@@ -1,0 +1,98 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Fstrong",
+ "animation": "AN_Orc_FStrong",
+ "fps": 60.0,
+ "animFrames": 190,
+ "frames": 189,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 6,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 66,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 73,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 77,
+   "length": 46,
+   "iasa": 30
+  },
+  {
+   "name": "Empowered Active",
+   "start": 130,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Recovery",
+   "start": 134,
+   "length": 55,
+   "iasa": 34
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Normal",
+   "bone": "Root",
+   "offset": [
+    1.8,
+    0.5,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 73,
+   "end": 76,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal",
+    "damage": 9,
+    "bkb": 7.0,
+    "kbs": 0.95,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Puddle",
+   "bone": "Root",
+   "offset": [
+    3.6,
+    0.5,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 130,
+   "end": 133,
+   "window": "Empowered Active",
+   "clamp": false,
+   "hit": {
+    "name": "Puddle",
+    "damage": 14,
+    "bkb": 7.0,
+    "kbs": 0.95,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

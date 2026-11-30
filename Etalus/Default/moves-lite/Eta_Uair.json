@@ -1,0 +1,71 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Uair",
+ "animation": "AN_Eta_UAir",
+ "fps": 60.0,
+ "animFrames": 95,
+ "frames": 95,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 8,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 12,
+   "length": 33,
+   "iasa": 24
+  },
+  {
+   "name": "Throw Startup",
+   "start": 50,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Active",
+   "start": 72,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Recovery",
+   "start": 73,
+   "length": 22,
+   "iasa": 10
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Top",
+   "bone": "Wrist_R",
+   "offset": [
+    0.15,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 8,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Object",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

@@ -1,0 +1,95 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_LedgeSpecial",
+ "animation": "AN_Lox_LedgeSpecial",
+ "fps": 60.0,
+ "animFrames": 97,
+ "frames": 97,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 30,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 42,
+   "length": 55,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Axe Head",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 30,
+   "end": 41,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lspecial",
+    "damage": 9,
+    "bkb": 10.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Axe Mid",
+   "bone": "AxeHandle_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 30,
+   "end": 41,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lspecial",
+    "damage": 9,
+    "bkb": 10.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Axe Inner",
+   "bone": "AxeHandleLower3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 30,
+   "end": 41,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lspecial",
+    "damage": 9,
+    "bkb": 10.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

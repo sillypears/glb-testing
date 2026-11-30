@@ -1,0 +1,53 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Dthrow",
+ "animation": "AN_Gal_DThrow",
+ "fps": 60.0,
+ "animFrames": 49,
+ "frames": 49,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 16,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 32,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Foot",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 16,
+   "end": 16,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dthrow",
+    "damage": 5,
+    "bkb": 9.0,
+    "kbs": 0.15,
+    "angle": 35
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

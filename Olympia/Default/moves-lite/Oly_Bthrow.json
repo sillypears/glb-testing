@@ -1,0 +1,53 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Bthrow",
+ "animation": "AN_Oly_BThrow",
+ "fps": 60.0,
+ "animFrames": 45,
+ "frames": 46,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 15,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 30,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Slam",
+   "bone": "Root",
+   "offset": [
+    -0.8,
+    0.4,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bthrow",
+    "damage": 5,
+    "bkb": 8.25,
+    "kbs": 0.4,
+    "angle": 120
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

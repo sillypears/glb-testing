@@ -1,0 +1,113 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Uthrow",
+ "animation": "AN_Big_UThrow",
+ "fps": 60.0,
+ "animFrames": 77,
+ "frames": 76,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Rising",
+   "start": 5,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Stalled",
+   "start": 15,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Falling",
+   "start": 35,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 45,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 46,
+   "length": 30,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Fall Self",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.5,
+    0.0
+   ],
+   "radius": 1.0,
+   "start": 35,
+   "end": 35,
+   "window": "Falling",
+   "clamp": false,
+   "hit": {
+    "name": "Fall",
+    "damage": 4,
+    "bkb": 10.0,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Fall Opponent",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.5,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 35,
+   "end": 35,
+   "window": "Falling",
+   "clamp": false,
+   "hit": {
+    "name": "Fall",
+    "damage": 4,
+    "bkb": 10.0,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Slam",
+   "bone": "Root",
+   "offset": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 45,
+   "end": 45,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Slam",
+    "damage": 4,
+    "bkb": 11.2,
+    "kbs": 0.82,
+    "angle": 85
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

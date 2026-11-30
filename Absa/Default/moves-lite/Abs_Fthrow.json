@@ -1,0 +1,53 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_Fthrow",
+ "animation": "AN_Abs_FThrow",
+ "fps": 60.0,
+ "animFrames": 75,
+ "frames": 74,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 25,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 25,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 26,
+   "length": 48,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 25,
+   "end": 25,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 4,
+    "bkb": 10.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Abs_Default.glb"
+}

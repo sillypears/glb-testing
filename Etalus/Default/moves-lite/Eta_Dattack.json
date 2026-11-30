@@ -1,0 +1,176 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Dattack",
+ "animation": "AN_Eta_Dash_Attack",
+ "fps": 60.0,
+ "animFrames": 84,
+ "frames": 84,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 8,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop",
+   "start": 11,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 23,
+   "length": 27,
+   "iasa": 18
+  },
+  {
+   "name": "Jump Cancel Squat",
+   "start": 60,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Jump Cancel",
+   "start": 64,
+   "length": 20,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Front",
+   "bone": "Neck_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Early Back",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Projectile Killer",
+   "bone": "Neck_M",
+   "offset": [
+    0.75,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Proj Killer",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Front",
+   "bone": "Neck_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 11,
+   "end": 11,
+   "window": "Active Loop",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.4,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Back",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 11,
+   "end": 11,
+   "window": "Active Loop",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.4,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Projectile Killer",
+   "bone": "Neck_M",
+   "offset": [
+    0.75,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 11,
+   "end": 11,
+   "window": "Active Loop",
+   "clamp": false,
+   "hit": {
+    "name": "Proj Killer",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

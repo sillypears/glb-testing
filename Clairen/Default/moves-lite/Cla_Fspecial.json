@@ -1,0 +1,73 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Fspecial",
+ "animation": "AN_Cla_FSpecial",
+ "fps": 60.0,
+ "animFrames": 122,
+ "frames": 122,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Movement",
+   "start": 14,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Movement Startup",
+   "start": 20,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 23,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Stalled Recovery",
+   "start": 26,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Grounded Recovery",
+   "start": 39,
+   "length": 37,
+   "iasa": 30
+  },
+  {
+   "name": "Aerial Recovery",
+   "start": 37,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 72,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 89,
+   "length": 30,
+   "iasa": 24
+  },
+  {
+   "name": "On-Hit Recovery",
+   "start": 108,
+   "length": 14,
+   "iasa": 11
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Cla_Default.glb"
+}

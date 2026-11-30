@@ -1,0 +1,116 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Fspecial",
+ "animation": "AN_Lox_FSpecial",
+ "fps": 60.0,
+ "animFrames": 237,
+ "frames": 236,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 16,
+   "length": 21,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Start",
+   "start": 37,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Grounded Recovery",
+   "start": 47,
+   "length": 38,
+   "iasa": 28
+  },
+  {
+   "name": "Looping Special Fall",
+   "start": 95,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 112,
+   "length": 47,
+   "iasa": 30
+  },
+  {
+   "name": "Grabbed Opponent",
+   "start": 162,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Slam Active",
+   "start": 192,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Slam Recovery",
+   "start": 193,
+   "length": 43,
+   "iasa": 16
+  },
+  {
+   "name": "Slam Recovery (Air)",
+   "start": 193,
+   "length": 33,
+   "iasa": 10
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 16,
+   "end": 36,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Tusk",
+   "bone": "Tusk4_L",
+   "offset": [
+    -0.7,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 16,
+   "end": 36,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

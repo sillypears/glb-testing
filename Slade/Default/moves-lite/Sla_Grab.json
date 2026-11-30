@@ -1,0 +1,86 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Grab",
+ "animation": "AN_Sla_Grab",
+ "fps": 60.0,
+ "animFrames": 152,
+ "frames": 152,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 8,
+   "length": 32,
+   "iasa": 26
+  },
+  {
+   "name": "Hold",
+   "start": 50,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Release",
+   "start": 120,
+   "length": 32,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Front",
+   "bone": "Wrist_R",
+   "offset": [
+    -0.15,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Back",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

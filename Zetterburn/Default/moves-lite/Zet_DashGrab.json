@@ -1,0 +1,95 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_DashGrab",
+ "animation": "AN_Zet_Dash_Grab",
+ "fps": 60.0,
+ "animFrames": 54,
+ "frames": 53,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 11,
+   "length": 42,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Front",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.08
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 10,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Mid",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.3
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 10,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Back",
+   "bone": "Scapula_R",
+   "offset": [
+    -0.3,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 9,
+   "end": 10,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

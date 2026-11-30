@@ -1,0 +1,98 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Fthrow",
+ "animation": "AN_Orc_FThrow",
+ "fps": 60.0,
+ "animFrames": 180,
+ "frames": 179,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Toss",
+   "start": 10,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 26,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 30,
+   "length": 48,
+   "iasa": 23
+  },
+  {
+   "name": "Empowered Toss",
+   "start": 100,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Active",
+   "start": 120,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Recovery",
+   "start": 124,
+   "length": 55,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Normal",
+   "bone": "Root",
+   "offset": [
+    1.148,
+    1.548,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 26,
+   "end": 29,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal",
+    "damage": 7,
+    "bkb": 9.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Empowered",
+   "bone": "Root",
+   "offset": [
+    1.996,
+    2.396,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 120,
+   "end": 123,
+   "window": "Empowered Active",
+   "clamp": false,
+   "hit": {
+    "name": "Empowered",
+    "damage": 12,
+    "bkb": 10.0,
+    "kbs": 0.75,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

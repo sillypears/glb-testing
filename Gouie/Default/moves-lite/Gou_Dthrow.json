@@ -1,0 +1,53 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Gou_Dthrow",
+ "animation": "AN_Gou_DThrow",
+ "fps": 60.0,
+ "animFrames": 45,
+ "frames": 45,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 19,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 19,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 20,
+   "length": 25,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dthrow",
+   "bone": "Root",
+   "offset": [
+    0.8,
+    0.8,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 19,
+   "end": 20,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dthrow",
+    "damage": 3,
+    "bkb": 6.5,
+    "kbs": 0.3,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

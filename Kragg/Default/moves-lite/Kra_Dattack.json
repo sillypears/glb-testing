@@ -1,0 +1,116 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Dattack",
+ "animation": "AN_Kra_Dash_Attack",
+ "fps": 60.0,
+ "animFrames": 46,
+ "frames": 48,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 7,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 33,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Front",
+   "bone": "Horn2_M",
+   "offset": [
+    0.0,
+    -0.05,
+    -0.3
+   ],
+   "radius": 0.5,
+   "start": 7,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dattack KB",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Early Back",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 7,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dattack KB",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Front",
+   "bone": "Horn2_M",
+   "offset": [
+    0.0,
+    -0.05,
+    -0.3
+   ],
+   "radius": 0.45,
+   "start": 9,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dattack KB",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Back",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dattack KB",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

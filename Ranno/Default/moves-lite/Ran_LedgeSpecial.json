@@ -1,0 +1,74 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_LedgeSpecial",
+ "animation": "AN_Ran_Ledge_Special",
+ "fps": 60.0,
+ "animFrames": 73,
+ "frames": 73,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 30,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 33,
+   "length": 40,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front",
+   "bone": "Root",
+   "offset": [
+    0.4,
+    0.65,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 30,
+   "end": 32,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Front",
+    "damage": 5,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Root",
+   "offset": [
+    -0.55,
+    0.65,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 30,
+   "end": 30,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Back",
+    "damage": 5,
+    "bkb": 12.0,
+    "kbs": 0.0,
+    "angle": 140
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

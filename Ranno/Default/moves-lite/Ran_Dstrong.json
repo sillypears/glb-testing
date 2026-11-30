@@ -1,0 +1,149 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Dstrong",
+ "animation": "AN_Ran_DStrong",
+ "fps": 60.0,
+ "animFrames": 124,
+ "frames": 126,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 8,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 68,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 71,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 76,
+   "length": 50,
+   "iasa": 38
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Middle Sourspot",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 71,
+   "end": 75,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Front Sourspot",
+   "bone": "Knee_L",
+   "offset": [
+    -0.2,
+    0.2,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 71,
+   "end": 75,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Back Sourspot",
+   "bone": "Knee_R",
+   "offset": [
+    0.2,
+    0.2,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 71,
+   "end": 75,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Front Sweetspot",
+   "bone": "Ankle_L",
+   "offset": [
+    0.1,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 71,
+   "end": 75,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 11,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Back Sweetspot",
+   "bone": "Ankle_R",
+   "offset": [
+    -0.1,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 71,
+   "end": 75,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 11,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 30
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

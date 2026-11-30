@@ -1,0 +1,134 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Nspecial",
+ "animation": "AN_Oly_NSpecial",
+ "fps": 60.0,
+ "animFrames": 200,
+ "frames": 200,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 8,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 9,
+   "length": 24,
+   "iasa": 19
+  },
+  {
+   "name": "Stop Projectile",
+   "start": 100,
+   "length": 20,
+   "iasa": 16
+  },
+  {
+   "name": "Pop Startup",
+   "start": 40,
+   "length": 27,
+   "iasa": -1
+  },
+  {
+   "name": "Pop Active",
+   "start": 67,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Pop Recovery",
+   "start": 69,
+   "length": 24,
+   "iasa": 18
+  },
+  {
+   "name": "Dash Startup",
+   "start": 130,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Dash Active",
+   "start": 134,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Crystal",
+   "start": 144,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Gem Dash Whiff",
+   "start": 144,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Dash Recovery",
+   "start": 147,
+   "length": 30,
+   "iasa": 5
+  },
+  {
+   "name": "Cooldown",
+   "start": 180,
+   "length": 20,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dash",
+   "bone": "Spine3_M",
+   "offset": [
+    0.0,
+    -0.25,
+    0.25
+   ],
+   "radius": 0.6,
+   "start": 134,
+   "end": 134,
+   "window": "Dash Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dash",
+    "damage": 3,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Hit Crystal",
+   "bone": "Root_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 144,
+   "end": 144,
+   "window": "Hit Crystal",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Crystal",
+    "damage": 5,
+    "bkb": 4.5,
+    "kbs": 0.55,
+    "angle": 65
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

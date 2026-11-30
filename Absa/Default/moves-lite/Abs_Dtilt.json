@@ -1,0 +1,53 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_Dtilt",
+ "animation": "AN_Abs_DTilt",
+ "fps": 60.0,
+ "animFrames": 42,
+ "frames": 41,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 5,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 11,
+   "length": 30,
+   "iasa": 14
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dtilt",
+   "bone": "Root",
+   "offset": [
+    0.8,
+    0.4,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 5,
+   "end": 5,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dtilt",
+    "damage": 7,
+    "bkb": 5.5,
+    "kbs": 0.5,
+    "angle": 30
+   }
+  }
+ ],
+ "baseModel": "SK_Abs_Default.glb"
+}

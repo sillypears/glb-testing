@@ -1,0 +1,53 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Bthrow",
+ "animation": "AN_Orc_BThrow",
+ "fps": 60.0,
+ "animFrames": 55,
+ "frames": 61,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 15,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 45,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tail",
+   "bone": "Tail5_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bthrow",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

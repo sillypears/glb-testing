@@ -1,0 +1,149 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Ustrong",
+ "animation": "AN_Lox_UStrong",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 124,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 9,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 69,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 74,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 79,
+   "length": 45,
+   "iasa": 35
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Axe Mid",
+   "bone": "AxeHandle_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 74,
+   "end": 76,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 12,
+    "bkb": 6.5,
+    "kbs": 1.05,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Axe Head",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 74,
+   "end": 76,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 14,
+    "bkb": 6.5,
+    "kbs": 1.135,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Axe Head Late Sweetspot",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    -0.75,
+    -0.85
+   ],
+   "radius": 0.75,
+   "start": 77,
+   "end": 77,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 14,
+    "bkb": 6.5,
+    "kbs": 1.135,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Axe Head Late",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 77,
+   "end": 78,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.75,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Axe Mid Late",
+   "bone": "AxeHandle_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 77,
+   "end": 78,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.75,
+    "angle": 135
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

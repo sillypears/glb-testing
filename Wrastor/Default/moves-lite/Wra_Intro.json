@@ -1,0 +1,31 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Intro",
+ "animation": "AN_Wra_Intro",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Loop",
+   "start": 0,
+   "length": 45,
+   "iasa": -1
+  },
+  {
+   "name": "Spin",
+   "start": 45,
+   "length": 35,
+   "iasa": -1
+  },
+  {
+   "name": "Landing",
+   "start": 80,
+   "length": 40,
+   "iasa": 40
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Wra_Default.glb"
+}

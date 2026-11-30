@@ -1,0 +1,86 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Dstrong",
+ "animation": "AN_Lar_DStrong",
+ "fps": 60.0,
+ "animFrames": 111,
+ "frames": 111,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 9,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 69,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 72,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 75,
+   "length": 36,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sour",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.2,
+   "start": 72,
+   "end": 72,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sweet",
+   "bone": "Elbow_L",
+   "offset": [
+    0.1,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 72,
+   "end": 72,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 6.0,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

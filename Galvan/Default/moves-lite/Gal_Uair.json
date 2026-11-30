@@ -1,0 +1,158 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Uair",
+ "animation": "AN_Gal_UAir",
+ "fps": 60.0,
+ "animFrames": 42,
+ "frames": 42,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 11,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 26,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip Early",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 11,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 9,
+    "bkb": 5.5,
+    "kbs": 0.92,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Mid Early",
+   "bone": "Tail3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 11,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 9,
+    "bkb": 5.5,
+    "kbs": 0.92,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Base Early",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 11,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 9,
+    "bkb": 5.5,
+    "kbs": 0.92,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 6,
+    "bkb": 3.5,
+    "kbs": 0.75,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Mid Late",
+   "bone": "Tail3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 6,
+    "bkb": 3.5,
+    "kbs": 0.75,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Base Late",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 6,
+    "bkb": 3.5,
+    "kbs": 0.75,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

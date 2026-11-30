@@ -1,0 +1,53 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Dthrow",
+ "animation": "AN_Oly_DThrow",
+ "fps": 60.0,
+ "animFrames": 53,
+ "frames": 53,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 23,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 23,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 24,
+   "length": 29,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Chop",
+   "bone": "Root",
+   "offset": [
+    0.8,
+    0.4,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 23,
+   "end": 23,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dthrow",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 62
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

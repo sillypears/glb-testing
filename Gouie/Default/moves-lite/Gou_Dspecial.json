@@ -1,0 +1,92 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Gou_Dspecial",
+ "animation": "AN_Gou_DSpecial",
+ "fps": 60.0,
+ "animFrames": 140,
+ "frames": 140,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Stalled",
+   "start": 10,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Falling Active",
+   "start": 24,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Active",
+   "start": 38,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Idle",
+   "start": 40,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 100,
+   "length": 40,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Falling",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 24,
+   "end": 24,
+   "window": "Falling Active",
+   "clamp": false,
+   "hit": {
+    "name": "Falling",
+    "damage": 12,
+    "bkb": 8.75,
+    "kbs": 0.8,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Landing",
+   "bone": "Root",
+   "offset": [
+    0.65,
+    0.25,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 38,
+   "end": 38,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 7,
+    "bkb": 8.75,
+    "kbs": 0.2,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

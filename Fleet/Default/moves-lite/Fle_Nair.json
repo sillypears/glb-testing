@@ -1,0 +1,158 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Nair",
+ "animation": "AN_Fle_NAir",
+ "fps": 60.0,
+ "animFrames": 47,
+ "frames": 52,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 3,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 33,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist L Early",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 3,
+   "end": 4,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 7,
+    "bkb": 4.25,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist R Early",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 3,
+   "end": 4,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 7,
+    "bkb": 4.25,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Center Early",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 3,
+   "end": 4,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 7,
+    "bkb": 4.25,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist L Late",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 5,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 5,
+    "bkb": 2.6,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist R Late",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 5,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 5,
+    "bkb": 2.6,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Center Late",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 5,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 5,
+    "bkb": 2.6,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

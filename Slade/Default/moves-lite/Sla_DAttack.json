@@ -1,0 +1,95 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_DAttack",
+ "animation": "AN_Sla_Dash_Attack",
+ "fps": 60.0,
+ "animFrames": 60,
+ "frames": 60,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 13,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 43,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dattack",
+    "damage": 7,
+    "bkb": 5.4,
+    "kbs": 0.8,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dattack",
+    "damage": 7,
+    "bkb": 5.4,
+    "kbs": 0.8,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Arm",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dattack",
+    "damage": 7,
+    "bkb": 5.4,
+    "kbs": 0.8,
+    "angle": 85
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

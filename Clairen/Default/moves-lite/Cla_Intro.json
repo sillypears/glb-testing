@@ -1,0 +1,19 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Intro",
+ "animation": "AN_Cla_Intro",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Full Intro",
+   "start": 0,
+   "length": 120,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Cla_Default.glb"
+}

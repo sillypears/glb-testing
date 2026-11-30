@@ -1,0 +1,61 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_TetherGrab",
+ "animation": "AN_Sla_Tether_Grab",
+ "fps": 60.0,
+ "animFrames": 173,
+ "frames": 171,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Startup Dash",
+   "start": 100,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active Dash",
+   "start": 111,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Startup Pivot",
+   "start": 150,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active Pivot",
+   "start": 162,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Whiff Recovery",
+   "start": 20,
+   "length": 53,
+   "iasa": 38
+  },
+  {
+   "name": "Reel In Player",
+   "start": 80,
+   "length": 10,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Sla_Default.glb"
+}

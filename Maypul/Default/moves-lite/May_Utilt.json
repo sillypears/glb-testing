@@ -1,0 +1,221 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Utilt",
+ "animation": "AN_May_UTilt",
+ "fps": 60.0,
+ "animFrames": 40,
+ "frames": 40,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 8,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 12,
+   "length": 28,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Center",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 8,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bottom",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.85,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Front Bottom",
+   "bone": "Root",
+   "offset": [
+    0.8,
+    0.45,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bottom",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.85,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Back Bottom",
+   "bone": "Root",
+   "offset": [
+    -0.8,
+    0.45,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bottom",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.85,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Front Top",
+   "bone": "Root",
+   "offset": [
+    1.1,
+    1.95,
+    0.0
+   ],
+   "radius": 0.2,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Top",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.85,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Back Top",
+   "bone": "Root",
+   "offset": [
+    -1.1,
+    1.95,
+    0.0
+   ],
+   "radius": 0.2,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Top",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.85,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Front Mid Top",
+   "bone": "Root",
+   "offset": [
+    1.04,
+    1.56,
+    0.0
+   ],
+   "radius": 0.26,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bottom",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.85,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Back Mid Top",
+   "bone": "Root",
+   "offset": [
+    -1.04,
+    1.56,
+    0.0
+   ],
+   "radius": 0.26,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bottom",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.85,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Front Mid Bottom",
+   "bone": "Root",
+   "offset": [
+    0.96,
+    1.1,
+    0.0
+   ],
+   "radius": 0.32,
+   "start": 8,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bottom",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.85,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Back Mid Bottom",
+   "bone": "Root",
+   "offset": [
+    -0.96,
+    1.1,
+    0.0
+   ],
+   "radius": 0.32,
+   "start": 8,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bottom",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.85,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

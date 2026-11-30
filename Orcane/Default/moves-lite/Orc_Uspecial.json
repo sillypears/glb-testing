@@ -1,0 +1,128 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Uspecial",
+ "animation": "AN_Orc_USpecial",
+ "fps": 60.0,
+ "animFrames": 71,
+ "frames": 77,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Attack Startup",
+   "start": 13,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 15,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 22,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 30,
+   "length": 47,
+   "iasa": 36
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweetspot",
+   "bone": "Root",
+   "offset": [
+    0.3,
+    0.35,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 15,
+   "end": 21,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 12,
+    "bkb": 9.0,
+    "kbs": 1.2,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Sour Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 22,
+   "end": 29,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Sour Body",
+   "bone": "Spine3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 22,
+   "end": 29,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Sour Tail",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 26,
+   "end": 29,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

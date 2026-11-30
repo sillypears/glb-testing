@@ -1,0 +1,158 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Nair",
+ "animation": "AN_Lar_NAir",
+ "fps": 60.0,
+ "animFrames": 41,
+ "frames": 41,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 26,
+   "length": 15,
+   "iasa": 9
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Butt",
+   "bone": "Spine2_M",
+   "offset": [
+    0.1,
+    0.1,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.8,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Early Shoulder Front",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.8,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Early Shoulder Back",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.8,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Early Wrist Front",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.8,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Early Wrist Back",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.8,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Late Butt",
+   "bone": "Spine2_M",
+   "offset": [
+    0.1,
+    0.1,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 10,
+   "end": 10,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 4.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

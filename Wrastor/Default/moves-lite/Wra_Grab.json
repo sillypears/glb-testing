@@ -1,0 +1,107 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Grab",
+ "animation": "AN_Wra_Grab",
+ "fps": 60.0,
+ "animFrames": 195,
+ "frames": 195,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 8,
+   "length": 34,
+   "iasa": 26
+  },
+  {
+   "name": "Hold",
+   "start": 43,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Release",
+   "start": 163,
+   "length": 32,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Front",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Back",
+   "bone": "Hip_R",
+   "offset": [
+    0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Low",
+   "bone": "Hip_R",
+   "offset": [
+    0.3,
+    -0.35,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

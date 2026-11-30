@@ -1,0 +1,95 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Dspecial",
+ "animation": "AN_Zet_DSpecial",
+ "fps": 60.0,
+ "animFrames": 72,
+ "frames": 66,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 22,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 25,
+   "length": 41,
+   "iasa": 32
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Slam Center",
+   "bone": "None",
+   "offset": [
+    0.45,
+    0.5,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 22,
+   "end": 24,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Slam KB",
+    "damage": 7,
+    "bkb": 10.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Slam Front",
+   "bone": "None",
+   "offset": [
+    1.5,
+    0.5,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 22,
+   "end": 24,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Slam KB",
+    "damage": 7,
+    "bkb": 10.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Slam Back",
+   "bone": "None",
+   "offset": [
+    -0.6,
+    0.5,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 22,
+   "end": 24,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Slam KB",
+    "damage": 7,
+    "bkb": 10.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

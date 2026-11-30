@@ -1,0 +1,95 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Fspecial",
+ "animation": "AN_Kra_FSpecial",
+ "fps": 60.0,
+ "animFrames": 209,
+ "frames": 215,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 14,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 30,
+   "length": 40,
+   "iasa": 32
+  },
+  {
+   "name": "Turnaround",
+   "start": 82,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Cancel",
+   "start": 101,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 131,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 148,
+   "length": 35,
+   "iasa": 28
+  },
+  {
+   "name": "Jump Cancel Squat",
+   "start": 185,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Jump Cancel",
+   "start": 189,
+   "length": 26,
+   "iasa": -1
+  },
+  {
+   "name": "Armored Hit",
+   "start": 14,
+   "length": 15,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Rolling Hitbox",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.9,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 14,
+   "end": 29,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Rolling KB",
+    "damage": 4,
+    "bkb": 6.5,
+    "kbs": 0.1,
+    "angle": 55
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

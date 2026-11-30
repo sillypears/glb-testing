@@ -1,0 +1,158 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Uair",
+ "animation": "AN_Kra_UAir",
+ "fps": 60.0,
+ "animFrames": 40,
+ "frames": 45,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 12,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 30,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist Early",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.55,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Elbow Early",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "radius": 0.55,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Shoulder Early",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Wrist Late",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 12,
+    "bkb": 5.5,
+    "kbs": 0.925,
+    "angle": 86
+   }
+  },
+  {
+   "name": "Elbow Late",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 12,
+    "bkb": 5.5,
+    "kbs": 0.925,
+    "angle": 86
+   }
+  },
+  {
+   "name": "Shoulder Late",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 12,
+    "bkb": 5.5,
+    "kbs": 0.925,
+    "angle": 86
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

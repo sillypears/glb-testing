@@ -1,0 +1,137 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Dspecial",
+ "animation": "AN_Lar_DSpecial",
+ "fps": 60.0,
+ "animFrames": 190,
+ "frames": 190,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 15,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 24,
+   "iasa": 16
+  },
+  {
+   "name": "Roll Startup",
+   "start": 40,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Roll Active",
+   "start": 52,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Roll Recovery",
+   "start": 64,
+   "length": 20,
+   "iasa": 12
+  },
+  {
+   "name": "Roll Bounce",
+   "start": 90,
+   "length": 20,
+   "iasa": 12
+  },
+  {
+   "name": "Roll Jump Cancel",
+   "start": 90,
+   "length": 20,
+   "iasa": 0
+  },
+  {
+   "name": "Roll Fail",
+   "start": 120,
+   "length": 20,
+   "iasa": 15
+  },
+  {
+   "name": "Cooldown",
+   "start": 150,
+   "length": 40,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Slam Front",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Slam",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Slam Back",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Slam",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Roll",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 52,
+   "end": 52,
+   "window": "Roll Active",
+   "clamp": false,
+   "hit": {
+    "name": "Roll",
+    "damage": 5,
+    "bkb": 7.0,
+    "kbs": 0.7,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

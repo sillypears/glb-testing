@@ -1,0 +1,104 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Dspecial",
+ "animation": "AN_For_DSpecial",
+ "fps": 60.0,
+ "animFrames": 154,
+ "frames": 139,
+ "windows": [
+  {
+   "name": "Consume Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Consume",
+   "start": 8,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Consume Recovery",
+   "start": 18,
+   "length": 30,
+   "iasa": 24
+  },
+  {
+   "name": "Consume Fail",
+   "start": 51,
+   "length": 15,
+   "iasa": 5
+  },
+  {
+   "name": "Combust Startup",
+   "start": 77,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Combust Active",
+   "start": 87,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Combust Recovery",
+   "start": 92,
+   "length": 25,
+   "iasa": 20
+  },
+  {
+   "name": "Detonate Command",
+   "start": 123,
+   "length": 16,
+   "iasa": 8
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweet",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.05,
+    0.0
+   ],
+   "radius": 1.2,
+   "start": 87,
+   "end": 91,
+   "window": "Combust Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 7.0,
+    "kbs": 1.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Sour",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.05,
+    0.0
+   ],
+   "radius": 2.0,
+   "start": 87,
+   "end": 91,
+   "window": "Combust Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 7,
+    "bkb": 5.5,
+    "kbs": 0.85,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

@@ -1,0 +1,116 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Gou_Fair",
+ "animation": "AN_Gou_FAir",
+ "fps": 60.0,
+ "animFrames": 40,
+ "frames": 40,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 7,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 20,
+   "length": 20,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip Early",
+   "bone": "Toes_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 7,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 7,
+    "bkb": 3.0,
+    "kbs": 0.87,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Inner Early",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.15,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 7,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 7,
+    "bkb": 3.0,
+    "kbs": 0.87,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Toes_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 2.6,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Inner Late",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 2.6,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

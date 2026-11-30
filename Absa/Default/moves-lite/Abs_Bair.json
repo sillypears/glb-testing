@@ -1,0 +1,95 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_Bair",
+ "animation": "AN_Abs_BAir",
+ "fps": 60.0,
+ "animFrames": 62,
+ "frames": 62,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 12,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 46,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweetspot",
+   "bone": "Toes_R",
+   "offset": [
+    -0.27,
+    0.0,
+    -0.4
+   ],
+   "radius": 0.15,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 148
+   }
+  },
+  {
+   "name": "Sour Ankle",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.4,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sour Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.4,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Abs_Default.glb"
+}

@@ -1,0 +1,245 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_LedgeAttack",
+ "animation": "AN_Eta_LedgeAttack",
+ "fps": 60.0,
+ "animFrames": 61,
+ "frames": 61,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 9,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 11,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 19,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 21,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 29,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 31,
+   "length": 30,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist L",
+   "bone": "Palm_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.08
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow L",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder L",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist R",
+   "bone": "Palm_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.08
+   ],
+   "radius": 0.5,
+   "start": 19,
+   "end": 19,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow R",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 19,
+   "end": 19,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder R",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 19,
+   "end": 19,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist L",
+   "bone": "Palm_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.08
+   ],
+   "radius": 0.5,
+   "start": 29,
+   "end": 29,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow L",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 29,
+   "end": 29,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder L",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 29,
+   "end": 29,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

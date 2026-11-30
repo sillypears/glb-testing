@@ -1,0 +1,31 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Bthrow",
+ "animation": "AN_Kra_BThrow",
+ "fps": 60.0,
+ "animFrames": 61,
+ "frames": 61,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 22,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 23,
+   "length": 38,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Kra_Default.glb"
+}

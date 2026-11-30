@@ -1,0 +1,140 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Dstrong",
+ "animation": "AN_May_DStrong",
+ "fps": 60.0,
+ "animFrames": 122,
+ "frames": 121,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 7,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 67,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 72,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 75,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 80,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 83,
+   "length": 38,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Whip Front Far",
+   "bone": "Root",
+   "offset": [
+    1.4,
+    0.45,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 72,
+   "end": 72,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Dstrong Front",
+    "damage": 10,
+    "bkb": 6.3,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Whip Front Close",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.4,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 72,
+   "end": 72,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Dstrong Front",
+    "damage": 10,
+    "bkb": 6.3,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Whip Back Far",
+   "bone": "Root",
+   "offset": [
+    -1.4,
+    0.45,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 80,
+   "end": 80,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Dstrong Back",
+    "damage": 10,
+    "bkb": 6.3,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Whip Back Close",
+   "bone": "Root",
+   "offset": [
+    -0.6,
+    0.4,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 80,
+   "end": 80,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Dstrong Back",
+    "damage": 10,
+    "bkb": 6.3,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

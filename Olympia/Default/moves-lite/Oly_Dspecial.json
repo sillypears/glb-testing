@@ -1,0 +1,155 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Dspecial",
+ "animation": "AN_Oly_DSpecial",
+ "fps": 60.0,
+ "animFrames": 195,
+ "frames": 195,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Armored",
+   "start": 8,
+   "length": 35,
+   "iasa": -1
+  },
+  {
+   "name": "Charged Startup",
+   "start": 43,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Charged Active",
+   "start": 45,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Charged Recovery",
+   "start": 50,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Charged Whiff Recovery",
+   "start": 58,
+   "length": 22,
+   "iasa": 16
+  },
+  {
+   "name": "Uncharged Startup",
+   "start": 90,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Uncharged Active",
+   "start": 100,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Uncharged Recovery",
+   "start": 105,
+   "length": 30,
+   "iasa": 24
+  },
+  {
+   "name": "Cancel Dodge Forward",
+   "start": 140,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Cancel Recovery Forward",
+   "start": 145,
+   "length": 20,
+   "iasa": 7
+  },
+  {
+   "name": "Cancel Dodge Backward",
+   "start": 170,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Cancel Recovery Backward",
+   "start": 175,
+   "length": 20,
+   "iasa": 7
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Charged",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 45,
+   "end": 45,
+   "window": "Charged Active",
+   "clamp": true,
+   "hit": {
+    "name": "Charged",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 0.2,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Uncharged Fist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 100,
+   "end": 100,
+   "window": "Uncharged Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uncharged",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.6,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Uncharged Body",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 100,
+   "end": 100,
+   "window": "Uncharged Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uncharged",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.6,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

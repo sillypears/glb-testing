@@ -1,0 +1,49 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Uspecial",
+ "animation": "AN_Kra_USpecial",
+ "fps": 60.0,
+ "animFrames": 134,
+ "frames": 146,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Summoning Pillar",
+   "start": 13,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 25,
+   "length": 40,
+   "iasa": 30
+  },
+  {
+   "name": "Special Fall Start",
+   "start": 70,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 86,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 111,
+   "length": 35,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Kra_Default.glb"
+}

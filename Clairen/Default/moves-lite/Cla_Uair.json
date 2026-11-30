@@ -1,0 +1,116 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Uair",
+ "animation": "AN_Cla_UAir",
+ "fps": 60.0,
+ "animFrames": 55,
+ "frames": 55,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 15,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 36,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sour Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 15,
+   "end": 18,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 5.6,
+    "kbs": 0.7,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Sour Body",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 15,
+   "end": 18,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 5.6,
+    "kbs": 0.7,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Tipper",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 15,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Tipper",
+    "damage": 12,
+    "bkb": 9.0,
+    "kbs": 0.9,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Tipper Late",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 18,
+   "end": 18,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Tipper",
+    "damage": 12,
+    "bkb": 9.0,
+    "kbs": 0.9,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Cla_Default.glb"
+}

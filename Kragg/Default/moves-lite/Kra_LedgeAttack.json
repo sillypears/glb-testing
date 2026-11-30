@@ -1,0 +1,95 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_LedgeAttack",
+ "animation": "AN_Kra_LedgeAttack",
+ "fps": 60.0,
+ "animFrames": 61,
+ "frames": 61,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 28,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 28,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 30,
+   "length": 31,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Lattack Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.6,
+   "start": 28,
+   "end": 29,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Lattack Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 28,
+   "end": 29,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Lattack Scapula",
+   "bone": "Scapula_R",
+   "offset": [
+    -0.2,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 28,
+   "end": 29,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

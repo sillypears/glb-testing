@@ -1,0 +1,113 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Nspecial",
+ "animation": "AN_Lox_NSpecial",
+ "fps": 60.0,
+ "animFrames": 90,
+ "frames": 89,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Charging",
+   "start": 14,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 44,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active Ground",
+   "start": 46,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active Air",
+   "start": 46,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 52,
+   "length": 37,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tusk",
+   "bone": "Tusk4_L",
+   "offset": [
+    0.3,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 50,
+   "end": 55,
+   "window": "Active Ground",
+   "clamp": true,
+   "hit": {
+    "name": "Launch",
+    "damage": 9,
+    "bkb": 8.0,
+    "kbs": 0.88,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Tusk",
+   "bone": "Tusk4_L",
+   "offset": [
+    0.3,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 46,
+   "end": 51,
+   "window": "Active Air",
+   "clamp": true,
+   "hit": {
+    "name": "Launch",
+    "damage": 9,
+    "bkb": 8.0,
+    "kbs": 0.88,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 46,
+   "end": 51,
+   "window": "Active Air",
+   "clamp": true,
+   "hit": {
+    "name": "Launch",
+    "damage": 9,
+    "bkb": 8.0,
+    "kbs": 0.88,
+    "angle": 65
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

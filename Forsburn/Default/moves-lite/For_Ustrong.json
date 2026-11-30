@@ -1,0 +1,251 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Ustrong",
+ "animation": "AN_For_UStrong",
+ "fps": 60.0,
+ "animFrames": 173,
+ "frames": 173,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 10,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 70,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 74,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 80,
+   "length": 36,
+   "iasa": 23
+  },
+  {
+   "name": "Dagger Startup",
+   "start": 124,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Dagger Active",
+   "start": 128,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Dagger Recovery",
+   "start": 131,
+   "length": 42,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 74,
+   "end": 79,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Cloak Inner",
+    "damage": 4,
+    "bkb": 7.5,
+    "kbs": 0.05,
+    "angle": 100
+   }
+  },
+  {
+   "name": "Cloak Tip Low",
+   "bone": "Grab_M",
+   "offset": [
+    0.15,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 74,
+   "end": 74,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Cloak Outer Low",
+    "damage": 4,
+    "bkb": 7.5,
+    "kbs": 0.05,
+    "angle": 128
+   }
+  },
+  {
+   "name": "Cloak Tip High",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 75,
+   "end": 79,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Cloak Outer High",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 120
+   }
+  },
+  {
+   "name": "Cloak Mid High",
+   "bone": "Grab_M",
+   "offset": [
+    -0.8,
+    0.6,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 74,
+   "end": 77,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Cloak Outer High",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 120
+   }
+  },
+  {
+   "name": "Cloak Mid Low",
+   "bone": "Grab_M",
+   "offset": [
+    -0.95,
+    0.6,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 78,
+   "end": 79,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Cloak Outer Low",
+    "damage": 4,
+    "bkb": 7.5,
+    "kbs": 0.05,
+    "angle": 128
+   }
+  },
+  {
+   "name": "Dagger Base",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "radius": 0.5,
+   "start": 128,
+   "end": 130,
+   "window": "Dagger Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dagger",
+    "damage": 10,
+    "bkb": 7.0,
+    "kbs": 1.12,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Dagger Tip",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "radius": 0.5,
+   "start": 128,
+   "end": 130,
+   "window": "Dagger Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dagger",
+    "damage": 10,
+    "bkb": 7.0,
+    "kbs": 1.12,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Dagger Body",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.95
+   ],
+   "radius": 0.6,
+   "start": 128,
+   "end": 130,
+   "window": "Dagger Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dagger Sour",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Dagger Feet",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    -1.5
+   ],
+   "radius": 0.6,
+   "start": 128,
+   "end": 128,
+   "window": "Dagger Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dagger Sour",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

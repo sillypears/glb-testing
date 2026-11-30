@@ -1,0 +1,161 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_GetupSpecial",
+ "animation": "AN_May_GetupSpecial",
+ "fps": 60.0,
+ "animFrames": 91,
+ "frames": 91,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Dodge",
+   "start": 10,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Stalled",
+   "start": 22,
+   "length": 17,
+   "iasa": -1
+  },
+  {
+   "name": "Diving Active",
+   "start": 40,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Aerial Recovery",
+   "start": 49,
+   "length": 11,
+   "iasa": 11
+  },
+  {
+   "name": "Landing Active",
+   "start": 60,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 63,
+   "length": 28,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Bottom",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 40,
+   "end": 47,
+   "window": "Diving Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dive",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Top",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 40,
+   "end": 47,
+   "window": "Diving Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dive",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 60,
+   "end": 62,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Front",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 60,
+   "end": 62,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Root",
+   "offset": [
+    -1.0,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 60,
+   "end": 62,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

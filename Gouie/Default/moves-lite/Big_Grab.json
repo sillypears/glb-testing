@@ -1,0 +1,86 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Grab",
+ "animation": "AN_Big_Grab",
+ "fps": 60.0,
+ "animFrames": 136,
+ "frames": 136,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 7,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 9,
+   "length": 34,
+   "iasa": 26
+  },
+  {
+   "name": "Hold",
+   "start": 43,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Release",
+   "start": 104,
+   "length": 32,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Front",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.25
+   ],
+   "radius": 0.5,
+   "start": 7,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Back",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    -0.05,
+    -0.07
+   ],
+   "radius": 0.75,
+   "start": 7,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

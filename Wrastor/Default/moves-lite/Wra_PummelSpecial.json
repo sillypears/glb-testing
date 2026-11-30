@@ -1,0 +1,107 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_PummelSpecial",
+ "animation": "AN_Wra_Special_Pummel",
+ "fps": 60.0,
+ "animFrames": 37,
+ "frames": 37,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 10,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 14,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 18,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 22,
+   "length": 15,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Spummel",
+   "bone": "Root",
+   "offset": [
+    0.8,
+    0.8,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 10,
+   "end": 13,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Spummel",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Spummel",
+   "bone": "Root",
+   "offset": [
+    0.8,
+    0.8,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 14,
+   "end": 17,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Spummel",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Spummel",
+   "bone": "Root",
+   "offset": [
+    0.8,
+    0.8,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 18,
+   "end": 21,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Spummel",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

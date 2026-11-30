@@ -1,0 +1,254 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Gou_Dstrong",
+ "animation": "AN_Gou_DStrong",
+ "fps": 60.0,
+ "animFrames": 121,
+ "frames": 121,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 8,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 68,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 71,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 86,
+   "length": 35,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Inner Early R",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 71,
+   "end": 76,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Inner Early",
+    "damage": 13,
+    "bkb": 5.25,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Inner Early L",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 71,
+   "end": 76,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Inner Early",
+    "damage": 13,
+    "bkb": 5.25,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Center Early",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 71,
+   "end": 76,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Inner Early",
+    "damage": 13,
+    "bkb": 5.25,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Outer Early R",
+   "bone": "Toes_R",
+   "offset": [
+    0.0,
+    0.2,
+    -0.2
+   ],
+   "radius": 0.4,
+   "start": 71,
+   "end": 76,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Outer Early",
+    "damage": 11,
+    "bkb": 3.75,
+    "kbs": 0.85,
+    "angle": 28
+   }
+  },
+  {
+   "name": "Outer Early L",
+   "bone": "Toes_L",
+   "offset": [
+    0.0,
+    -0.2,
+    0.2
+   ],
+   "radius": 0.4,
+   "start": 71,
+   "end": 76,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Outer Early",
+    "damage": 11,
+    "bkb": 3.75,
+    "kbs": 0.85,
+    "angle": 28
+   }
+  },
+  {
+   "name": "Inner Late R",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 77,
+   "end": 77,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Inner Late",
+    "damage": 9,
+    "bkb": 5.25,
+    "kbs": 0.87,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Inner Late L",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 77,
+   "end": 77,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Inner Late",
+    "damage": 9,
+    "bkb": 5.25,
+    "kbs": 0.87,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Center Late",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 77,
+   "end": 77,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Inner Late",
+    "damage": 9,
+    "bkb": 5.25,
+    "kbs": 0.87,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Outer Late R",
+   "bone": "Toes_R",
+   "offset": [
+    0.0,
+    0.2,
+    -0.2
+   ],
+   "radius": 0.35000000000000003,
+   "start": 77,
+   "end": 77,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Outer Late",
+    "damage": 7,
+    "bkb": 3.75,
+    "kbs": 0.63,
+    "angle": 28
+   }
+  },
+  {
+   "name": "Outer Late L",
+   "bone": "Toes_L",
+   "offset": [
+    0.0,
+    -0.2,
+    0.2
+   ],
+   "radius": 0.35000000000000003,
+   "start": 77,
+   "end": 77,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Outer Late",
+    "damage": 7,
+    "bkb": 3.75,
+    "kbs": 0.63,
+    "angle": 28
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

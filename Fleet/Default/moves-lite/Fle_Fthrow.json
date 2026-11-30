@@ -1,0 +1,89 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Fthrow",
+ "animation": "AN_Fle_FThrow",
+ "fps": 60.0,
+ "animFrames": 100,
+ "frames": 100,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Bow Active",
+   "start": 11,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Drawing Bow",
+   "start": 12,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Firing Active 1",
+   "start": 28,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Between Shots 1",
+   "start": 29,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Firing Active 2",
+   "start": 45,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Between Shots 2",
+   "start": 46,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Firing Active 3",
+   "start": 62,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 63,
+   "length": 37,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Fthrow",
+   "bone": "Root",
+   "offset": [
+    1.1,
+    1.0,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 11,
+   "end": 11,
+   "window": "Bow Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 2,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

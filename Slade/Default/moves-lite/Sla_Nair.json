@@ -1,0 +1,158 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Nair",
+ "animation": "AN_Sla_NAir",
+ "fps": 60.0,
+ "animFrames": 55,
+ "frames": 55,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 3,
+   "length": 28,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 31,
+   "length": 24,
+   "iasa": 10
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hip Early",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.45,
+   "start": 3,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early Sour",
+    "damage": 6,
+    "bkb": 3.5,
+    "kbs": 0.75,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Ankle Early",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 3,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early Sweet",
+    "damage": 7,
+    "bkb": 3.5,
+    "kbs": 0.87,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back Early",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 3,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early Reverse",
+    "damage": 5,
+    "bkb": 3.5,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hip Late",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 3.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Ankle Late",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 3.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back Late",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 3.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

@@ -1,0 +1,158 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Uair",
+ "animation": "AN_Fle_UAir",
+ "fps": 60.0,
+ "animFrames": 48,
+ "frames": 48,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 11,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 33,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Base Early",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 11,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 1.02,
+    "angle": 72
+   }
+  },
+  {
+   "name": "Tip Early",
+   "bone": "BowLimb3_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 11,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 1.02,
+    "angle": 72
+   }
+  },
+  {
+   "name": "Mid Early",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 11,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 1.02,
+    "angle": 72
+   }
+  },
+  {
+   "name": "Base Late",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late Sour",
+    "damage": 5,
+    "bkb": 4.5,
+    "kbs": 0.55,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "BowLimb3_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late Sweet",
+    "damage": 7,
+    "bkb": 4.5,
+    "kbs": 0.88,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Mid Late",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late Sweet",
+    "damage": 7,
+    "bkb": 4.5,
+    "kbs": 0.88,
+    "angle": 75
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

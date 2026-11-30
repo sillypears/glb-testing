@@ -1,0 +1,158 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Ftilt",
+ "animation": "AN_Oly_FTilt",
+ "fps": 60.0,
+ "animFrames": 45,
+ "frames": 45,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 29,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Top Hand Early",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 5.5,
+    "kbs": 0.85,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Bottom Hand Early",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 5.5,
+    "kbs": 0.85,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Back Early",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 5.5,
+    "kbs": 0.85,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Top Hand Late",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 8,
+    "bkb": 3.5,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Bottom Hand Late",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 8,
+    "bkb": 3.5,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back Late",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 8,
+    "bkb": 3.5,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

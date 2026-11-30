@@ -1,0 +1,308 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Ftilt",
+ "animation": "AN_Gal_FTilt",
+ "fps": 60.0,
+ "animFrames": 121,
+ "frames": 122,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 24,
+   "iasa": 19
+  },
+  {
+   "name": "Active Up",
+   "start": 50,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Up",
+   "start": 58,
+   "length": 24,
+   "iasa": 19
+  },
+  {
+   "name": "Active Down",
+   "start": 90,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Down",
+   "start": 98,
+   "length": 24,
+   "iasa": 19
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Base",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Early",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "Tail3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 50,
+   "end": 50,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Early",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 50,
+   "end": 52,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 53,
+   "end": 53,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "Tail3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 50,
+   "end": 50,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 90,
+   "end": 90,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Early",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 90,
+   "end": 92,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 93,
+   "end": 93,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "Tail3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 90,
+   "end": 90,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

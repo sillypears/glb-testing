@@ -1,0 +1,59 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_PummelSpecial",
+ "animation": "AN_Oly_Special_Pummel",
+ "fps": 60.0,
+ "animFrames": 41,
+ "frames": 41,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Lift",
+   "start": 10,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 14,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 26,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    1.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 6,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

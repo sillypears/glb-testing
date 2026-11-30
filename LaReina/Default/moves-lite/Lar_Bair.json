@@ -1,0 +1,134 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Bair",
+ "animation": "AN_Lar_BAir",
+ "fps": 60.0,
+ "animFrames": 84,
+ "frames": 84,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 10,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Whiff Recovery",
+   "start": 13,
+   "length": 28,
+   "iasa": 20
+  },
+  {
+   "name": "Hit Startup",
+   "start": 50,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 63,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Recovery",
+   "start": 64,
+   "length": 20,
+   "iasa": 12
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 10,
+   "end": 10,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Grab KB",
+    "damage": 7,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Grab Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 10,
+   "end": 10,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Grab KB",
+    "damage": 7,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Grab Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 10,
+   "end": 10,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Grab KB",
+    "damage": 7,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Knee",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 63,
+   "end": 63,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Knee",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.7,
+    "angle": 40
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

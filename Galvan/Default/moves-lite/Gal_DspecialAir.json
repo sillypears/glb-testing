@@ -1,0 +1,122 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_DspecialAir",
+ "animation": "AN_Gal_DSpecialAir",
+ "fps": 60.0,
+ "animFrames": 198,
+ "frames": 198,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 20,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Whiff Recovery",
+   "start": 30,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 54,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 70,
+   "length": 38,
+   "iasa": 20
+  },
+  {
+   "name": "Hit Player",
+   "start": 110,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Player Active",
+   "start": 122,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Player Recovery",
+   "start": 125,
+   "length": 19,
+   "iasa": 12
+  },
+  {
+   "name": "Hit Ground Startup",
+   "start": 146,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Ground Active",
+   "start": 150,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Ground Recovery",
+   "start": 170,
+   "length": 28,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Spike",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.5,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 122,
+   "end": 122,
+   "window": "Hit Player Active",
+   "clamp": false,
+   "hit": {
+    "name": "Spike",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Spike",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.5,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 150,
+   "end": 150,
+   "window": "Hit Ground Active",
+   "clamp": false,
+   "hit": {
+    "name": "Spike",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

@@ -1,0 +1,65 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Dstrong",
+ "animation": "AN_For_DStrong",
+ "fps": 60.0,
+ "animFrames": 128,
+ "frames": 134,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 4,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 64,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 68,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 70,
+   "length": 64,
+   "iasa": 40
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dstrong",
+   "bone": "Root",
+   "offset": [
+    1.65,
+    0.25,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 68,
+   "end": 69,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dstrong",
+    "damage": 13,
+    "bkb": 6.5,
+    "kbs": 1.1,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

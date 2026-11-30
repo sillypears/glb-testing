@@ -1,0 +1,92 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_LedgeSpecial",
+ "animation": "AN_Eta_LedgeSpecial",
+ "fps": 60.0,
+ "animFrames": 99,
+ "frames": 99,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Spawn Ice",
+   "start": 18,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Startup 2",
+   "start": 19,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 38,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop",
+   "start": 40,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 55,
+   "length": 44,
+   "iasa": 38
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Slide",
+   "bone": "Root",
+   "offset": [
+    -0.5,
+    0.85,
+    0.0
+   ],
+   "radius": 0.85,
+   "start": 38,
+   "end": 38,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Slide",
+    "damage": 8,
+    "bkb": 10.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Slide",
+   "bone": "Root",
+   "offset": [
+    -0.5,
+    0.85,
+    0.0
+   ],
+   "radius": 0.85,
+   "start": 40,
+   "end": 40,
+   "window": "Active Loop",
+   "clamp": false,
+   "hit": {
+    "name": "Slide",
+    "damage": 8,
+    "bkb": 10.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

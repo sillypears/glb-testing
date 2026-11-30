@@ -1,0 +1,197 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Nair",
+ "animation": "AN_Big_NAir",
+ "fps": 60.0,
+ "animFrames": 175,
+ "frames": 175,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 3,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 25,
+   "length": 40,
+   "iasa": 20
+  },
+  {
+   "name": "Roll Active",
+   "start": 70,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Roll Recovery",
+   "start": 92,
+   "length": 30,
+   "iasa": 20
+  },
+  {
+   "name": "Roll Recovery Air",
+   "start": 145,
+   "length": 30,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Body Sweet",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "radius": 0.9500000000000001,
+   "start": 3,
+   "end": 5,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 7,
+    "bkb": 4.4,
+    "kbs": 0.87,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Body Sour",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.68,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arm R",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 1002,
+   "end": 1002,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.68,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arm L",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 1002,
+   "end": 1002,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.68,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Leg R",
+   "bone": "Toes_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 1002,
+   "end": 1002,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.68,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Leg L",
+   "bone": "Toes_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 1002,
+   "end": 1002,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.68,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Roll",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 70,
+   "end": 70,
+   "window": "Roll Active",
+   "clamp": false,
+   "hit": {
+    "name": "Roll",
+    "damage": 6,
+    "bkb": 4.0,
+    "kbs": 0.74,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

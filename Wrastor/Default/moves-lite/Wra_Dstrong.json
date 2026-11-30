@@ -1,0 +1,98 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Dstrong",
+ "animation": "AN_Wra_DStrong",
+ "fps": 60.0,
+ "animFrames": 163,
+ "frames": 163,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 7,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 67,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 71,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 95,
+   "length": 14,
+   "iasa": 5
+  },
+  {
+   "name": "Landing",
+   "start": 110,
+   "length": 28,
+   "iasa": 24
+  },
+  {
+   "name": "Bounce",
+   "start": 139,
+   "length": 24,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Feet",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.35,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 71,
+   "end": 94,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dstrong",
+    "damage": 11,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Hips",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 71,
+   "end": 94,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dstrong",
+    "damage": 11,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

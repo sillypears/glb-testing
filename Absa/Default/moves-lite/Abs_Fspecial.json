@@ -1,0 +1,37 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_Fspecial",
+ "animation": "AN_Abs_FSpecial",
+ "fps": 60.0,
+ "animFrames": 80,
+ "frames": 80,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Cloud Spawn",
+   "start": 10,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Channeling",
+   "start": 11,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 41,
+   "length": 39,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Abs_Default.glb"
+}

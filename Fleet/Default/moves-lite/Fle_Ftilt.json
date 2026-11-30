@@ -1,0 +1,95 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Ftilt",
+ "animation": "AN_Fle_FTilt",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 43,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 13,
+   "length": 30,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip",
+   "bone": "BowLimb3_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Ftilt",
+    "damage": 7,
+    "bkb": 3.5,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "BowLimb1_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Ftilt",
+    "damage": 7,
+    "bkb": 3.5,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    -0.15,
+    0.1
+   ],
+   "radius": 0.45,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Ftilt",
+    "damage": 7,
+    "bkb": 3.5,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

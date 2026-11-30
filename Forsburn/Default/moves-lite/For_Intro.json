@@ -1,0 +1,25 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Intro",
+ "animation": "AN_For_Intro",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "InSmoke",
+   "start": 0,
+   "length": 47,
+   "iasa": -1
+  },
+  {
+   "name": "Appears",
+   "start": 47,
+   "length": 73,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_For_Default.glb"
+}

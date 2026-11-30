@@ -1,0 +1,53 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Fthrow",
+ "animation": "AN_Eta_FThrow",
+ "fps": 60.0,
+ "animFrames": 52,
+ "frames": 52,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 12,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 32,
+   "length": 20,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Roll",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.05,
+    0.0
+   ],
+   "radius": 1.05,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Roll",
+    "damage": 5,
+    "bkb": 8.0,
+    "kbs": 0.55,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

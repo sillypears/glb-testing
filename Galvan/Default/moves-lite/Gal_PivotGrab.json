@@ -1,0 +1,74 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_PivotGrab",
+ "animation": "AN_Gal_Pivot_Grab",
+ "fps": 60.0,
+ "animFrames": 53,
+ "frames": 54,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 11,
+   "length": 43,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Front",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.25
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 10,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Back",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.3
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 10,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

@@ -1,0 +1,37 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Nspecial",
+ "animation": "AN_Gal_NSpecial",
+ "fps": 60.0,
+ "animFrames": 108,
+ "frames": 108,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 23,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 24,
+   "length": 32,
+   "iasa": 21
+  },
+  {
+   "name": "Cooldown",
+   "start": 60,
+   "length": 48,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Gal_Default.glb"
+}

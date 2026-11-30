@@ -1,0 +1,95 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Dtilt",
+ "animation": "AN_Ran_DTilt",
+ "fps": 60.0,
+ "animFrames": 32,
+ "frames": 33,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 5,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 9,
+   "length": 24,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dtilt Sour",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.4,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.08
+   ],
+   "radius": 0.35000000000000003,
+   "start": 5,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dtilt Sour",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.4,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Ankle",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.8
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dtilt Sweet",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.4,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

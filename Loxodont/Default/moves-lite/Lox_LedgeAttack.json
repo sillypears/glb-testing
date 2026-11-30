@@ -1,0 +1,95 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_LedgeAttack",
+ "animation": "AN_Lox_LedgeAttack",
+ "fps": 60.0,
+ "animFrames": 80,
+ "frames": 80,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 21,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 21,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 25,
+   "length": 55,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Axe Head",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 21,
+   "end": 24,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Axe Mid",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.2
+   ],
+   "radius": 0.6,
+   "start": 21,
+   "end": 24,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 21,
+   "end": 22,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

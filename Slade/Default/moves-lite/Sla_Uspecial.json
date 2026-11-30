@@ -1,0 +1,158 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Uspecial",
+ "animation": "AN_Sla_USpecial",
+ "fps": 60.0,
+ "animFrames": 111,
+ "frames": 110,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 40,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 49,
+   "length": 61,
+   "iasa": 43
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip Early",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 14,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base Early",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 9,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 14,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arm Early",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 14,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.5,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 1
+   }
+  },
+  {
+   "name": "Base Late",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 1
+   }
+  },
+  {
+   "name": "Arm Late",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 1
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

@@ -1,0 +1,158 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Utilt",
+ "animation": "AN_Lox_UTilt",
+ "fps": 60.0,
+ "animFrames": 50,
+ "frames": 49,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 34,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Axe Head Early",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 6,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 9,
+    "bkb": 7.0,
+    "kbs": 0.75,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Axe Mid Early",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 6,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 9,
+    "bkb": 7.0,
+    "kbs": 0.75,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Axe Head Mid",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Mid",
+    "damage": 8,
+    "bkb": 6.5,
+    "kbs": 0.65,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Axe Mid Mid",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Mid",
+    "damage": 8,
+    "bkb": 6.5,
+    "kbs": 0.65,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Axe Head Late",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.55,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Axe Mid Late",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.55,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

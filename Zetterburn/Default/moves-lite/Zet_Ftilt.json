@@ -1,0 +1,389 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Ftilt",
+ "animation": "AN_Zet_Ftilt",
+ "fps": 60.0,
+ "animFrames": 107,
+ "frames": 105,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 8,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 9,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 11,
+   "length": 28,
+   "iasa": 22
+  },
+  {
+   "name": "Active 1 Up",
+   "start": 41,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2 Up",
+   "start": 42,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Up",
+   "start": 44,
+   "length": 28,
+   "iasa": 22
+  },
+  {
+   "name": "Active 1 Down",
+   "start": 74,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2 Down",
+   "start": 75,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Down",
+   "start": 77,
+   "length": 28,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Linking Hit Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Linking Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Linking Hit Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Linking Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Linking Hit Scapula",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Linking Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Hit Front",
+   "bone": "Root",
+   "offset": [
+    1.8,
+    0.75,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 9,
+   "end": 11,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.825,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Hit Mid",
+   "bone": "Root",
+   "offset": [
+    0.8,
+    0.6,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 9,
+   "end": 11,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.825,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Linking Hit Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "radius": 0.4,
+   "start": 41,
+   "end": 41,
+   "window": "Active 1 Up",
+   "clamp": true,
+   "hit": {
+    "name": "Linking Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Linking Hit Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 41,
+   "end": 41,
+   "window": "Active 1 Up",
+   "clamp": true,
+   "hit": {
+    "name": "Linking Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Linking Hit Scapula",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 41,
+   "end": 41,
+   "window": "Active 1 Up",
+   "clamp": true,
+   "hit": {
+    "name": "Linking Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Hit Front Up",
+   "bone": "Root",
+   "offset": [
+    1.6,
+    1.5,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 42,
+   "end": 44,
+   "window": "Active 2 Up",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.825,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Hit Mid Up",
+   "bone": "Root",
+   "offset": [
+    0.7,
+    1.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 42,
+   "end": 44,
+   "window": "Active 2 Up",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.825,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Linking Hit Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "radius": 0.4,
+   "start": 74,
+   "end": 74,
+   "window": "Active 1 Down",
+   "clamp": true,
+   "hit": {
+    "name": "Linking Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Linking Hit Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 74,
+   "end": 74,
+   "window": "Active 1 Down",
+   "clamp": true,
+   "hit": {
+    "name": "Linking Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Linking Hit Scapula",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 74,
+   "end": 74,
+   "window": "Active 1 Down",
+   "clamp": true,
+   "hit": {
+    "name": "Linking Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Hit Front Down",
+   "bone": "Root",
+   "offset": [
+    1.6,
+    0.3,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 75,
+   "end": 77,
+   "window": "Active 2 Down",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.825,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Hit Mid Down",
+   "bone": "Root",
+   "offset": [
+    0.7,
+    0.4,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 75,
+   "end": 77,
+   "window": "Active 2 Down",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 4,
+    "bkb": 4.5,
+    "kbs": 0.825,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

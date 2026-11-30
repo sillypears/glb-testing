@@ -1,0 +1,53 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Uthrow",
+ "animation": "AN_Lar_UThrow",
+ "fps": 60.0,
+ "animFrames": 61,
+ "frames": 61,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 24,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 25,
+   "length": 36,
+   "iasa": 29
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Uthrow",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    1.4,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 24,
+   "end": 24,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 4,
+    "bkb": 10.5,
+    "kbs": 0.65,
+    "angle": 105
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

@@ -1,0 +1,92 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Nspecial",
+ "animation": "AN_Zet_NSpecial",
+ "fps": 60.0,
+ "animFrames": 86,
+ "frames": 86,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Charging",
+   "start": 1,
+   "length": 35,
+   "iasa": -1
+  },
+  {
+   "name": "Charged Active",
+   "start": 36,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Charged Recovery",
+   "start": 39,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Uncharged Active",
+   "start": 63,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Uncharged Recovery",
+   "start": 65,
+   "length": 21,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Charged",
+   "bone": "Root",
+   "offset": [
+    -0.12,
+    0.9,
+    0.0
+   ],
+   "radius": 1.4000000000000001,
+   "start": 36,
+   "end": 38,
+   "window": "Charged Active",
+   "clamp": false,
+   "hit": {
+    "name": "Charged",
+    "damage": 10,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 362
+   }
+  },
+  {
+   "name": "Uncharged",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 63,
+   "end": 65,
+   "window": "Uncharged Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uncharged",
+    "damage": 2,
+    "bkb": 7.0,
+    "kbs": 0.075,
+    "angle": 362
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

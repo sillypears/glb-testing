@@ -1,0 +1,74 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Gou_Dtilt",
+ "animation": "AN_Gou_DTilt",
+ "fps": 60.0,
+ "animFrames": 38,
+ "frames": 38,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 12,
+   "length": 26,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.6,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 6,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 7,
+    "bkb": 8.0,
+    "kbs": 0.1,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Late",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.6,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 6.5,
+    "kbs": 0.1,
+    "angle": 20
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

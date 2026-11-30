@@ -1,0 +1,74 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Bthrow",
+ "animation": "AN_Wra_BThrow",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 46,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 19,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 17,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 28,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Normal Hit",
+   "bone": "Root",
+   "offset": [
+    -0.9,
+    0.4,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bthrow",
+    "damage": 5,
+    "bkb": 7.0,
+    "kbs": 0.45,
+    "angle": 125
+   }
+  },
+  {
+   "name": "Spike",
+   "bone": "Root",
+   "offset": [
+    -0.9,
+    0.4,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Spike",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.15,
+    "angle": 260
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

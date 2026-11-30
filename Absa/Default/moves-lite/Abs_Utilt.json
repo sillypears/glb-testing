@@ -1,0 +1,137 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_Utilt",
+ "animation": "AN_Abs_UTilt",
+ "fps": 60.0,
+ "animFrames": 48,
+ "frames": 47,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 30,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Center",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.5,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 10,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 0.7,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Early Front",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    1.9,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 10,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 0.7,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Early Back",
+   "bone": "Root",
+   "offset": [
+    -1.0,
+    1.9,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 10,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 0.7,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Early Bottom",
+   "bone": "Root",
+   "offset": [
+    -0.45,
+    0.85,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 10,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 0.7,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Late",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.5,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.45,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Abs_Default.glb"
+}

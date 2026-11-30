@@ -1,0 +1,161 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Ustrong",
+ "animation": "AN_Gal_UStrong",
+ "fps": 60.0,
+ "animFrames": 131,
+ "frames": 131,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 8,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 68,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 75,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 81,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 91,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 93,
+   "length": 38,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Top 1",
+   "bone": "Plate2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 75,
+   "end": 75,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 12,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Back 1",
+   "bone": "Root_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 75,
+   "end": 75,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 12,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Front 1",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 75,
+   "end": 75,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 12,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Tip 1",
+   "bone": "Plate2_L",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 75,
+   "end": 75,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 12,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Landing",
+   "bone": "Root",
+   "offset": [
+    -1.0,
+    0.5,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 91,
+   "end": 91,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.35,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

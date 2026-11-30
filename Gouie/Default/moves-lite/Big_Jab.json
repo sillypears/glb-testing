@@ -1,0 +1,200 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Jab",
+ "animation": "AN_Big_Jab",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 3,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 5,
+   "length": 22,
+   "iasa": 18
+  },
+  {
+   "name": "Startup 2",
+   "start": 30,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 33,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 35,
+   "length": 25,
+   "iasa": 20
+  },
+  {
+   "name": "Startup 3",
+   "start": 65,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 69,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3",
+   "start": 75,
+   "length": 45,
+   "iasa": 28
+  },
+  {
+   "name": "Hit Recovery 3",
+   "start": 75,
+   "length": 45,
+   "iasa": 5
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Jab 1",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 3,
+   "end": 3,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 1 Inner",
+   "bone": "Elbow_L",
+   "offset": [
+    -0.5,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 3,
+   "end": 3,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2",
+   "bone": "Elbow_R",
+   "offset": [
+    0.25,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 33,
+   "end": 33,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Inner",
+   "bone": "Elbow_R",
+   "offset": [
+    -0.25,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 33,
+   "end": 33,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 3 Tip",
+   "bone": "Toes_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 69,
+   "end": 69,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 3",
+    "damage": 6,
+    "bkb": 5.5,
+    "kbs": 0.6,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Jab 3 Base",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 69,
+   "end": 69,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 3",
+    "damage": 6,
+    "bkb": 5.5,
+    "kbs": 0.6,
+    "angle": 75
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

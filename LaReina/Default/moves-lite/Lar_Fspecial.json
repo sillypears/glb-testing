@@ -1,0 +1,173 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Fspecial",
+ "animation": "AN_Lar_FSpecial",
+ "fps": 60.0,
+ "animFrames": 293,
+ "frames": 293,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 23,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 23,
+   "length": 17,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Start",
+   "start": 40,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Grounded Recovery",
+   "start": 60,
+   "length": 35,
+   "iasa": 22
+  },
+  {
+   "name": "Special Fall",
+   "start": 100,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 115,
+   "length": 22,
+   "iasa": 15
+  },
+  {
+   "name": "Grab Startup",
+   "start": 140,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Fthrow Startup",
+   "start": 160,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Fthrow Leap",
+   "start": 169,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Fthrow Fall",
+   "start": 181,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Fthrow Active",
+   "start": 215,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Fthrow Recovery",
+   "start": 216,
+   "length": 30,
+   "iasa": 12
+  },
+  {
+   "name": "Fthrow Recovery Special",
+   "start": 216,
+   "length": 45,
+   "iasa": 30
+  },
+  {
+   "name": "Dthrow Startup",
+   "start": 250,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Dthrow Active",
+   "start": 262,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Dthrow Recovery",
+   "start": 263,
+   "length": 30,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Front",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 23,
+   "end": 23,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Grab KB",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Fthrow",
+   "bone": "Root",
+   "offset": [
+    -0.9,
+    0.5,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 215,
+   "end": 215,
+   "window": "Fthrow Active",
+   "clamp": false,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 12,
+    "bkb": 10.0,
+    "kbs": 0.8,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Dthrow",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.4,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 262,
+   "end": 262,
+   "window": "Dthrow Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dthrow",
+    "damage": 10,
+    "bkb": 6.0,
+    "kbs": 0.625,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

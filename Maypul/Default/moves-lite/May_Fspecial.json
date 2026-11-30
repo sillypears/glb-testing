@@ -1,0 +1,146 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Fspecial",
+ "animation": "AN_May_FSpecial",
+ "fps": 60.0,
+ "animFrames": 109,
+ "frames": 112,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 8,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Start",
+   "start": 16,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Active Reverse",
+   "start": 90,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Start Reverse",
+   "start": 98,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Grounded Recovery",
+   "start": 26,
+   "length": 29,
+   "iasa": 14
+  },
+  {
+   "name": "Special Fall",
+   "start": 56,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 72,
+   "length": 18,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front",
+   "bone": "Chest_M",
+   "offset": [
+    -0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fspecial",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.3,
+    "angle": 120
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fspecial",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.3,
+    "angle": 120
+   }
+  },
+  {
+   "name": "Front",
+   "bone": "Chest_M",
+   "offset": [
+    -0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 90,
+   "end": 97,
+   "window": "Active Reverse",
+   "clamp": true,
+   "hit": {
+    "name": "Fspecial",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.3,
+    "angle": 120
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 90,
+   "end": 97,
+   "window": "Active Reverse",
+   "clamp": true,
+   "hit": {
+    "name": "Fspecial",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.3,
+    "angle": 120
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

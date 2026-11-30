@@ -1,0 +1,116 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Fair",
+ "animation": "AN_For_FAir",
+ "fps": 60.0,
+ "animFrames": 33,
+ "frames": 33,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 8,
+   "length": 25,
+   "iasa": 14
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Foot",
+   "bone": "Toes_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fair",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Knee",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fair",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 6,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fair",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Low",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    0.6,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Fair",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

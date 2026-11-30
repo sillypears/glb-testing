@@ -1,0 +1,80 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_DspecialAir",
+ "animation": "AN_May_DSpecialAir",
+ "fps": 60.0,
+ "animFrames": 52,
+ "frames": 52,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 13,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 21,
+   "length": 11,
+   "iasa": 11
+  },
+  {
+   "name": "Landing",
+   "start": 32,
+   "length": 20,
+   "iasa": 13
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Bottom",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 20,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dspecial",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.5,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Top",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 20,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dspecial",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.5,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

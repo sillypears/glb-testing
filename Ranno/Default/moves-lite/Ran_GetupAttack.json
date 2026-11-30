@@ -1,0 +1,212 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_GetupAttack",
+ "animation": "AN_Ran_Getup_Attack",
+ "fps": 60.0,
+ "animFrames": 62,
+ "frames": 62,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 18,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 20,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 27,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 29,
+   "length": 33,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Gattack Ankle L",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 18,
+   "end": 19,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gattack Ankle R",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 18,
+   "end": 19,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gattack Knee L",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 18,
+   "end": 19,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gattack Knee R",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 18,
+   "end": 19,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gattack Ankle L",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 27,
+   "end": 28,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gattack Ankle R",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 27,
+   "end": 28,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gattack Knee L",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 27,
+   "end": 28,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gattack Knee R",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 27,
+   "end": 28,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

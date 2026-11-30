@@ -1,0 +1,116 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_LedgeAttack",
+ "animation": "AN_Gal_LedgeAttack",
+ "fps": 60.0,
+ "animFrames": 64,
+ "frames": 64,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 23,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 23,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 27,
+   "length": 37,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tail Tip",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 23,
+   "end": 23,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tail Mid",
+   "bone": "Tail3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 23,
+   "end": 23,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tail Base",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 23,
+   "end": 23,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Chest",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 23,
+   "end": 23,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

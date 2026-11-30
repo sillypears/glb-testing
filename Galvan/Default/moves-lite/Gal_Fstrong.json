@@ -1,0 +1,446 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Fstrong",
+ "animation": "AN_Gal_FStrong",
+ "fps": 60.0,
+ "animFrames": 231,
+ "frames": 231,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 10,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 70,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 181,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 187,
+   "length": 44,
+   "iasa": 35
+  },
+  {
+   "name": "Active Up",
+   "start": 79,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Up",
+   "start": 85,
+   "length": 44,
+   "iasa": 35
+  },
+  {
+   "name": "Active Down",
+   "start": 130,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Down",
+   "start": 136,
+   "length": 44,
+   "iasa": 35
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip Early",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.7
+   ],
+   "radius": 0.4,
+   "start": 181,
+   "end": 183,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.9,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist Early",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 181,
+   "end": 183,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.9,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow Early",
+   "bone": "Elbow_L",
+   "offset": [
+    -0.3,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 181,
+   "end": 183,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.9,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.7
+   ],
+   "radius": 0.35000000000000003,
+   "start": 184,
+   "end": 184,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist Late",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 184,
+   "end": 184,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow Late",
+   "bone": "Elbow_L",
+   "offset": [
+    -0.3,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 184,
+   "end": 184,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Early",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.7
+   ],
+   "radius": 0.4,
+   "start": 79,
+   "end": 81,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.9,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist Early",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 79,
+   "end": 81,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.9,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow Early",
+   "bone": "Elbow_L",
+   "offset": [
+    -0.3,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 79,
+   "end": 81,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.9,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.7
+   ],
+   "radius": 0.35000000000000003,
+   "start": 82,
+   "end": 82,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist Late",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 82,
+   "end": 82,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow Late",
+   "bone": "Elbow_L",
+   "offset": [
+    -0.3,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 82,
+   "end": 82,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Early",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.7
+   ],
+   "radius": 0.4,
+   "start": 130,
+   "end": 132,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.9,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist Early",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 130,
+   "end": 132,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.9,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow Early",
+   "bone": "Elbow_L",
+   "offset": [
+    -0.3,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 130,
+   "end": 132,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.9,
+    "kbs": 1.05,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.7
+   ],
+   "radius": 0.35000000000000003,
+   "start": 133,
+   "end": 133,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist Late",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 133,
+   "end": 133,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow Late",
+   "bone": "Elbow_L",
+   "offset": [
+    -0.3,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 133,
+   "end": 133,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

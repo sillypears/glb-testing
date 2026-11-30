@@ -1,0 +1,746 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Dair",
+ "animation": "AN_Big_DAir",
+ "fps": 60.0,
+ "animFrames": 52,
+ "frames": 52,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 4,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 7,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 10,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 13,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 5",
+   "start": 16,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 6",
+   "start": 19,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 7",
+   "start": 22,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 8",
+   "start": 25,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 27,
+   "length": 25,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip G",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 4,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip A",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 4,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base G",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 4,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base A",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 4,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip G",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 7,
+   "end": 7,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip A",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 7,
+   "end": 7,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base G",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 7,
+   "end": 7,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base A",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 7,
+   "end": 7,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip G",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 10,
+   "end": 10,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip A",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 10,
+   "end": 10,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base G",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 10,
+   "end": 10,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base A",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 10,
+   "end": 10,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip G",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 13,
+   "end": 13,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip A",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 13,
+   "end": 13,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base G",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 13,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base A",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 13,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip G",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 16,
+   "end": 16,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip A",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 16,
+   "end": 16,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base G",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 16,
+   "end": 16,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base A",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 16,
+   "end": 16,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip G",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 19,
+   "end": 19,
+   "window": "Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip A",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 19,
+   "end": 19,
+   "window": "Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base G",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 19,
+   "end": 19,
+   "window": "Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base A",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 19,
+   "end": 19,
+   "window": "Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip G",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 22,
+   "end": 22,
+   "window": "Active 7",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip A",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 22,
+   "end": 22,
+   "window": "Active 7",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base G",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 22,
+   "end": 22,
+   "window": "Active 7",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base A",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 22,
+   "end": 22,
+   "window": "Active 7",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Tip G",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 25,
+   "end": 25,
+   "window": "Active 8",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip A",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 25,
+   "end": 25,
+   "window": "Active 8",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Base G",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 25,
+   "end": 25,
+   "window": "Active 8",
+   "clamp": false,
+   "hit": {
+    "name": "Grounded",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base A",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 25,
+   "end": 25,
+   "window": "Active 8",
+   "clamp": false,
+   "hit": {
+    "name": "Aerial",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 30
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

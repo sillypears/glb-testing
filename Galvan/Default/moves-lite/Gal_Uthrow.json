@@ -1,0 +1,53 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Uthrow",
+ "animation": "AN_Gal_UThrow",
+ "fps": 60.0,
+ "animFrames": 53,
+ "frames": 53,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 17,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 17,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 35,
+   "iasa": 29
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tail",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 4,
+    "bkb": 12.0,
+    "kbs": 0.4,
+    "angle": 103
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

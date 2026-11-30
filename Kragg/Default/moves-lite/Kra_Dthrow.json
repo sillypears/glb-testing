@@ -1,0 +1,53 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Dthrow",
+ "animation": "AN_Kra_DThrow",
+ "fps": 60.0,
+ "animFrames": 41,
+ "frames": 41,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 14,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 26,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Slam",
+   "bone": "Root",
+   "offset": [
+    0.4,
+    0.8,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Dthrow",
+    "damage": 3,
+    "bkb": 6.9,
+    "kbs": 0.25,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

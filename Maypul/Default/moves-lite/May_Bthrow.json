@@ -1,0 +1,53 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Bthrow",
+ "animation": "AN_May_BThrow",
+ "fps": 60.0,
+ "animFrames": 55,
+ "frames": 60,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 17,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 42,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Bthrow",
+   "bone": "Root",
+   "offset": [
+    -0.4,
+    1.0,
+    0.0
+   ],
+   "radius": 1.0,
+   "start": 17,
+   "end": 18,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Bthrow",
+    "damage": 4,
+    "bkb": 9.5,
+    "kbs": 0.35,
+    "angle": 130
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

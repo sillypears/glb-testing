@@ -1,0 +1,137 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Fair",
+ "animation": "AN_Zet_FAir",
+ "fps": 60.0,
+ "animFrames": 34,
+ "frames": 43,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 13,
+   "length": 30,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweetspot",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.2
+   ],
+   "radius": 0.35000000000000003,
+   "start": 11,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 11,
+    "bkb": 5.0,
+    "kbs": 0.88,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Sourspot Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.3,
+   "start": 10,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.44,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sourspot Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.44,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sourspot Scapula",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 10,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.44,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sourspot Filler",
+   "bone": "Root",
+   "offset": [
+    1.05,
+    1.45,
+    0.0
+   ],
+   "radius": 0.85,
+   "start": 11,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 6,
+    "bkb": 5.0,
+    "kbs": 0.44,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

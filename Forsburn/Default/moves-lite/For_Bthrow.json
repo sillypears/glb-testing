@@ -1,0 +1,53 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Bthrow",
+ "animation": "AN_For_BThrow",
+ "fps": 60.0,
+ "animFrames": 64,
+ "frames": 63,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 30,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 31,
+   "length": 32,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dagger",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "radius": 0.7000000000000001,
+   "start": 30,
+   "end": 30,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Bthrow",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.5,
+    "angle": 145
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

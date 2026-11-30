@@ -1,0 +1,128 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_GetupAttack",
+ "animation": "AN_Lox_GetupAttack",
+ "fps": 60.0,
+ "animFrames": 65,
+ "frames": 65,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 15,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 17,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 27,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 29,
+   "length": 36,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Axe Head",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 15,
+   "end": 16,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Axe Mid",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 16,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Axe Head",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 27,
+   "end": 28,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Axe Mid",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.6,
+   "start": 27,
+   "end": 28,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

@@ -1,0 +1,55 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Dspecial",
+ "animation": "AN_Fle_DSpecial",
+ "fps": 60.0,
+ "animFrames": 114,
+ "frames": 122,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Dodge",
+   "start": 5,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Drawing Bow",
+   "start": 15,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 27,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 28,
+   "length": 42,
+   "iasa": 42
+  },
+  {
+   "name": "Whiff Landing",
+   "start": 90,
+   "length": 32,
+   "iasa": 22
+  },
+  {
+   "name": "Landing",
+   "start": 90,
+   "length": 24,
+   "iasa": 8
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Fle_Default.glb"
+}

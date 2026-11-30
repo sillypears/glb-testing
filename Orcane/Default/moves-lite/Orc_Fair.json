@@ -1,0 +1,176 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Fair",
+ "animation": "AN_Orc_FAir",
+ "fps": 60.0,
+ "animFrames": 58,
+ "frames": 60,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Blowing Bubbles",
+   "start": 8,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active Slow",
+   "start": 16,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active Medium",
+   "start": 16,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active Fast",
+   "start": 16,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 32,
+   "length": 28,
+   "iasa": 19
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Medium Mid",
+   "bone": "Spine3_M",
+   "offset": [
+    -0.1,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 16,
+   "end": 31,
+   "window": "Active Medium",
+   "clamp": false,
+   "hit": {
+    "name": "Weak",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Medium Top",
+   "bone": "Spine3_M",
+   "offset": [
+    0.0,
+    0.45,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 16,
+   "end": 31,
+   "window": "Active Medium",
+   "clamp": false,
+   "hit": {
+    "name": "Weak",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Medium Bottom",
+   "bone": "Spine3_M",
+   "offset": [
+    0.0,
+    -0.45,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 16,
+   "end": 31,
+   "window": "Active Medium",
+   "clamp": false,
+   "hit": {
+    "name": "Weak",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Fast Mid",
+   "bone": "Spine3_M",
+   "offset": [
+    -0.1,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 16,
+   "end": 31,
+   "window": "Active Fast",
+   "clamp": false,
+   "hit": {
+    "name": "Strong",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.95,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Fast Top",
+   "bone": "Spine3_M",
+   "offset": [
+    0.0,
+    0.45,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 16,
+   "end": 31,
+   "window": "Active Fast",
+   "clamp": false,
+   "hit": {
+    "name": "Strong",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.95,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Fast Bottom",
+   "bone": "Spine3_M",
+   "offset": [
+    0.0,
+    -0.45,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 16,
+   "end": 31,
+   "window": "Active Fast",
+   "clamp": false,
+   "hit": {
+    "name": "Strong",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.95,
+    "angle": 135
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

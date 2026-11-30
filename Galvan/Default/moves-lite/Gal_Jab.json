@@ -1,0 +1,356 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Jab",
+ "animation": "AN_Gal_Jab",
+ "fps": 60.0,
+ "animFrames": 150,
+ "frames": 150,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 5,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 7,
+   "length": 26,
+   "iasa": 15
+  },
+  {
+   "name": "Startup 2",
+   "start": 40,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 45,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 50,
+   "length": 24,
+   "iasa": 17
+  },
+  {
+   "name": "Startup 3",
+   "start": 90,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop 1",
+   "start": 97,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop 2",
+   "start": 100,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop 3",
+   "start": 103,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop 4",
+   "start": 106,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop 5",
+   "start": 109,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Finisher Startup",
+   "start": 113,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Finisher Active",
+   "start": 117,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Finisher Recovery",
+   "start": 119,
+   "length": 31,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist 1",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 1 KB",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow 1",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 1 KB",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder 1",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 1 KB",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist 2",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 45,
+   "end": 45,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 2 KB",
+    "damage": 4,
+    "bkb": 4.6,
+    "kbs": 0.38,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Elbow 2",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 45,
+   "end": 45,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 2 KB",
+    "damage": 4,
+    "bkb": 4.6,
+    "kbs": 0.38,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Shoulder 2",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 45,
+   "end": 45,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 2 KB",
+    "damage": 4,
+    "bkb": 4.6,
+    "kbs": 0.38,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 97,
+   "end": 97,
+   "window": "Active Loop 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multi",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 100,
+   "end": 100,
+   "window": "Active Loop 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multi",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 103,
+   "end": 103,
+   "window": "Active Loop 3",
+   "clamp": true,
+   "hit": {
+    "name": "Multi",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 106,
+   "end": 106,
+   "window": "Active Loop 4",
+   "clamp": true,
+   "hit": {
+    "name": "Multi",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 109,
+   "end": 109,
+   "window": "Active Loop 5",
+   "clamp": true,
+   "hit": {
+    "name": "Multi",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Finisher",
+   "bone": "Root",
+   "offset": [
+    1.6,
+    0.85,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 117,
+   "end": 117,
+   "window": "Finisher Active",
+   "clamp": false,
+   "hit": {
+    "name": "Finisher",
+    "damage": 3,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

@@ -1,0 +1,140 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Dstrong",
+ "animation": "AN_Orc_DStrong",
+ "fps": 60.0,
+ "animFrames": 169,
+ "frames": 178,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 4,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 64,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 66,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 70,
+   "length": 54,
+   "iasa": 42
+  },
+  {
+   "name": "Empowered Active",
+   "start": 120,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Recovery",
+   "start": 124,
+   "length": 54,
+   "iasa": 42
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Normal Front",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    0.4,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 66,
+   "end": 69,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal",
+    "damage": 9,
+    "bkb": 7.0,
+    "kbs": 1.05,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Normal Back",
+   "bone": "Root",
+   "offset": [
+    -1.0,
+    0.4,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 66,
+   "end": 69,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal",
+    "damage": 9,
+    "bkb": 7.0,
+    "kbs": 1.05,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Puddle Front",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    2.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 120,
+   "end": 123,
+   "window": "Empowered Active",
+   "clamp": false,
+   "hit": {
+    "name": "Puddle",
+    "damage": 14,
+    "bkb": 7.0,
+    "kbs": 1.05,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Puddle Back",
+   "bone": "Root",
+   "offset": [
+    -1.0,
+    2.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 120,
+   "end": 123,
+   "window": "Empowered Active",
+   "clamp": false,
+   "hit": {
+    "name": "Puddle",
+    "damage": 14,
+    "bkb": 7.0,
+    "kbs": 1.05,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

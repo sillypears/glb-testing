@@ -1,0 +1,95 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_GetupSpecial",
+ "animation": "AN_Zet_Getup_Special",
+ "fps": 60.0,
+ "animFrames": 89,
+ "frames": 89,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 36,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 45,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 49,
+   "length": 40,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Gspecial Wrist R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 45,
+   "end": 48,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 7,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gspecial Wrist L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 45,
+   "end": 48,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 7,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Gspecial Center",
+   "bone": "None",
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 45,
+   "end": 48,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 7,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

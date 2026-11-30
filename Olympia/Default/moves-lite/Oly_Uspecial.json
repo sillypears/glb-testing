@@ -1,0 +1,254 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Uspecial",
+ "animation": "AN_Oly_USpecial",
+ "fps": 60.0,
+ "animFrames": 98,
+ "frames": 98,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 7,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 11,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 14,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 17,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 5",
+   "start": 20,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 6",
+   "start": 23,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 26,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 7",
+   "start": 29,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 33,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 48,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 62,
+   "length": 36,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Launcher",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 7,
+   "end": 7,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Launcher",
+    "damage": 1,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 11,
+   "end": 11,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 14,
+   "end": 14,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 17,
+   "end": 17,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 20,
+   "end": 20,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 23,
+   "end": 23,
+   "window": "Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 7.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Ankle",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 29,
+   "end": 29,
+   "window": "Active 7",
+   "clamp": false,
+   "hit": {
+    "name": "Final",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.82,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_L",
+   "offset": [
+    -0.15,
+    0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 29,
+   "end": 29,
+   "window": "Active 7",
+   "clamp": false,
+   "hit": {
+    "name": "Final",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.82,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

@@ -1,0 +1,74 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Uthrow",
+ "animation": "AN_May_UThrow",
+ "fps": 60.0,
+ "animFrames": 66,
+ "frames": 66,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 26,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 26,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 28,
+   "length": 38,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tail Tip",
+   "bone": "Tail4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 26,
+   "end": 27,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.45,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Hips",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 26,
+   "end": 27,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.45,
+    "angle": 85
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

@@ -1,0 +1,158 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Uair",
+ "animation": "AN_For_UAir",
+ "fps": 60.0,
+ "animFrames": 49,
+ "frames": 49,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 7,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 32,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Body Early",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 7,
+   "end": 10,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Base",
+    "damage": 6,
+    "bkb": 4.25,
+    "kbs": 0.75,
+    "angle": 77
+   }
+  },
+  {
+   "name": "Tip Early",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.6
+   ],
+   "radius": 0.45,
+   "start": 7,
+   "end": 10,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Tip",
+    "damage": 7,
+    "bkb": 4.25,
+    "kbs": 0.85,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Base Early",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.5,
+   "start": 7,
+   "end": 10,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Base",
+    "damage": 6,
+    "bkb": 4.25,
+    "kbs": 0.75,
+    "angle": 77
+   }
+  },
+  {
+   "name": "Body Late",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 11,
+   "end": 16,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Base",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.5,
+    "angle": 72
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.6
+   ],
+   "radius": 0.4,
+   "start": 11,
+   "end": 16,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Tip",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.55,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Base Late",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.45,
+   "start": 11,
+   "end": 16,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Base",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.5,
+    "angle": 72
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

@@ -1,0 +1,170 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_GetupSpecial",
+ "animation": "AN_Sla_GetupSpecial",
+ "fps": 60.0,
+ "animFrames": 100,
+ "frames": 100,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 21,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop",
+   "start": 21,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Finisher Startup",
+   "start": 35,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Finisher Active",
+   "start": 37,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 41,
+   "length": 59,
+   "iasa": 36
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip Multihit",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.5,
+   "start": 21,
+   "end": 21,
+   "window": "Active Loop",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 180
+   }
+  },
+  {
+   "name": "Base Multihit",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 21,
+   "end": 21,
+   "window": "Active Loop",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 180
+   }
+  },
+  {
+   "name": "Arm Multihit",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 21,
+   "end": 21,
+   "window": "Active Loop",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 180
+   }
+  },
+  {
+   "name": "Tip Final",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.5,
+   "start": 37,
+   "end": 37,
+   "window": "Finisher Active",
+   "clamp": false,
+   "hit": {
+    "name": "Final",
+    "damage": 3,
+    "bkb": 7.5,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base Final",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 37,
+   "end": 37,
+   "window": "Finisher Active",
+   "clamp": false,
+   "hit": {
+    "name": "Final",
+    "damage": 3,
+    "bkb": 7.5,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arm Final",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 37,
+   "end": 37,
+   "window": "Finisher Active",
+   "clamp": false,
+   "hit": {
+    "name": "Final",
+    "damage": 3,
+    "bkb": 7.5,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

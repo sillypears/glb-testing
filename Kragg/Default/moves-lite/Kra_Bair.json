@@ -1,0 +1,158 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Bair",
+ "animation": "AN_Kra_BAir",
+ "fps": 60.0,
+ "animFrames": 35,
+ "frames": 37,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 7,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 22,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Mid",
+   "bone": "Chest_M",
+   "offset": [
+    -0.7,
+    0.1,
+    0.0
+   ],
+   "radius": 0.9500000000000001,
+   "start": 7,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.55,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Early Top",
+   "bone": "Chest_M",
+   "offset": [
+    -0.65,
+    0.8,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 7,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.55,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Early Bottom",
+   "bone": "Chest_M",
+   "offset": [
+    -0.65,
+    -0.6,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 7,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.55,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Late Mid",
+   "bone": "Chest_M",
+   "offset": [
+    -0.7,
+    0.1,
+    0.0
+   ],
+   "radius": 0.9500000000000001,
+   "start": 10,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.4,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Late Top",
+   "bone": "Chest_M",
+   "offset": [
+    -0.65,
+    0.8,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 10,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.4,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Late Bottom",
+   "bone": "Chest_M",
+   "offset": [
+    -0.65,
+    -0.6,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 10,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.4,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

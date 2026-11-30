@@ -1,0 +1,266 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Fspecial2",
+ "animation": "AN_Orc_FSpecial_V2",
+ "fps": 60.0,
+ "animFrames": 362,
+ "frames": 344,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Startup Empowered",
+   "start": 300,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 15,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1 Empowered",
+   "start": 315,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Startup 2",
+   "start": 35,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Startup 2 Empowered",
+   "start": 335,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 40,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2 Empowered",
+   "start": 340,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 44,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall Start",
+   "start": 62,
+   "length": 17,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 90,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 120,
+   "length": 35,
+   "iasa": 25
+  },
+  {
+   "name": "Bounce",
+   "start": 230,
+   "length": 45,
+   "iasa": 33
+  },
+  {
+   "name": "Quick Bounce",
+   "start": 180,
+   "length": 30,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Detect",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 15,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Detect",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.6,
+   "start": 315,
+   "end": 315,
+   "window": "Active 1 Empowered",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Hit 2 Base",
+   "bone": "Tail2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 40,
+   "end": 40,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.85,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Hit 2 Tip",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 40,
+   "end": 40,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.85,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Hit 2 Mid",
+   "bone": "Tail4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 40,
+   "end": 40,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.85,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Hit 2 Base Empowered",
+   "bone": "Tail2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 340,
+   "end": 340,
+   "window": "Active 2 Empowered",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2 Empowered",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.85,
+    "angle": 35
+   }
+  },
+  {
+   "name": "Hit 2 Tip Empowered",
+   "bone": "Tail6_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 340,
+   "end": 340,
+   "window": "Active 2 Empowered",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2 Empowered",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.85,
+    "angle": 35
+   }
+  },
+  {
+   "name": "Hit 2 Mid Empowered",
+   "bone": "Tail4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 340,
+   "end": 340,
+   "window": "Active 2 Empowered",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2 Empowered",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.85,
+    "angle": 35
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

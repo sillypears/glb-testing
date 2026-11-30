@@ -1,0 +1,65 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Fthrow",
+ "animation": "AN_Big_FThrow",
+ "fps": 60.0,
+ "animFrames": 61,
+ "frames": 61,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Rising",
+   "start": 8,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Falling",
+   "start": 30,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 35,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 36,
+   "length": 25,
+   "iasa": 12
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Slam",
+   "bone": "Root",
+   "offset": [
+    0.75,
+    0.5,
+    0.0
+   ],
+   "radius": 0.85,
+   "start": 35,
+   "end": 35,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Slam",
+    "damage": 4,
+    "bkb": 8.85,
+    "kbs": 0.4,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

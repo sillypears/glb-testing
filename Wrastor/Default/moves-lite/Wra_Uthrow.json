@@ -1,0 +1,53 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Uthrow",
+ "animation": "AN_Wra_UThrow",
+ "fps": 60.0,
+ "animFrames": 61,
+ "frames": 61,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 13,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 45,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hand",
+   "bone": "MiddleFinger1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 4,
+    "bkb": 12.0,
+    "kbs": 0.25,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

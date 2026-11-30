@@ -1,0 +1,179 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Dair",
+ "animation": "AN_For_DAir",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 43,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 11,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 27,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Reverse Prevention Hitbox",
+   "bone": "Weapon_R",
+   "offset": [
+    -0.1,
+    0.1,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Spike",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.46,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "radius": 0.5,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Spike",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.46,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Base Late",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Spike",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.46,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Elbow Late",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Spike",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.46,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Tip Early",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "radius": 0.5,
+   "start": 11,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 8,
+    "bkb": 4.8,
+    "kbs": 0.7,
+    "angle": 35
+   }
+  },
+  {
+   "name": "Base Early",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 11,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 8,
+    "bkb": 4.8,
+    "kbs": 0.7,
+    "angle": 35
+   }
+  },
+  {
+   "name": "Elbow Early",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.15,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 11,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 8,
+    "bkb": 4.8,
+    "kbs": 0.7,
+    "angle": 35
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

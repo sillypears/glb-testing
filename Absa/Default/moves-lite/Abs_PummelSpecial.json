@@ -1,0 +1,107 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_PummelSpecial",
+ "animation": "AN_Abs_Special_Pummel",
+ "fps": 60.0,
+ "animFrames": 38,
+ "frames": 38,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 10,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 14,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 18,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 22,
+   "length": 16,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 10,
+   "end": 10,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 14,
+   "end": 14,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 18,
+   "end": 18,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Abs_Default.glb"
+}

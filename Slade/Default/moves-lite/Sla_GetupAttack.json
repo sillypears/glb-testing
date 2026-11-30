@@ -1,0 +1,95 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_GetupAttack",
+ "animation": "AN_Sla_GetupAttack",
+ "fps": 60.0,
+ "animFrames": 80,
+ "frames": 80,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 17,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 17,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 23,
+   "length": 57,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tail Tip",
+   "bone": "Tail5_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tail Mid",
+   "bone": "Tail3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tail Base",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

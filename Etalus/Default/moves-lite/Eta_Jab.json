@@ -1,0 +1,257 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Jab",
+ "animation": "AN_Eta_Jab",
+ "fps": 60.0,
+ "animFrames": 117,
+ "frames": 117,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 5,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 7,
+   "length": 22,
+   "iasa": 18
+  },
+  {
+   "name": "Startup 2",
+   "start": 40,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 45,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 47,
+   "length": 27,
+   "iasa": 18
+  },
+  {
+   "name": "Startup 3",
+   "start": 80,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 86,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3",
+   "start": 89,
+   "length": 28,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Jab 1 Front",
+   "bone": "Mouth_M",
+   "offset": [
+    0.0,
+    0.0,
+    -0.3
+   ],
+   "radius": 0.55,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 1 Back",
+   "bone": "Mouth_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.45
+   ],
+   "radius": 0.7000000000000001,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Front",
+   "bone": "Mouth_M",
+   "offset": [
+    0.0,
+    -0.2,
+    -0.3
+   ],
+   "radius": 0.7000000000000001,
+   "start": 45,
+   "end": 45,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Jab 2 Back",
+   "bone": "Mouth_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.45
+   ],
+   "radius": 0.7000000000000001,
+   "start": 45,
+   "end": 45,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Jab 3 Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 86,
+   "end": 86,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3 Sweet",
+    "damage": 6,
+    "bkb": 6.5,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 3 High L",
+   "bone": "Palm_L",
+   "offset": [
+    0.0,
+    -0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 86,
+   "end": 86,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3 Sour",
+    "damage": 4,
+    "bkb": 5.0,
+    "kbs": 0.45,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Jab 3 High R",
+   "bone": "Palm_R",
+   "offset": [
+    0.0,
+    0.15,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 86,
+   "end": 86,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3 Sour",
+    "damage": 4,
+    "bkb": 5.0,
+    "kbs": 0.45,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Jab 3 L",
+   "bone": "Palm_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 87,
+   "end": 87,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3 Sweet",
+    "damage": 6,
+    "bkb": 6.5,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 3 R",
+   "bone": "Palm_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 87,
+   "end": 87,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3 Sweet",
+    "damage": 6,
+    "bkb": 6.5,
+    "kbs": 0.55,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

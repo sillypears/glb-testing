@@ -1,0 +1,176 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Utilt",
+ "animation": "AN_Oly_UTilt",
+ "fps": 60.0,
+ "animFrames": 49,
+ "frames": 49,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 5,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 12,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 14,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 16,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 30,
+   "iasa": 14
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Foot",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 6.5,
+    "kbs": 0.5,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Early Knee",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 5,
+   "end": 5,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 6,
+    "bkb": 6.5,
+    "kbs": 0.5,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Late Foot",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 14,
+   "end": 14,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 275
+   }
+  },
+  {
+   "name": "Late Knee",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 14,
+   "end": 14,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 275
+   }
+  },
+  {
+   "name": "Late Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 14,
+   "end": 14,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 275
+   }
+  },
+  {
+   "name": "Stomp",
+   "bone": "Root",
+   "offset": [
+    -0.85,
+    0.32,
+    -0.5
+   ],
+   "radius": 0.5,
+   "start": 16,
+   "end": 16,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Stomp",
+    "damage": 7,
+    "bkb": 8.0,
+    "kbs": 0.2,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

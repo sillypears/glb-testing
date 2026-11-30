@@ -1,0 +1,119 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Ustrong",
+ "animation": "AN_Oly_UStrong",
+ "fps": 60.0,
+ "animFrames": 132,
+ "frames": 131,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 4,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 64,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 75,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 77,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 79,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 85,
+   "length": 46,
+   "iasa": 36
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 75,
+   "end": 75,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 115
+   }
+  },
+  {
+   "name": "Hit 1 R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 75,
+   "end": 75,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 115
+   }
+  },
+  {
+   "name": "Hit 2",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.7,
+    0.0
+   ],
+   "radius": 1.0,
+   "start": 79,
+   "end": 79,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 1.075,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

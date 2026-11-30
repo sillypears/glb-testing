@@ -1,0 +1,158 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Fair",
+ "animation": "AN_Kra_FAir",
+ "fps": 60.0,
+ "animFrames": 49,
+ "frames": 49,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 11,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 32,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Knee Early",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 11,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 5.0,
+    "kbs": 0.9,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Knee Late",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 7,
+    "bkb": 3.5,
+    "kbs": 0.8,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Ankle Early",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 11,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 5.0,
+    "kbs": 0.9,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Ankle Late",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 7,
+    "bkb": 3.5,
+    "kbs": 0.8,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Hip Early",
+   "bone": "Hip_L",
+   "offset": [
+    -0.2,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 11,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 5.0,
+    "kbs": 0.9,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Hip Late",
+   "bone": "Hip_L",
+   "offset": [
+    -0.2,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 7,
+    "bkb": 3.5,
+    "kbs": 0.8,
+    "angle": 40
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

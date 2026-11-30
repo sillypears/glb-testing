@@ -1,0 +1,74 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Dair",
+ "animation": "AN_Lox_DAir",
+ "fps": 60.0,
+ "animFrames": 49,
+ "frames": 49,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 15,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 30,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Low",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    -0.4,
+    0.0
+   ],
+   "radius": 0.85,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Stomp",
+    "damage": 13,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Stomp",
+    "damage": 13,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

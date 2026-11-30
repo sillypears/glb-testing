@@ -1,0 +1,86 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Fstrong",
+ "animation": "AN_Kra_FStrong",
+ "fps": 60.0,
+ "animFrames": 126,
+ "frames": 134,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 12,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 72,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 84,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 89,
+   "length": 45,
+   "iasa": 34
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Head",
+   "bone": "Horn1_M",
+   "offset": [
+    0.0,
+    -0.2,
+    -0.2
+   ],
+   "radius": 0.7000000000000001,
+   "start": 84,
+   "end": 88,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fstrong KB",
+    "damage": 18,
+    "bkb": 9.0,
+    "kbs": 1.15,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    -0.4
+   ],
+   "radius": 0.7000000000000001,
+   "start": 84,
+   "end": 88,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fstrong KB",
+    "damage": 18,
+    "bkb": 9.0,
+    "kbs": 1.15,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

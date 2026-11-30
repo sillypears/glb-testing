@@ -1,0 +1,95 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_DashGrab",
+ "animation": "AN_Eta_Dash_Grab",
+ "fps": 60.0,
+ "animFrames": 53,
+ "frames": 53,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 11,
+   "length": 42,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Front",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.08
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Back",
+   "bone": "Scapula_L",
+   "offset": [
+    0.65,
+    -0.4,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Front Low",
+   "bone": "Wrist_L",
+   "offset": [
+    -0.15,
+    -0.55,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

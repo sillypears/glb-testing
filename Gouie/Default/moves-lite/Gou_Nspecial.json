@@ -1,0 +1,242 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Gou_Nspecial",
+ "animation": "AN_Gou_NSpecial",
+ "fps": 60.0,
+ "animFrames": 512,
+ "frames": 512,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 12,
+   "length": 40,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 52,
+   "length": 30,
+   "iasa": 23
+  },
+  {
+   "name": "Eat Startup",
+   "start": 90,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Eat Recovery",
+   "start": 120,
+   "length": 40,
+   "iasa": 30
+  },
+  {
+   "name": "Shoot Startup",
+   "start": 180,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Shoot Active",
+   "start": 196,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Shoot Recovery",
+   "start": 197,
+   "length": 50,
+   "iasa": 25
+  },
+  {
+   "name": "Eating Article Small",
+   "start": 250,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Ate Article Small",
+   "start": 280,
+   "length": 20,
+   "iasa": 8
+  },
+  {
+   "name": "Eating Article Big",
+   "start": 90,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Ate Article Big",
+   "start": 120,
+   "length": 20,
+   "iasa": 8
+  },
+  {
+   "name": "Held Item Eat Startup",
+   "start": 330,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Eating Held Item Small",
+   "start": 342,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Ate Held Item Small",
+   "start": 372,
+   "length": 40,
+   "iasa": 30
+  },
+  {
+   "name": "Eating Held Item Big",
+   "start": 442,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Ate Held Item Big",
+   "start": 472,
+   "length": 40,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab",
+   "bone": "Root",
+   "offset": [
+    0.5,
+    1.05,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Hitgrab",
+   "bone": "Root",
+   "offset": [
+    0.5,
+    1.05,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Hitgrab",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Suck",
+   "bone": "Root",
+   "offset": [
+    1.95,
+    0.5,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Suck",
+    "damage": 0,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  },
+  {
+   "name": "Suck High",
+   "bone": "Root",
+   "offset": [
+    1.95,
+    1.5,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Suck High",
+    "damage": 0,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 180
+   }
+  },
+  {
+   "name": "Suck High Inner",
+   "bone": "Root",
+   "offset": [
+    1.45,
+    1.0,
+    0.0
+   ],
+   "radius": 1.0,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Suck High Inner",
+    "damage": 0,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 215
+   }
+  },
+  {
+   "name": "Detect",
+   "bone": "Root",
+   "offset": [
+    1.45,
+    1.0,
+    0.0
+   ],
+   "radius": 0.99,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

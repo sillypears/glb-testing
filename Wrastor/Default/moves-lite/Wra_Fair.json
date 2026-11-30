@@ -1,0 +1,95 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Fair",
+ "animation": "AN_Wra_FAir",
+ "fps": 60.0,
+ "animFrames": 38,
+ "frames": 38,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 8,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 12,
+   "length": 26,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.2
+   ],
+   "radius": 0.35000000000000003,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Base",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Base",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tipper",
+   "bone": "MiddleFinger1_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.12
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Tipper",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.5,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

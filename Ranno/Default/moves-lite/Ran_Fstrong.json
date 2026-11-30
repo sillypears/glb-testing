@@ -1,0 +1,128 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Fstrong",
+ "animation": "AN_Ran_FStrong",
+ "fps": 60.0,
+ "animFrames": 128,
+ "frames": 126,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 8,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 68,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 74,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 78,
+   "length": 48,
+   "iasa": 36
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sourspot Back",
+   "bone": "Root",
+   "offset": [
+    0.25,
+    1.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 74,
+   "end": 74,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sweetspot Top",
+   "bone": "Root",
+   "offset": [
+    1.5,
+    1.4,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 74,
+   "end": 77,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 12,
+    "bkb": 6.5,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sweetspot Bottom",
+   "bone": "Root",
+   "offset": [
+    1.5,
+    0.7,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 74,
+   "end": 77,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 12,
+    "bkb": 6.5,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sourspot Front",
+   "bone": "Root",
+   "offset": [
+    0.75,
+    1.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 74,
+   "end": 75,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

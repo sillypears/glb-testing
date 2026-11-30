@@ -1,0 +1,95 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_LedgeAttack",
+ "animation": "AN_Ran_Ledge_Attack",
+ "fps": 60.0,
+ "animFrames": 65,
+ "frames": 65,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 24,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 28,
+   "length": 37,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front",
+   "bone": "Root",
+   "offset": [
+    2.1,
+    0.25,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 24,
+   "end": 27,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "Root",
+   "offset": [
+    1.15,
+    0.25,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 24,
+   "end": 27,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Root",
+   "offset": [
+    0.2,
+    0.25,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 24,
+   "end": 27,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

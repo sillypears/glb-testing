@@ -1,0 +1,107 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_GetupSpecial",
+ "animation": "AN_Eta_GetupSpecial",
+ "fps": 60.0,
+ "animFrames": 140,
+ "frames": 140,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 20,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 80,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 90,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 100,
+   "length": 40,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Palm",
+   "bone": "Palm_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.25
+   ],
+   "radius": 0.7000000000000001,
+   "start": 90,
+   "end": 90,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 10,
+    "bkb": 9.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 90,
+   "end": 90,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 10,
+    "bkb": 9.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Scapula",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 90,
+   "end": 90,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 10,
+    "bkb": 9.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

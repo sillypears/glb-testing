@@ -1,0 +1,107 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Grab",
+ "animation": "AN_Orc_Grab",
+ "fps": 60.0,
+ "animFrames": 195,
+ "frames": 195,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 8,
+   "length": 39,
+   "iasa": 26
+  },
+  {
+   "name": "Hold",
+   "start": 50,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Release",
+   "start": 163,
+   "length": 32,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Front",
+   "bone": "Tail5_M",
+   "offset": [
+    -0.5,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Back",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Low",
+   "bone": "Tail2_M",
+   "offset": [
+    -0.3,
+    -0.4,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

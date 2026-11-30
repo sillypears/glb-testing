@@ -1,0 +1,140 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_Jab",
+ "animation": "AN_Abs_Jab",
+ "fps": 60.0,
+ "animFrames": 57,
+ "frames": 57,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Startup 1",
+   "start": 2,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 4,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 7,
+   "length": 22,
+   "iasa": 15
+  },
+  {
+   "name": "Startup 2",
+   "start": 30,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 32,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 35,
+   "length": 22,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Jab 1 Far",
+   "bone": "Wrist_L",
+   "offset": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 4,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Jab 1 Close",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 4,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Jab 2 Far",
+   "bone": "Wrist_L",
+   "offset": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 32,
+   "end": 32,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Close",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 32,
+   "end": 32,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Abs_Default.glb"
+}

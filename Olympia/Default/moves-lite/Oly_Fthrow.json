@@ -1,0 +1,74 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Fthrow",
+ "animation": "AN_Oly_FThrow",
+ "fps": 60.0,
+ "animFrames": 52,
+ "frames": 52,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 19,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 19,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 22,
+   "length": 30,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Ankle",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 19,
+   "end": 19,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 5,
+    "bkb": 8.0,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 19,
+   "end": 19,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 5,
+    "bkb": 8.0,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

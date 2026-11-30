@@ -1,0 +1,43 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_UspecialAir",
+ "animation": "AN_Orc_USpecialAir",
+ "fps": 60.0,
+ "animFrames": 66,
+ "frames": 88,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Teleport",
+   "start": 18,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Teleport Fail",
+   "start": 24,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 36,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 50,
+   "length": 38,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Orc_Default.glb"
+}

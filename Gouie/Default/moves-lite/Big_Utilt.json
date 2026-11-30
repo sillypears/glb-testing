@@ -1,0 +1,74 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Utilt",
+ "animation": "AN_Big_UTilt",
+ "fps": 60.0,
+ "animFrames": 28,
+ "frames": 28,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 13,
+   "length": 15,
+   "iasa": 13
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip",
+   "bone": "Tail5_M",
+   "offset": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "radius": 0.55,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 6,
+    "bkb": 7.25,
+    "kbs": 0.7,
+    "angle": 96
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Tail2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 6,
+    "bkb": 7.25,
+    "kbs": 0.7,
+    "angle": 96
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

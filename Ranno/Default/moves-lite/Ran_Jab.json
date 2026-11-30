@@ -1,0 +1,530 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Jab",
+ "animation": "AN_Ran_Jab",
+ "fps": 60.0,
+ "animFrames": 177,
+ "frames": 177,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 2,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 4,
+   "length": 13,
+   "iasa": 13
+  },
+  {
+   "name": "Startup 2",
+   "start": 33,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 36,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2",
+   "start": 38,
+   "length": 15,
+   "iasa": 15
+  },
+  {
+   "name": "Startup 3",
+   "start": 69,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 73,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3",
+   "start": 75,
+   "length": 18,
+   "iasa": 18
+  },
+  {
+   "name": "Startup 4",
+   "start": 108,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 1",
+   "start": 112,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 115,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 2",
+   "start": 118,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 121,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 3",
+   "start": 124,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 3",
+   "start": 127,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 4",
+   "start": 130,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 4",
+   "start": 133,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 5",
+   "start": 136,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 5",
+   "start": 139,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Rapid Active 6",
+   "start": 142,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 6",
+   "start": 145,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 4",
+   "start": 149,
+   "length": 28,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Jab 1 Top",
+   "bone": "Elbow_L",
+   "offset": [
+    -0.2,
+    0.15,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 2,
+   "end": 3,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 1 Bottom",
+   "bone": "Elbow_L",
+   "offset": [
+    -0.35,
+    -0.25,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 2,
+   "end": 3,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 1",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Front",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "radius": 0.5,
+   "start": 36,
+   "end": 37,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 2 Back",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 36,
+   "end": 37,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Jab 2",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Jab 3 Front",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 73,
+   "end": 74,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Jab Final",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 35
+   }
+  },
+  {
+   "name": "Jab 3 Back",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 73,
+   "end": 74,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Jab Final",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 35
+   }
+  },
+  {
+   "name": "Rapid Jab R Front",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 112,
+   "end": 114,
+   "window": "Rapid Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab R Back",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 112,
+   "end": 114,
+   "window": "Rapid Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab L Front",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 118,
+   "end": 120,
+   "window": "Rapid Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab L Back",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 118,
+   "end": 120,
+   "window": "Rapid Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab R Front",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 124,
+   "end": 126,
+   "window": "Rapid Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab R Back",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 124,
+   "end": 126,
+   "window": "Rapid Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab L Front",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 130,
+   "end": 132,
+   "window": "Rapid Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab L Back",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 130,
+   "end": 132,
+   "window": "Rapid Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab R Front",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 136,
+   "end": 138,
+   "window": "Rapid Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab R Back",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 136,
+   "end": 138,
+   "window": "Rapid Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab L Front",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 142,
+   "end": 144,
+   "window": "Rapid Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  },
+  {
+   "name": "Rapid Jab L Back",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 142,
+   "end": 144,
+   "window": "Rapid Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Rapid Jab",
+    "damage": 1,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 20
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

@@ -1,0 +1,419 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Uspecial",
+ "animation": "AN_Gal_USpecial",
+ "fps": 60.0,
+ "animFrames": 160,
+ "frames": 164,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 9,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 12,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 15,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 18,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 5",
+   "start": 21,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 24,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 46,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 60,
+   "length": 38,
+   "iasa": 30
+  },
+  {
+   "name": "Platform Spawn Startup",
+   "start": 100,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Platform Spawn",
+   "start": 106,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Platform Steer",
+   "start": 107,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Platform Steer Forward",
+   "start": 117,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Platform Steer Backward",
+   "start": 127,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Platform Recovery",
+   "start": 136,
+   "length": 28,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Left",
+   "bone": "Root",
+   "offset": [
+    -0.7,
+    0.9,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Right",
+   "bone": "Root",
+   "offset": [
+    0.7,
+    0.9,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Center",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Left",
+   "bone": "Root",
+   "offset": [
+    -0.7,
+    0.9,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 12,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Right",
+   "bone": "Root",
+   "offset": [
+    0.7,
+    0.9,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 12,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Center",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 12,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Left",
+   "bone": "Root",
+   "offset": [
+    -0.7,
+    0.9,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 15,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Right",
+   "bone": "Root",
+   "offset": [
+    0.7,
+    0.9,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 15,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Center",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 15,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Left",
+   "bone": "Root",
+   "offset": [
+    -0.7,
+    0.9,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 18,
+   "end": 18,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Right",
+   "bone": "Root",
+   "offset": [
+    0.7,
+    0.9,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 18,
+   "end": 18,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Center",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 18,
+   "end": 18,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 10.0,
+    "kbs": 0.0,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Left Final",
+   "bone": "Root",
+   "offset": [
+    -0.7,
+    0.9,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 21,
+   "end": 21,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Final",
+    "damage": 3,
+    "bkb": 11.0,
+    "kbs": 0.35,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Right Final",
+   "bone": "Root",
+   "offset": [
+    0.7,
+    0.9,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 21,
+   "end": 21,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Final",
+    "damage": 3,
+    "bkb": 11.0,
+    "kbs": 0.35,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Center Final",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 21,
+   "end": 21,
+   "window": "Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Final",
+    "damage": 3,
+    "bkb": 11.0,
+    "kbs": 0.35,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

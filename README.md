@@ -8,6 +8,7 @@ animation + hitbox GLBs:
 ```
 <Char>/<Skin>/SK_*.glb                 shared skinned model (textures included)
 <Char>/<Skin>/moves-lite/<Move>.glb    animation + embedded hitbox metadata
+<Char>/<Skin>/moves-lite/<Move>.json   standalone copy of the same metadata
 index.html                             human-readable index
 manifest.json                          machine-readable paths
 checksums.sha256                       SHA-256 of every published file
@@ -16,8 +17,12 @@ checksums.sha256                       SHA-256 of every published file
 The large full-model bakes from `<Char>/<Skin>/moves/` are intentionally **not**
 included; every move reuses the shared model.
 
-Current contents: **17 characters, 552 moves, 569 asset
-files** (~288.8 MB). Largest file: Olympia/Default/SK_Oly_Default.glb (9.9 MB).
+The viewer reads the metadata embedded in the GLB. The per-move `.json`
+files are included for older viewers, inspection, and external tools.
+
+
+Current contents: **17 characters, 552 moves, 1121 asset
+files** (~289.7 MB). Largest file: Olympia/Default/SK_Oly_Default.glb (9.9 MB).
 
 ## Publish with GitHub Pages
 

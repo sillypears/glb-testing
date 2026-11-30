@@ -1,0 +1,59 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_LedgeSpecial",
+ "animation": "AN_Zet_Ledge_Special",
+ "fps": 60.0,
+ "animFrames": 130,
+ "frames": 130,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 45,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 55,
+   "length": 50,
+   "iasa": 36
+  },
+  {
+   "name": "Bounce",
+   "start": 110,
+   "length": 20,
+   "iasa": 12
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Lspecial Front",
+   "bone": "Root",
+   "offset": [
+    0.35,
+    0.6,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 45,
+   "end": 54,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lspecial",
+    "damage": 5,
+    "bkb": 10.0,
+    "kbs": 0.3,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

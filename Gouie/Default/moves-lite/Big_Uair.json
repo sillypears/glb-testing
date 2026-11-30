@@ -1,0 +1,95 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Uair",
+ "animation": "AN_Big_UAir",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 43,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 28,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tail Tip",
+   "bone": "Tail5_M",
+   "offset": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "radius": 0.45,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 7.5,
+    "kbs": 0.9,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Tail Mid",
+   "bone": "Tail3_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 7.5,
+    "kbs": 0.9,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Tail Base",
+   "bone": "Tail1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 7.5,
+    "kbs": 0.9,
+    "angle": 75
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

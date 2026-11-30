@@ -1,0 +1,95 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Bair",
+ "animation": "AN_Eta_BAir",
+ "fps": 60.0,
+ "animFrames": 38,
+ "frames": 38,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 13,
+   "length": 25,
+   "iasa": 17
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Toes",
+   "bone": "Toes_R",
+   "offset": [
+    -0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Bair",
+    "damage": 9,
+    "bkb": 4.0,
+    "kbs": 0.77,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Ankle",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Bair",
+    "damage": 9,
+    "bkb": 4.0,
+    "kbs": 0.77,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_R",
+   "offset": [
+    -0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Bair",
+    "damage": 9,
+    "bkb": 4.0,
+    "kbs": 0.77,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

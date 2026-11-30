@@ -1,0 +1,521 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Uspecial",
+ "animation": "AN_Ran_USpecial",
+ "fps": 60.0,
+ "animFrames": 251,
+ "frames": 251,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Rising Active",
+   "start": 10,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 26,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 44,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 59,
+   "length": 32,
+   "iasa": 26
+  },
+  {
+   "name": "Dive Startup",
+   "start": 86,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Dive Active",
+   "start": 94,
+   "length": 48,
+   "iasa": -1
+  },
+  {
+   "name": "Dive Recovery",
+   "start": 110,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Dive Landing Active",
+   "start": 121,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Startup",
+   "start": 174,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Active 1",
+   "start": 183,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Between 1",
+   "start": 185,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Active 2",
+   "start": 191,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Between 2",
+   "start": 193,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Active 3",
+   "start": 199,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Between 3",
+   "start": 201,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Active 4",
+   "start": 207,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Between 4",
+   "start": 209,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Active 5",
+   "start": 215,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Between 5",
+   "start": 217,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Active 6",
+   "start": 223,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Between 6",
+   "start": 225,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Active Final",
+   "start": 231,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Spin Recovery",
+   "start": 233,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Dive Landing Recovery",
+   "start": 122,
+   "length": 44,
+   "iasa": 36
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Rising Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    -0.17,
+    -0.07,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 10,
+   "end": 21,
+   "window": "Rising Active",
+   "clamp": true,
+   "hit": {
+    "name": "Rising Hit",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.2,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Rising Chest",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 10,
+   "end": 21,
+   "window": "Rising Active",
+   "clamp": false,
+   "hit": {
+    "name": "Rising Hit",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.2,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Rising Bottom",
+   "bone": "Root",
+   "offset": [
+    0.3,
+    0.6,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 10,
+   "end": 10,
+   "window": "Rising Active",
+   "clamp": false,
+   "hit": {
+    "name": "Rising Hit",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.2,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Rising Wrist Late",
+   "bone": "Wrist_L",
+   "offset": [
+    -0.17,
+    -0.07,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 22,
+   "end": 25,
+   "window": "Rising Active",
+   "clamp": true,
+   "hit": {
+    "name": "Rising Hit Late",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.1,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Rising Chest Late",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 22,
+   "end": 25,
+   "window": "Rising Active",
+   "clamp": false,
+   "hit": {
+    "name": "Rising Hit Late",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.1,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Divekick Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 94,
+   "end": 94,
+   "window": "Dive Active",
+   "clamp": true,
+   "hit": {
+    "name": "Divekick",
+    "damage": 5,
+    "bkb": 8.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Divekick Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 94,
+   "end": 94,
+   "window": "Dive Active",
+   "clamp": true,
+   "hit": {
+    "name": "Divekick",
+    "damage": 5,
+    "bkb": 8.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Landing Front",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 121,
+   "end": 121,
+   "window": "Dive Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Divekick Landing",
+    "damage": 5,
+    "bkb": 8.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Landing Center",
+   "bone": "Root",
+   "offset": [
+    0.3,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 121,
+   "end": 121,
+   "window": "Dive Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Divekick Landing",
+    "damage": 5,
+    "bkb": 8.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Landing Back",
+   "bone": "Root",
+   "offset": [
+    -0.4,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 121,
+   "end": 121,
+   "window": "Dive Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Divekick Landing",
+    "damage": 5,
+    "bkb": 8.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Spin Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 183,
+   "end": 184,
+   "window": "Spin Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Spin Multihit",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Spin Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 191,
+   "end": 192,
+   "window": "Spin Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Spin Multihit",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Spin Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 199,
+   "end": 200,
+   "window": "Spin Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Spin Multihit",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Spin Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 207,
+   "end": 208,
+   "window": "Spin Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Spin Multihit",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Spin Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 215,
+   "end": 216,
+   "window": "Spin Active 5",
+   "clamp": false,
+   "hit": {
+    "name": "Spin Multihit",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Spin Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 223,
+   "end": 224,
+   "window": "Spin Active 6",
+   "clamp": false,
+   "hit": {
+    "name": "Spin Multihit",
+    "damage": 1,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Spin Final",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.8,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 231,
+   "end": 232,
+   "window": "Spin Active Final",
+   "clamp": false,
+   "hit": {
+    "name": "Spin Final",
+    "damage": 1,
+    "bkb": 10.0,
+    "kbs": 0.35,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

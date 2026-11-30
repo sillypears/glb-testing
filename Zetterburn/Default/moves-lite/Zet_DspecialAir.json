@@ -1,0 +1,140 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_DspecialAir",
+ "animation": "AN_Zet_DSpecialAir",
+ "fps": 60.0,
+ "animFrames": 108,
+ "frames": 108,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop",
+   "start": 22,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Cancel",
+   "start": 30,
+   "length": 28,
+   "iasa": -1
+  },
+  {
+   "name": "Cancel Fall",
+   "start": 58,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Cancel Roll",
+   "start": 66,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Cancel Recovery Grounded",
+   "start": 74,
+   "length": 24,
+   "iasa": 20
+  },
+  {
+   "name": "Cancel Recovery Aerial",
+   "start": 100,
+   "length": 8,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dive Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 22,
+   "end": 28,
+   "window": "Active Loop",
+   "clamp": true,
+   "hit": {
+    "name": "Dive KB",
+    "damage": 2,
+    "bkb": 10.0,
+    "kbs": 0.15,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Dive Scapula",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 22,
+   "end": 28,
+   "window": "Active Loop",
+   "clamp": true,
+   "hit": {
+    "name": "Dive KB",
+    "damage": 2,
+    "bkb": 10.0,
+    "kbs": 0.15,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Dive Elbow Ground",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 22,
+   "end": 28,
+   "window": "Active Loop",
+   "clamp": true,
+   "hit": {
+    "name": "Dive KB Ground",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Dive Scapula Ground",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 22,
+   "end": 28,
+   "window": "Active Loop",
+   "clamp": true,
+   "hit": {
+    "name": "Dive KB Ground",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 285
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

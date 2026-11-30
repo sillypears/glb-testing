@@ -1,0 +1,53 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Dthrow",
+ "animation": "AN_For_DThrow",
+ "fps": 60.0,
+ "animFrames": 40,
+ "frames": 39,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 13,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 14,
+   "length": 25,
+   "iasa": 19
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dthrow",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "radius": 0.7000000000000001,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dthrow",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.23,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

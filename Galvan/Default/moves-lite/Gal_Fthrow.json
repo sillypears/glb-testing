@@ -1,0 +1,53 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Fthrow",
+ "animation": "AN_Gal_FThrow",
+ "fps": 60.0,
+ "animFrames": 51,
+ "frames": 51,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 20,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 21,
+   "length": 30,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 20,
+   "end": 20,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 5,
+    "bkb": 9.0,
+    "kbs": 0.35,
+    "angle": 65
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

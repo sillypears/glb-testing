@@ -1,0 +1,86 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_LedgeSpecial",
+ "animation": "AN_Oly_LedgeSpecial",
+ "fps": 60.0,
+ "animFrames": 122,
+ "frames": 122,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 30,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 60,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 66,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 80,
+   "length": 42,
+   "iasa": 35
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 66,
+   "end": 66,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lspecial",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.7,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 66,
+   "end": 66,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lspecial",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.7,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

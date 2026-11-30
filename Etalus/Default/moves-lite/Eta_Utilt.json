@@ -1,0 +1,95 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Utilt",
+ "animation": "AN_Eta_UTilt",
+ "fps": 60.0,
+ "animFrames": 48,
+ "frames": 48,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 12,
+   "length": 36,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hand",
+   "bone": "Palm_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 0.9,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 0.9,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Top",
+   "bone": "Palm_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 0.9,
+    "angle": 85
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

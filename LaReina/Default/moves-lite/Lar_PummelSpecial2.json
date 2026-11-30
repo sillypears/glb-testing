@@ -1,0 +1,53 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_PummelSpecial2",
+ "animation": "AN_Lar_Special_Pummel2",
+ "fps": 60.0,
+ "animFrames": 51,
+ "frames": 51,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 11,
+   "length": 40,
+   "iasa": 40
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    -1.2,
+    0.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 10,
+   "end": 10,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 10,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

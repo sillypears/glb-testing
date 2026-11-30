@@ -1,0 +1,95 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Dtilt",
+ "animation": "AN_Lar_DTilt",
+ "fps": 60.0,
+ "animFrames": 26,
+ "frames": 26,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 3,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 6,
+   "length": 20,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 3,
+   "end": 3,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Inner",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.6,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.36,
+   "start": 3,
+   "end": 3,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Middle",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.6,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Ankle",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "radius": 0.32,
+   "start": 3,
+   "end": 3,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Outer",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

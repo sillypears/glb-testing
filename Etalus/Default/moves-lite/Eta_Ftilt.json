@@ -1,0 +1,170 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Ftilt",
+ "animation": "AN_Eta_FTilt",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 43,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 8,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 11,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 14,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 26,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 Front",
+   "bone": "Mouth_M",
+   "offset": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Front",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 1 Back",
+   "bone": "Mouth_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Back",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 2 Front",
+   "bone": "Mouth_M",
+   "offset": [
+    0.8,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 11,
+   "end": 11,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 2 Back",
+   "bone": "Mouth_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 11,
+   "end": 11,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 3 Front",
+   "bone": "Mouth_M",
+   "offset": [
+    1.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 14,
+   "end": 14,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3",
+    "damage": 6,
+    "bkb": 5.75,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 3 Back",
+   "bone": "Mouth_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 14,
+   "end": 14,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3",
+    "damage": 6,
+    "bkb": 5.75,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

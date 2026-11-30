@@ -1,0 +1,128 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Nair",
+ "animation": "AN_Oly_NAir",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 43,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 4,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 8,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 12,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 27,
+   "iasa": 17
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 Foot",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.05
+   ],
+   "radius": 0.4,
+   "start": 4,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 5.5,
+    "kbs": 0.0,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Hit 1 Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 4,
+   "end": 4,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 5.5,
+    "kbs": 0.0,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Hit 2 Foot",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.05
+   ],
+   "radius": 0.4,
+   "start": 12,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 4,
+    "bkb": 5.5,
+    "kbs": 0.7,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Hit 2 Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 12,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 4,
+    "bkb": 5.5,
+    "kbs": 0.7,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

@@ -1,0 +1,19 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Intro",
+ "animation": "AN_May_Intro",
+ "fps": 60.0,
+ "animFrames": 121,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Full Intro",
+   "start": 0,
+   "length": 120,
+   "iasa": 120
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_May_Default.glb"
+}

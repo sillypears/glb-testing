@@ -1,0 +1,74 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Dair",
+ "animation": "AN_Kra_DAir",
+ "fps": 60.0,
+ "animFrames": 42,
+ "frames": 42,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 13,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 27,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.25
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dair KB",
+    "damage": 12,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.3
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Dair KB",
+    "damage": 12,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

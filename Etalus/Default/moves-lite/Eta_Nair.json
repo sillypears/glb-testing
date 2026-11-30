@@ -1,0 +1,116 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Nair",
+ "animation": "AN_Eta_NAir",
+ "fps": 60.0,
+ "animFrames": 39,
+ "frames": 39,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 5,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 27,
+   "length": 12,
+   "iasa": 8
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Chest",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 5,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Early Back",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "radius": 0.75,
+   "start": 5,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Late Chest",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.4,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Late Back",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "radius": 0.65,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 5,
+    "bkb": 4.0,
+    "kbs": 0.4,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

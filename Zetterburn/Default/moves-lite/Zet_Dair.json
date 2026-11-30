@@ -1,0 +1,74 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Dair",
+ "animation": "AN_Zet_DAir",
+ "fps": 60.0,
+ "animFrames": 50,
+ "frames": 49,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 14,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 32,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sourspot",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    -0.25,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 10,
+    "bkb": 5.0,
+    "kbs": 0.55,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Sweetspot",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.45,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 12,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

@@ -1,0 +1,131 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_Ustrong",
+ "animation": "AN_Abs_UStrong",
+ "fps": 60.0,
+ "animFrames": 127,
+ "frames": 126,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 7,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 67,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 75,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 77,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 78,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 80,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 81,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 84,
+   "length": 42,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Multihit 1",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    2.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 75,
+   "end": 75,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 100
+   }
+  },
+  {
+   "name": "Multihit 2",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    2.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 78,
+   "end": 78,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.0,
+    "angle": 100
+   }
+  },
+  {
+   "name": "Final",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    2.5,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 81,
+   "end": 81,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Final",
+    "damage": 8,
+    "bkb": 7.0,
+    "kbs": 1.1,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Abs_Default.glb"
+}

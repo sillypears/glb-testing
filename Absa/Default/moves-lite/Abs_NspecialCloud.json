@@ -1,0 +1,61 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_NspecialCloud",
+ "animation": "AN_Abs_NSpecialCloud",
+ "fps": 60.0,
+ "animFrames": 130,
+ "frames": 130,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 2,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Charged Startup",
+   "start": 14,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Charged Active",
+   "start": 34,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Charged Recovery",
+   "start": 38,
+   "length": 52,
+   "iasa": 36
+  },
+  {
+   "name": "Uncharged Startup",
+   "start": 95,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Uncharged Active",
+   "start": 99,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Uncharged Recovery",
+   "start": 102,
+   "length": 28,
+   "iasa": 5
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Abs_Default.glb"
+}

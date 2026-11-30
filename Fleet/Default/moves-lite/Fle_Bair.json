@@ -1,0 +1,158 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Bair",
+ "animation": "AN_Fle_BAir",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 43,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 13,
+   "length": 30,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Base",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 5.3,
+    "kbs": 1.02,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 10,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 5.3,
+    "kbs": 1.02,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip",
+   "bone": "BowLimb3_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 7,
+    "bkb": 4.75,
+    "kbs": 0.92,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base Late",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Reverse",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.4,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Mid Late",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 11,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Reverse",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.4,
+    "angle": 55
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "BowLimb3_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Reverse",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.4,
+    "angle": 55
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

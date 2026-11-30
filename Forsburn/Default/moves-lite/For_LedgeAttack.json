@@ -1,0 +1,116 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_LedgeAttack",
+ "animation": "AN_For_LedgeAttack",
+ "fps": 60.0,
+ "animFrames": 67,
+ "frames": 67,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 25,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 25,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 29,
+   "length": 38,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.6
+   ],
+   "radius": 0.45,
+   "start": 25,
+   "end": 28,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 25,
+   "end": 28,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 25,
+   "end": 28,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Butt",
+   "bone": "Hip_L",
+   "offset": [
+    0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 25,
+   "end": 26,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

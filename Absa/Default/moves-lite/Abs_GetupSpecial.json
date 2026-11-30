@@ -1,0 +1,224 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_GetupSpecial",
+ "animation": "AN_Abs_GetupSpecial",
+ "fps": 60.0,
+ "animFrames": 125,
+ "frames": 119,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Waiting",
+   "start": 30,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 50,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 54,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 58,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 62,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 66,
+   "length": 53,
+   "iasa": 33
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Body",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 50,
+   "end": 50,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 2,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Ground",
+   "bone": "Root",
+   "offset": [
+    -1.6,
+    0.6,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 50,
+   "end": 50,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 2,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 54,
+   "end": 54,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 2,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Ground",
+   "bone": "Root",
+   "offset": [
+    -1.6,
+    0.6,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 54,
+   "end": 54,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 2,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 58,
+   "end": 58,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 2,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Ground",
+   "bone": "Root",
+   "offset": [
+    -1.6,
+    0.6,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 58,
+   "end": 58,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 2,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 62,
+   "end": 62,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 2,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Ground",
+   "bone": "Root",
+   "offset": [
+    -1.6,
+    0.6,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 62,
+   "end": 62,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Gspecial",
+    "damage": 2,
+    "bkb": 9.0,
+    "kbs": 0.3,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Abs_Default.glb"
+}

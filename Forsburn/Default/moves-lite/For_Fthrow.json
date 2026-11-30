@@ -1,0 +1,53 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Fthrow",
+ "animation": "AN_For_FThrow",
+ "fps": 60.0,
+ "animFrames": 63,
+ "frames": 62,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 30,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 31,
+   "length": 31,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dagger",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 1.0,
+   "start": 30,
+   "end": 30,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.35,
+    "angle": 55
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

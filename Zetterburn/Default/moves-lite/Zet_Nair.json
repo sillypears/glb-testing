@@ -1,0 +1,215 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Nair",
+ "animation": "AN_Zet_NAir",
+ "fps": 60.0,
+ "animFrames": 40,
+ "frames": 42,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 5,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 7,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 9,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 11,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 13,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 3",
+   "start": 15,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active Final",
+   "start": 17,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 20,
+   "length": 22,
+   "iasa": 12
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 5,
+   "end": 6,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 363
+   }
+  },
+  {
+   "name": "Multihit Ground",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 5,
+   "end": 6,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Ground",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 363
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 9,
+   "end": 10,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 363
+   }
+  },
+  {
+   "name": "Multihit Ground",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 9,
+   "end": 10,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Ground",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 363
+   }
+  },
+  {
+   "name": "Multihit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 13,
+   "end": 14,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 363
+   }
+  },
+  {
+   "name": "Multihit Ground",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 13,
+   "end": 14,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Ground",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 363
+   }
+  },
+  {
+   "name": "Final Hit",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 17,
+   "end": 19,
+   "window": "Active Final",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

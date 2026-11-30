@@ -1,0 +1,137 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Utilt",
+ "animation": "AN_Lar_UTilt",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 43,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 13,
+   "length": 30,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Utilt",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Wrist R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Utilt",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Shoulder L",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Utilt",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Shoulder R",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Utilt",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Low",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Utilt",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 75
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

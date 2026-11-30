@@ -1,0 +1,131 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Uair",
+ "animation": "AN_Lar_UAir",
+ "fps": 60.0,
+ "animFrames": 155,
+ "frames": 134,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 12,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Whiff Recovery",
+   "start": 17,
+   "length": 23,
+   "iasa": 18
+  },
+  {
+   "name": "Hit Startup",
+   "start": 45,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Falling",
+   "start": 55,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Startup",
+   "start": 90,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Active",
+   "start": 93,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Recovery",
+   "start": 94,
+   "length": 23,
+   "iasa": 15
+  },
+  {
+   "name": "Hit Recovery Special",
+   "start": 94,
+   "length": 40,
+   "iasa": 36
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Top",
+   "bone": "Root",
+   "offset": [
+    0.2,
+    2.5,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 12,
+   "end": 12,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit Grab KB",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Grab Bottom",
+   "bone": "Root",
+   "offset": [
+    0.1,
+    1.8,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 12,
+   "end": 12,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit Grab KB",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Slam",
+   "bone": "Root",
+   "offset": [
+    -0.5,
+    1.4,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 93,
+   "end": 93,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Slam KB",
+    "damage": 11,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

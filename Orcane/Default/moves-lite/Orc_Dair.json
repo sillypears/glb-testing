@@ -1,0 +1,236 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Dair",
+ "animation": "AN_Orc_DAir",
+ "fps": 60.0,
+ "animFrames": 45,
+ "frames": 46,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 8,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 10,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 12,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 14,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 16,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 3",
+   "start": 18,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 20,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 22,
+   "length": 24,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Dair",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 290
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Dair",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 290
+   }
+  },
+  {
+   "name": "Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Dair",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 290
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Dair",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 290
+   }
+  },
+  {
+   "name": "Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 16,
+   "end": 17,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Dair",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 290
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 16,
+   "end": 17,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Dair",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 290
+   }
+  },
+  {
+   "name": "Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 20,
+   "end": 21,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Dair",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 290
+   }
+  },
+  {
+   "name": "Body",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 20,
+   "end": 21,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Dair",
+    "damage": 3,
+    "bkb": 3.0,
+    "kbs": 0.25,
+    "angle": 290
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

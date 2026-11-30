@@ -1,0 +1,158 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Nair",
+ "animation": "AN_Ran_NAir",
+ "fps": 60.0,
+ "animFrames": 48,
+ "frames": 48,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 3,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 27,
+   "length": 21,
+   "iasa": 11
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front Sweet",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.28
+   ],
+   "radius": 0.4,
+   "start": 3,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 7,
+    "bkb": 3.3,
+    "kbs": 0.92,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid Sweet",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 3,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 7,
+    "bkb": 3.3,
+    "kbs": 0.92,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back Sweet",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.4
+   ],
+   "radius": 0.3,
+   "start": 3,
+   "end": 5,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot Back",
+    "damage": 6,
+    "bkb": 4.0,
+    "kbs": 0.6,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Front Sour",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.28
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 26,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid Sour",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 26,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back Sour",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.4
+   ],
+   "radius": 0.3,
+   "start": 6,
+   "end": 26,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

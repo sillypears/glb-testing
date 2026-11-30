@@ -1,0 +1,49 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Dspecial",
+ "animation": "AN_Gal_DSpecial",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 20,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Whiff Recovery",
+   "start": 30,
+   "length": 50,
+   "iasa": 42
+  },
+  {
+   "name": "Hit Player",
+   "start": 90,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Player Active",
+   "start": 99,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Player Recovery",
+   "start": 100,
+   "length": 20,
+   "iasa": 12
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Gal_Default.glb"
+}

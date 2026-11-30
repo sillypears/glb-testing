@@ -1,0 +1,19 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Intro",
+ "animation": "AN_Gou_Intro",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Full Intro",
+   "start": 0,
+   "length": 120,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Gou_Default.glb"
+}

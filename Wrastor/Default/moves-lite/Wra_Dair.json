@@ -1,0 +1,143 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Dair",
+ "animation": "AN_Wra_DAir",
+ "fps": 60.0,
+ "animFrames": 44,
+ "frames": 44,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 9,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 13,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 29,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Ankle",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 9,
+   "end": 12,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Feet",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.5,
+    "angle": 133
+   }
+  },
+  {
+   "name": "Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 9,
+   "end": 12,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Feet",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.5,
+    "angle": 133
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 9,
+   "end": 12,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Feet",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.5,
+    "angle": 133
+   }
+  },
+  {
+   "name": "Wrist L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.2
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 14,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Wing Spike",
+    "damage": 8,
+    "bkb": 3.0,
+    "kbs": 0.6,
+    "angle": 310
+   }
+  },
+  {
+   "name": "Wrist R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 14,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Wing Spike",
+    "damage": 8,
+    "bkb": 3.0,
+    "kbs": 0.6,
+    "angle": 310
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

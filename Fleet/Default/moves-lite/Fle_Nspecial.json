@@ -1,0 +1,49 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Nspecial",
+ "animation": "AN_Fle_NSpecial",
+ "fps": 60.0,
+ "animFrames": 253,
+ "frames": 253,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 8,
+   "length": 22,
+   "iasa": 8
+  },
+  {
+   "name": "Fail",
+   "start": 50,
+   "length": 36,
+   "iasa": 30
+  },
+  {
+   "name": "Rummage Startup",
+   "start": 100,
+   "length": 80,
+   "iasa": -1
+  },
+  {
+   "name": "Rummage Recovery",
+   "start": 180,
+   "length": 24,
+   "iasa": 20
+  },
+  {
+   "name": "Cancel",
+   "start": 220,
+   "length": 33,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Fle_Default.glb"
+}

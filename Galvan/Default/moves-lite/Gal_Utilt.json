@@ -1,0 +1,116 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Utilt",
+ "animation": "AN_Gal_UTilt",
+ "fps": 60.0,
+ "animFrames": 44,
+ "frames": 44,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 7,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 14,
+   "length": 30,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Horn Early",
+   "bone": "Nose_M",
+   "offset": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 7,
+   "end": 8,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 6,
+    "bkb": 6.5,
+    "kbs": 0.75,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Horn Late",
+   "bone": "Nose_M",
+   "offset": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 9,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 4,
+    "bkb": 5.0,
+    "kbs": 0.75,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 4,
+    "bkb": 5.0,
+    "kbs": 0.75,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Chest",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.55,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 4,
+    "bkb": 5.0,
+    "kbs": 0.75,
+    "angle": 65
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

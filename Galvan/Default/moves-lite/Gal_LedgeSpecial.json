@@ -1,0 +1,77 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_LedgeSpecial",
+ "animation": "AN_Gal_LedgeSpecial",
+ "fps": 60.0,
+ "animFrames": 157,
+ "frames": 156,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 30,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Whiff Recovery",
+   "start": 40,
+   "length": 50,
+   "iasa": 38
+  },
+  {
+   "name": "Hit Player",
+   "start": 100,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Startup",
+   "start": 110,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Active",
+   "start": 123,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Recovery",
+   "start": 124,
+   "length": 32,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Throw",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 123,
+   "end": 123,
+   "window": "Throw Active",
+   "clamp": false,
+   "hit": {
+    "name": "Throw",
+    "damage": 5,
+    "bkb": 9.0,
+    "kbs": 0.4,
+    "angle": 135
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

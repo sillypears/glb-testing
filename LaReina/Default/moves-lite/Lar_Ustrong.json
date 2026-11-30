@@ -1,0 +1,251 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Ustrong",
+ "animation": "AN_Lar_UStrong",
+ "fps": 60.0,
+ "animFrames": 166,
+ "frames": 166,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 6,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 66,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 72,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Whiff Recovery",
+   "start": 74,
+   "length": 50,
+   "iasa": 36
+  },
+  {
+   "name": "Hit Startup",
+   "start": 125,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Active",
+   "start": 135,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Hit Recovery",
+   "start": 136,
+   "length": 30,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 72,
+   "end": 72,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hitgrab KB",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Grab Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 72,
+   "end": 72,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hitgrab KB",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Grab Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.2,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 72,
+   "end": 72,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hitgrab KB",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Hitgrab Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 72,
+   "end": 72,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hitgrab KB",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Hitgrab Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 72,
+   "end": 72,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hitgrab KB",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Hitgrab Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.2,
+    -0.2,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 72,
+   "end": 72,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hitgrab KB",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Hit Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 135,
+   "end": 135,
+   "window": "Hit Active",
+   "clamp": true,
+   "hit": {
+    "name": "Punch",
+    "damage": 13,
+    "bkb": 8.0,
+    "kbs": 1.08,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Hit Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 135,
+   "end": 135,
+   "window": "Hit Active",
+   "clamp": true,
+   "hit": {
+    "name": "Punch",
+    "damage": 13,
+    "bkb": 8.0,
+    "kbs": 1.08,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Hit Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 135,
+   "end": 135,
+   "window": "Hit Active",
+   "clamp": true,
+   "hit": {
+    "name": "Punch",
+    "damage": 13,
+    "bkb": 8.0,
+    "kbs": 1.08,
+    "angle": 65
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

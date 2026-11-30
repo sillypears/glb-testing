@@ -1,0 +1,188 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Fstrong",
+ "animation": "AN_Zet_FStrong",
+ "fps": 60.0,
+ "animFrames": 175,
+ "frames": 175,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 10,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 70,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 76,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 79,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 81,
+   "length": 40,
+   "iasa": 30
+  },
+  {
+   "name": "Consume Active",
+   "start": 130,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Consume Recovery",
+   "start": 133,
+   "length": 42,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Linking Hit Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 76,
+   "end": 76,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Linking Hit",
+    "damage": 2,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Hit Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.45,
+   "start": 79,
+   "end": 80,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Hit Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 79,
+   "end": 80,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Hit Scapula",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 79,
+   "end": 80,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.9,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Consume Far",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 130,
+   "end": 130,
+   "window": "Consume Active",
+   "clamp": false,
+   "hit": {
+    "name": "Consume",
+    "damage": 6,
+    "bkb": 7.5,
+    "kbs": 1.1,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Consume Near",
+   "bone": "Wrist_L",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 130,
+   "end": 130,
+   "window": "Consume Active",
+   "clamp": false,
+   "hit": {
+    "name": "Consume",
+    "damage": 6,
+    "bkb": 7.5,
+    "kbs": 1.1,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

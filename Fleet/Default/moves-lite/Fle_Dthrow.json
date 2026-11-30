@@ -1,0 +1,53 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Dthrow",
+ "animation": "AN_Fle_DThrow",
+ "fps": 60.0,
+ "animFrames": 65,
+ "frames": 65,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 20,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 21,
+   "length": 44,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Shot",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.6,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 20,
+   "end": 20,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Shot",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 65
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

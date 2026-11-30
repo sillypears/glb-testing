@@ -1,0 +1,107 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Dspecial",
+ "animation": "AN_Sla_DSpecial",
+ "fps": 60.0,
+ "animFrames": 490,
+ "frames": 490,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 15,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 46,
+   "iasa": 30
+  },
+  {
+   "name": "Command Startup",
+   "start": 100,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Command Charging",
+   "start": 105,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Command Destroy",
+   "start": 135,
+   "length": 33,
+   "iasa": 18
+  },
+  {
+   "name": "Command Fire",
+   "start": 250,
+   "length": 30,
+   "iasa": 14
+  },
+  {
+   "name": "Command Misfire",
+   "start": 200,
+   "length": 30,
+   "iasa": 14
+  },
+  {
+   "name": "Shop Startup",
+   "start": 300,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Shopping",
+   "start": 305,
+   "length": 80,
+   "iasa": -1
+  },
+  {
+   "name": "Shop Recovery",
+   "start": 400,
+   "length": 50,
+   "iasa": 22
+  },
+  {
+   "name": "Shop Cancel",
+   "start": 460,
+   "length": 30,
+   "iasa": 10
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Slam",
+   "bone": "Weapon2_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Slam",
+    "damage": 8,
+    "bkb": 10.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

@@ -1,0 +1,170 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Uspecial",
+ "animation": "AN_Lar_USpecial",
+ "fps": 60.0,
+ "animFrames": 242,
+ "frames": 257,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 17,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 17,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 29,
+   "length": 28,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 57,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 70,
+   "length": 40,
+   "iasa": 30
+  },
+  {
+   "name": "Grab Hit",
+   "start": 120,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Grab Stall",
+   "start": 126,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Grab Spin",
+   "start": 140,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Grab Spin Max",
+   "start": 202,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Slam Active",
+   "start": 216,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Slam Recovery",
+   "start": 217,
+   "length": 30,
+   "iasa": 26
+  },
+  {
+   "name": "Slam Recovery Special",
+   "start": 217,
+   "length": 40,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Grab KB",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Grab KB",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Low",
+   "bone": "Root",
+   "offset": [
+    0.35,
+    0.75,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Grab KB",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Slam",
+   "bone": "Root",
+   "offset": [
+    0.9,
+    0.5,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 216,
+   "end": 216,
+   "window": "Slam Active",
+   "clamp": false,
+   "hit": {
+    "name": "Slam",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 0.92,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

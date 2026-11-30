@@ -1,0 +1,95 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_GetupAttack",
+ "animation": "AN_Fle_GetupAttack",
+ "fps": 60.0,
+ "animFrames": 62,
+ "frames": 62,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 16,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 25,
+   "length": 37,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip",
+   "bone": "BowLimb3_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 16,
+   "end": 24,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "BowLimb1_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 16,
+   "end": 24,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 16,
+   "end": 24,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

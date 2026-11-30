@@ -1,0 +1,137 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Utilt",
+ "animation": "AN_Wra_UTilt",
+ "fps": 60.0,
+ "animFrames": 42,
+ "frames": 46,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 14,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 28,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Foot",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.55,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Top",
+    "damage": 10,
+    "bkb": 6.5,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Early Top",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    2.3,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Top",
+    "damage": 10,
+    "bkb": 6.5,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Foot",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.55,
+   "start": 15,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Spike",
+    "damage": 10,
+    "bkb": 8.0,
+    "kbs": 0.45,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Knee",
+   "bone": "Knee_R",
+   "offset": [
+    0.12,
+    0.0,
+    0.2
+   ],
+   "radius": 0.3,
+   "start": 14,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 8,
+    "bkb": 6.5,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.12,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.25,
+   "start": 14,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 8,
+    "bkb": 6.5,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

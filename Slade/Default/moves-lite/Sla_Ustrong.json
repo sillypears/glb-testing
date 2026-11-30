@@ -1,0 +1,107 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Ustrong",
+ "animation": "AN_Sla_UStrong",
+ "fps": 60.0,
+ "animFrames": 125,
+ "frames": 125,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 6,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 66,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 71,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 77,
+   "length": 48,
+   "iasa": 35
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.5,
+   "start": 71,
+   "end": 71,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 7.25,
+    "kbs": 0.92,
+    "angle": 100
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 71,
+   "end": 71,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 7.25,
+    "kbs": 0.92,
+    "angle": 100
+   }
+  },
+  {
+   "name": "Arm",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 71,
+   "end": 71,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 7.25,
+    "kbs": 0.92,
+    "angle": 100
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

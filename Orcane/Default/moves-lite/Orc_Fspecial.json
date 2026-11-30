@@ -1,0 +1,170 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Fspecial",
+ "animation": "AN_Orc_FSpecial",
+ "fps": 60.0,
+ "animFrames": 175,
+ "frames": 182,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Movement Start",
+   "start": 15,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Disappear",
+   "start": 19,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Startup",
+   "start": 95,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Movement Start",
+   "start": 110,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Disappear",
+   "start": 114,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Movement",
+   "start": 31,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Movement",
+   "start": 126,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Reappear",
+   "start": 36,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Reappear",
+   "start": 136,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 43,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Active",
+   "start": 143,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Start",
+   "start": 46,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Recovery Start",
+   "start": 146,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Grounded Recovery",
+   "start": 58,
+   "length": 20,
+   "iasa": 14
+  },
+  {
+   "name": "Empowered Grounded Recovery",
+   "start": 158,
+   "length": 24,
+   "iasa": 18
+  },
+  {
+   "name": "Special Fall",
+   "start": 58,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 76,
+   "length": 25,
+   "iasa": 15
+  },
+  {
+   "name": "Empowered Special Fall",
+   "start": 58,
+   "length": 12,
+   "iasa": 0
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Normal",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 43,
+   "end": 45,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal",
+    "damage": 8,
+    "bkb": 7.0,
+    "kbs": 0.4,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Puddle",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 1.25,
+   "start": 143,
+   "end": 145,
+   "window": "Empowered Active",
+   "clamp": false,
+   "hit": {
+    "name": "Puddle",
+    "damage": 14,
+    "bkb": 8.0,
+    "kbs": 0.85,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

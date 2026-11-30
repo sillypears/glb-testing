@@ -1,0 +1,95 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Utilt",
+ "animation": "AN_Zet_UTilt",
+ "fps": 60.0,
+ "animFrames": 37,
+ "frames": 39,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 8,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 24,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Utilt Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.32,
+   "start": 8,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 5.5,
+    "kbs": 0.75,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Utilt Scapula",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.2,
+   "start": 8,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 5.5,
+    "kbs": 0.75,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Utilt Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 7,
+    "bkb": 7.0,
+    "kbs": 0.65,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

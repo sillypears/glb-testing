@@ -1,0 +1,19 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Intro",
+ "animation": "AN_Oly_Intro",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Intro",
+   "start": 0,
+   "length": 120,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Oly_Default.glb"
+}

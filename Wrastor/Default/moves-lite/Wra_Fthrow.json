@@ -1,0 +1,74 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Fthrow",
+ "animation": "AN_Wra_FThrow",
+ "fps": 60.0,
+ "animFrames": 45,
+ "frames": 45,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 17,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 17,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 26,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Foot",
+   "bone": "Ankle_L",
+   "offset": [
+    -0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 17,
+   "end": 18,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 17,
+   "end": 18,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

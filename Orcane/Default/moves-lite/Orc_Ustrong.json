@@ -1,0 +1,140 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Ustrong",
+ "animation": "AN_Orc_UStrong",
+ "fps": 60.0,
+ "animFrames": 199,
+ "frames": 197,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 6,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 66,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 79,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 88,
+   "length": 43,
+   "iasa": 27
+  },
+  {
+   "name": "Empowered Active",
+   "start": 140,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Recovery",
+   "start": 148,
+   "length": 49,
+   "iasa": 35
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Normal Early",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    2.2,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 79,
+   "end": 81,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal Sweet",
+    "damage": 10,
+    "bkb": 9.0,
+    "kbs": 1.15,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Normal Late",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    2.2,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 82,
+   "end": 86,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal Sour",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Puddle Early",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    4.5,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 140,
+   "end": 142,
+   "window": "Empowered Active",
+   "clamp": false,
+   "hit": {
+    "name": "Puddle Sweet",
+    "damage": 15,
+    "bkb": 9.0,
+    "kbs": 1.15,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Puddle Late",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    4.5,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 143,
+   "end": 147,
+   "window": "Empowered Active",
+   "clamp": false,
+   "hit": {
+    "name": "Puddle Sour",
+    "damage": 12,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

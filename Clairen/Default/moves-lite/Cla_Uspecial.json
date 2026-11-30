@@ -1,0 +1,488 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Uspecial",
+ "animation": "AN_Cla_USpecial",
+ "fps": 60.0,
+ "animFrames": 193,
+ "frames": 193,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 15,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 17,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 19,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 21,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 5",
+   "start": 23,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Transition Start",
+   "start": 25,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Transition Window",
+   "start": 27,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 33,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Looping Special Fall 1",
+   "start": 51,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land 1",
+   "start": 66,
+   "length": 32,
+   "iasa": 24
+  },
+  {
+   "name": "Finisher Startup",
+   "start": 100,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Finisher Active",
+   "start": 110,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Finisher Recovery",
+   "start": 115,
+   "length": 25,
+   "iasa": -1
+  },
+  {
+   "name": "Looping Special Fall 2",
+   "start": 140,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land 2",
+   "start": 155,
+   "length": 38,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Multihit First Body",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 15,
+   "end": 16,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Base",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit First Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 15,
+   "end": 16,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Mid",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Multihit First Tip",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 15,
+   "end": 16,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Tip",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Multihit Early Body",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 17,
+   "end": 18,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Base",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit Early Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 17,
+   "end": 18,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Mid",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Multihit Early Tip",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 17,
+   "end": 18,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Tip",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Multihit Early Body",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 19,
+   "end": 20,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Base",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit Early Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 19,
+   "end": 20,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Mid",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Multihit Early Tip",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 19,
+   "end": 20,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Tip",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Multihit Early Body",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 21,
+   "end": 22,
+   "window": "Active 4",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Base",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit Early Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 21,
+   "end": 22,
+   "window": "Active 4",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Mid",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Multihit Early Tip",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 21,
+   "end": 22,
+   "window": "Active 4",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Early Tip",
+    "damage": 1,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Multihit Late Body",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 23,
+   "end": 23,
+   "window": "Active 5",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Late Base",
+    "damage": 1,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Multihit Late Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 23,
+   "end": 24,
+   "window": "Active 5",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Late Mid",
+    "damage": 1,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Multihit Late Tip",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 23,
+   "end": 24,
+   "window": "Active 5",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Late Tip",
+    "damage": 1,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Final Sour Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 110,
+   "end": 114,
+   "window": "Finisher Active",
+   "clamp": true,
+   "hit": {
+    "name": "Final Sour",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Sour Body",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 110,
+   "end": 114,
+   "window": "Finisher Active",
+   "clamp": true,
+   "hit": {
+    "name": "Final Sour",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.35,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Final Tipper",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 110,
+   "end": 114,
+   "window": "Finisher Active",
+   "clamp": true,
+   "hit": {
+    "name": "Final Tipper",
+    "damage": 9,
+    "bkb": 8.0,
+    "kbs": 0.6,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Cla_Default.glb"
+}

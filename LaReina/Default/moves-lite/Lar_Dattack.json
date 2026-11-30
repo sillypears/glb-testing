@@ -1,0 +1,128 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Dattack",
+ "animation": "AN_Lar_Dash_Attack",
+ "fps": 60.0,
+ "animFrames": 95,
+ "frames": 95,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 11,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 18,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Landing",
+   "start": 32,
+   "length": 30,
+   "iasa": 23
+  },
+  {
+   "name": "Bounce",
+   "start": 65,
+   "length": 30,
+   "iasa": 12
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 11,
+   "end": 11,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Hit 1 Chest",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 11,
+   "end": 11,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.75,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Hit 2 Shoulder",
+   "bone": "Wrist_L",
+   "offset": [
+    -0.3,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 18,
+   "end": 18,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.35,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Hit 2 Chest",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 18,
+   "end": 18,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.35,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

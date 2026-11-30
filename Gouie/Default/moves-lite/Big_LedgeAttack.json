@@ -1,0 +1,95 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_LedgeAttack",
+ "animation": "AN_Big_LedgeAttack",
+ "fps": 60.0,
+ "animFrames": 61,
+ "frames": 64,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 26,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 26,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 30,
+   "length": 34,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front",
+   "bone": "Toes_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 26,
+   "end": 29,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 26,
+   "end": 29,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Spine2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 26,
+   "end": 29,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

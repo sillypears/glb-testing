@@ -1,0 +1,31 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Dspecial",
+ "animation": "AN_Kra_DSpecial",
+ "fps": 60.0,
+ "animFrames": 51,
+ "frames": 51,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 19,
+   "iasa": -1
+  },
+  {
+   "name": "Summoning",
+   "start": 19,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 22,
+   "length": 29,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Kra_Default.glb"
+}

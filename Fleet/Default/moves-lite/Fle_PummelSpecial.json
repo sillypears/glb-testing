@@ -1,0 +1,65 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_PummelSpecial",
+ "animation": "AN_Fle_Pummel",
+ "fps": 60.0,
+ "animFrames": 31,
+ "frames": 41,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Wait",
+   "start": 11,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Use Stamina",
+   "start": 20,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 21,
+   "length": 10,
+   "iasa": 10
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 10,
+   "end": 10,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

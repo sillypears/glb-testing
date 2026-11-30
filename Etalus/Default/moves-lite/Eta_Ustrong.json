@@ -1,0 +1,224 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Ustrong",
+ "animation": "AN_Eta_UStrong",
+ "fps": 60.0,
+ "animFrames": 134,
+ "frames": 134,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 10,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 70,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 78,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 80,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 82,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 86,
+   "length": 48,
+   "iasa": 38
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 Wrist L High",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 79,
+   "end": 79,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 High",
+    "damage": 3,
+    "bkb": 8.5,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Hit 1 Wrist R High",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 79,
+   "end": 79,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 High",
+    "damage": 3,
+    "bkb": 8.5,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Hit 1 Wrist L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 78,
+   "end": 78,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Hit 1 Wrist R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 78,
+   "end": 78,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Hit 1 Elbow L",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 78,
+   "end": 78,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Hit 1 Elbow R",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 78,
+   "end": 78,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Hit 1 Center",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 78,
+   "end": 78,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 3,
+    "bkb": 13.0,
+    "kbs": 0.0,
+    "angle": 105
+   }
+  },
+  {
+   "name": "Hit 2",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    3.6,
+    0.0
+   ],
+   "radius": 1.05,
+   "start": 82,
+   "end": 82,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 12,
+    "bkb": 7.0,
+    "kbs": 1.15,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

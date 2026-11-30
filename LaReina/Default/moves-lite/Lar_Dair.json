@@ -1,0 +1,170 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Dair",
+ "animation": "AN_Lar_DAir",
+ "fps": 60.0,
+ "animFrames": 57,
+ "frames": 57,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 13,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 17,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 25,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 27,
+   "length": 30,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Grab Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 13,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Grab KB",
+    "damage": 7,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 13,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Grab KB",
+    "damage": 7,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Grab Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 13,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit Grab KB",
+    "damage": 7,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Hit Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 25,
+   "end": 25,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Toss",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.8,
+    "angle": 72
+   }
+  },
+  {
+   "name": "Hit Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 25,
+   "end": 25,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Toss",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.8,
+    "angle": 72
+   }
+  },
+  {
+   "name": "Hit Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 25,
+   "end": 25,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Toss",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.8,
+    "angle": 72
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

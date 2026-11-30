@@ -1,0 +1,203 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Dstrong",
+ "animation": "AN_Cla_DStrong",
+ "fps": 60.0,
+ "animFrames": 116,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 3,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 63,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 67,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 70,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 79,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 82,
+   "length": 38,
+   "iasa": 27
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sour 1 Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    -0.3
+   ],
+   "radius": 0.4,
+   "start": 67,
+   "end": 69,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Sour 1",
+    "damage": 9,
+    "bkb": 7.0,
+    "kbs": 0.925,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Sour 1 Body",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 67,
+   "end": 69,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Sour 1",
+    "damage": 9,
+    "bkb": 7.0,
+    "kbs": 0.925,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Tipper 1",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 67,
+   "end": 69,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Tipper 1",
+    "damage": 13,
+    "bkb": 8.0,
+    "kbs": 1.1,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Tipper 1 Corner",
+   "bone": "Root",
+   "offset": [
+    -1.8,
+    0.4,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 68,
+   "end": 68,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Tipper 1",
+    "damage": 13,
+    "bkb": 8.0,
+    "kbs": 1.1,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Sour 2 Sword",
+   "bone": "SwordBlade1_M",
+   "offset": [
+    0.0,
+    0.0,
+    -0.25
+   ],
+   "radius": 0.45,
+   "start": 79,
+   "end": 81,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sour 2",
+    "damage": 9,
+    "bkb": 7.0,
+    "kbs": 0.925,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Sour 2 Body",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 79,
+   "end": 81,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Sour 2",
+    "damage": 9,
+    "bkb": 7.0,
+    "kbs": 0.925,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Tipper 2",
+   "bone": "SwordBlade4_M",
+   "offset": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.5,
+   "start": 79,
+   "end": 81,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Tipper 2",
+    "damage": 13,
+    "bkb": 9.0,
+    "kbs": 1.1,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Cla_Default.glb"
+}

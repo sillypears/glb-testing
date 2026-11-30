@@ -1,0 +1,95 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Fair",
+ "animation": "AN_May_FAir",
+ "fps": 60.0,
+ "animFrames": 40,
+ "frames": 41,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 12,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 26,
+   "iasa": 19
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fair",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 0.45,
+    "angle": 320
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fair",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 0.45,
+    "angle": 320
+   }
+  },
+  {
+   "name": "Tip",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "radius": 0.4,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fair",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 0.45,
+    "angle": 320
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

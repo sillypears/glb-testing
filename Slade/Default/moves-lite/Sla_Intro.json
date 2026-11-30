@@ -1,0 +1,19 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Intro",
+ "animation": "AN_Sla_Intro",
+ "fps": 60.0,
+ "animFrames": 135,
+ "frames": 134,
+ "windows": [
+  {
+   "name": "Full Intro",
+   "start": 0,
+   "length": 134,
+   "iasa": 120
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Sla_Default.glb"
+}

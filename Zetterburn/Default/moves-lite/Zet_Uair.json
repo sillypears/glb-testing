@@ -1,0 +1,158 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Uair",
+ "animation": "AN_Zet_UAir",
+ "fps": 60.0,
+ "animFrames": 38,
+ "frames": 38,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 8,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 11,
+   "length": 27,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweetspot",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    2.3,
+    0.6
+   ],
+   "radius": 0.1,
+   "start": 8,
+   "end": 8,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 0.95,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Sour Chest",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.35,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Super Sour",
+    "damage": 4,
+    "bkb": 4.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sour Elbow R",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Sour Elbow L",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Sour Wrist R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.25
+   ],
+   "radius": 0.35000000000000003,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Sour Wrist L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.25
+   ],
+   "radius": 0.35000000000000003,
+   "start": 8,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 5,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

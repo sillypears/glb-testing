@@ -1,0 +1,233 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Ustrong",
+ "animation": "AN_Ran_UStrong",
+ "fps": 60.0,
+ "animFrames": 110,
+ "frames": 116,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 8,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 68,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 70,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 74,
+   "length": 42,
+   "iasa": 33
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweetspot",
+   "bone": "Root",
+   "offset": [
+    0.15,
+    2.55,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 70,
+   "end": 70,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 13,
+    "bkb": 8.0,
+    "kbs": 1.07,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Early Sour Wrist L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 71,
+   "end": 72,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Sour",
+    "damage": 10,
+    "bkb": 7.5,
+    "kbs": 0.85,
+    "angle": 82
+   }
+  },
+  {
+   "name": "Early Sour Wrist R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 71,
+   "end": 72,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Sour",
+    "damage": 10,
+    "bkb": 7.5,
+    "kbs": 0.85,
+    "angle": 82
+   }
+  },
+  {
+   "name": "Early Sour Elbow L",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 71,
+   "end": 72,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Sour",
+    "damage": 10,
+    "bkb": 7.5,
+    "kbs": 0.85,
+    "angle": 82
+   }
+  },
+  {
+   "name": "Early Sour Elbow R",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 71,
+   "end": 72,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Sour",
+    "damage": 10,
+    "bkb": 7.5,
+    "kbs": 0.85,
+    "angle": 82
+   }
+  },
+  {
+   "name": "Late Sour Wrist L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 73,
+   "end": 73,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Sour",
+    "damage": 8,
+    "bkb": 7.0,
+    "kbs": 0.8,
+    "angle": 72
+   }
+  },
+  {
+   "name": "Late Sour Wrist R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 73,
+   "end": 73,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Sour",
+    "damage": 8,
+    "bkb": 7.0,
+    "kbs": 0.8,
+    "angle": 72
+   }
+  },
+  {
+   "name": "Late Sour Elbow L",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 73,
+   "end": 73,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Sour",
+    "damage": 8,
+    "bkb": 7.0,
+    "kbs": 0.8,
+    "angle": 72
+   }
+  },
+  {
+   "name": "Late Sour Elbow R",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 73,
+   "end": 73,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Sour",
+    "damage": 8,
+    "bkb": 7.0,
+    "kbs": 0.8,
+    "angle": 72
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

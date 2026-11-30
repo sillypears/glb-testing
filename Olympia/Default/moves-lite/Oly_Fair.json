@@ -1,0 +1,95 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Fair",
+ "animation": "AN_Oly_FAir",
+ "fps": 60.0,
+ "animFrames": 54,
+ "frames": 54,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 11,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 39,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Scapula",
+   "bone": "Scapula_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.4,
+   "start": 11,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Normal",
+    "damage": 10,
+    "bkb": 5.0,
+    "kbs": 0.9,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Spike",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 13,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Spike",
+    "damage": 9,
+    "bkb": 4.75,
+    "kbs": 0.475,
+    "angle": 315
+   }
+  },
+  {
+   "name": "Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 11,
+   "end": 13,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Normal",
+    "damage": 10,
+    "bkb": 5.0,
+    "kbs": 0.9,
+    "angle": 40
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

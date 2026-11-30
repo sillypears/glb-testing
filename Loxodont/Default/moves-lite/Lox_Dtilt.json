@@ -1,0 +1,116 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Dtilt",
+ "animation": "AN_Lox_DTilt",
+ "fps": 60.0,
+ "animFrames": 38,
+ "frames": 44,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 13,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 28,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Ankle",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.05,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 13,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 5.5,
+    "kbs": 0.5,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Lava Front",
+   "bone": "Ankle_L",
+   "offset": [
+    0.85,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 13,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 10,
+    "bkb": 9.0,
+    "kbs": 0.4,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Lava Back",
+   "bone": "Ankle_L",
+   "offset": [
+    -0.55,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 13,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 10,
+    "bkb": 9.0,
+    "kbs": 0.4,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_L",
+   "offset": [
+    -0.25,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 13,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 5.5,
+    "kbs": 0.5,
+    "angle": 285
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

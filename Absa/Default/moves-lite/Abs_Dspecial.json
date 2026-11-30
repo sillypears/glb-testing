@@ -1,0 +1,37 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_Dspecial",
+ "animation": "AN_Abs_DSpecial",
+ "fps": 60.0,
+ "animFrames": 127,
+ "frames": 127,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 23,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 23,
+   "length": 40,
+   "iasa": -1
+  },
+  {
+   "name": "Charged Recovery",
+   "start": 63,
+   "length": 35,
+   "iasa": 20
+  },
+  {
+   "name": "Uncharged Recovery",
+   "start": 100,
+   "length": 27,
+   "iasa": 12
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Abs_Default.glb"
+}

@@ -1,0 +1,89 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Dspecial",
+ "animation": "AN_Lox_DSpecial",
+ "fps": 60.0,
+ "animFrames": 200,
+ "frames": 199,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "level 0 active",
+   "start": 8,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "level 0 recovery",
+   "start": 11,
+   "length": 41,
+   "iasa": 22
+  },
+  {
+   "name": "level 1 active",
+   "start": 53,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "level 1 recovery",
+   "start": 57,
+   "length": 34,
+   "iasa": 15
+  },
+  {
+   "name": "level 2 active",
+   "start": 107,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "level 2 recovery",
+   "start": 111,
+   "length": 34,
+   "iasa": 15
+  },
+  {
+   "name": "level 3 active",
+   "start": 161,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "level 3 recovery",
+   "start": 165,
+   "length": 34,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Flub",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.9,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 8,
+   "end": 10,
+   "window": "level 0 active",
+   "clamp": false,
+   "hit": {
+    "name": "Flub",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

@@ -1,0 +1,49 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Zair",
+ "animation": "AN_Sla_Tether_Grab",
+ "fps": 60.0,
+ "animFrames": 173,
+ "frames": 230,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 50,
+   "length": 25,
+   "iasa": -1
+  },
+  {
+   "name": "Reel In",
+   "start": 150,
+   "length": 24,
+   "iasa": -1
+  },
+  {
+   "name": "Reel In Recovery",
+   "start": 200,
+   "length": 30,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Sla_Default.glb"
+}

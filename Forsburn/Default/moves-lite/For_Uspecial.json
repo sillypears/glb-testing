@@ -1,0 +1,95 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Uspecial",
+ "animation": "AN_For_USpecial",
+ "fps": 60.0,
+ "animFrames": 178,
+ "frames": 178,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Travel",
+   "start": 18,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Startup 2",
+   "start": 39,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 44,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Start",
+   "start": 49,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Grounded Recovery",
+   "start": 59,
+   "length": 31,
+   "iasa": 20
+  },
+  {
+   "name": "Aerial Recovery",
+   "start": 101,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 116,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 137,
+   "length": 20,
+   "iasa": 10
+  },
+  {
+   "name": "In-Smoke Recovery",
+   "start": 168,
+   "length": 10,
+   "iasa": 0
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Uspecial",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    1.1,
+    0.0
+   ],
+   "radius": 1.3,
+   "start": 44,
+   "end": 48,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uspecial",
+    "damage": 8,
+    "bkb": 8.0,
+    "kbs": 0.5,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

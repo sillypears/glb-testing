@@ -1,0 +1,245 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Nair",
+ "animation": "AN_For_NAir",
+ "fps": 60.0,
+ "animFrames": 39,
+ "frames": 42,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 6,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 9,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 10,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 13,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 14,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 17,
+   "length": 25,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Base 1",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Base",
+    "damage": 2,
+    "bkb": 7.0,
+    "kbs": 0.25,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Body 1",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 6,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Base",
+    "damage": 2,
+    "bkb": 7.0,
+    "kbs": 0.25,
+    "angle": 135
+   }
+  },
+  {
+   "name": "Tip 1",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 8,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Tip",
+    "damage": 3,
+    "bkb": 8.0,
+    "kbs": 0.2,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Base 2",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 10,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 2,
+    "bkb": 7.0,
+    "kbs": 0.25,
+    "angle": 10
+   }
+  },
+  {
+   "name": "Body 2",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 10,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 2,
+    "bkb": 7.0,
+    "kbs": 0.25,
+    "angle": 10
+   }
+  },
+  {
+   "name": "Tip 2",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "radius": 0.5,
+   "start": 10,
+   "end": 12,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 2,
+    "bkb": 7.0,
+    "kbs": 0.25,
+    "angle": 10
+   }
+  },
+  {
+   "name": "Base 3",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 14,
+   "end": 16,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Body 3",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 14,
+   "end": 16,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip 3",
+   "bone": "Weapon_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "radius": 0.5,
+   "start": 14,
+   "end": 16,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_For_Default.glb"
+}

@@ -1,0 +1,31 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Bthrow",
+ "animation": "AN_Gal_BThrow",
+ "fps": 60.0,
+ "animFrames": 53,
+ "frames": 53,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 18,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 34,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Gal_Default.glb"
+}

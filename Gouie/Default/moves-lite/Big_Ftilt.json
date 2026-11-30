@@ -1,0 +1,245 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_Ftilt",
+ "animation": "AN_Big_FTilt",
+ "fps": 60.0,
+ "animFrames": 143,
+ "frames": 143,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 5,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 10,
+   "length": 38,
+   "iasa": 30
+  },
+  {
+   "name": "Active Up",
+   "start": 50,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Up",
+   "start": 55,
+   "length": 38,
+   "iasa": 30
+  },
+  {
+   "name": "Active Down",
+   "start": 100,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery Down",
+   "start": 105,
+   "length": 38,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Fist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "radius": 0.5,
+   "start": 5,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 5,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    -0.2,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 5,
+   "end": 5,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Fist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "radius": 0.5,
+   "start": 50,
+   "end": 50,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 50,
+   "end": 50,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    -0.2,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 50,
+   "end": 50,
+   "window": "Active Up",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Fist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "radius": 0.5,
+   "start": 100,
+   "end": 100,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 100,
+   "end": 100,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_L",
+   "offset": [
+    -0.2,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 100,
+   "end": 100,
+   "window": "Active Down",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

@@ -1,0 +1,31 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Intro",
+ "animation": "AN_Ran_Intro",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Dive",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Forming Sash",
+   "start": 12,
+   "length": 84,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 96,
+   "length": 24,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Ran_Default.glb"
+}

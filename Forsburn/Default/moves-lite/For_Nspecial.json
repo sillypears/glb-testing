@@ -1,0 +1,37 @@
+{
+ "character": "Forsburn",
+ "skin": "Default",
+ "move": "For_Nspecial",
+ "animation": "AN_For_NSpecial",
+ "fps": 60.0,
+ "animFrames": 60,
+ "frames": 60,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 9,
+   "length": 27,
+   "iasa": 21
+  },
+  {
+   "name": "Empowered Release",
+   "start": 41,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Empowered Recovery",
+   "start": 42,
+   "length": 18,
+   "iasa": 10
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_For_Default.glb"
+}

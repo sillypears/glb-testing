@@ -1,0 +1,53 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Uthrow",
+ "animation": "AN_Eta_UThrow",
+ "fps": 60.0,
+ "animFrames": 55,
+ "frames": 55,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 12,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 40,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Head",
+   "bone": "Head_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 4,
+    "bkb": 7.5,
+    "kbs": 0.6,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Eta_Default.glb"
+}

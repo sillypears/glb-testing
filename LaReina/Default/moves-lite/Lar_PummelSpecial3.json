@@ -1,0 +1,104 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_PummelSpecial3",
+ "animation": "AN_Lar_Special_Pummel3",
+ "fps": 60.0,
+ "animFrames": 158,
+ "frames": 158,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Toss Recovery",
+   "start": 11,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Leap",
+   "start": 41,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Spin",
+   "start": 57,
+   "length": 50,
+   "iasa": -1
+  },
+  {
+   "name": "Fall",
+   "start": 107,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Active",
+   "start": 117,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 118,
+   "length": 40,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Regrab",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 1.5,
+   "start": 41,
+   "end": 41,
+   "window": "Leap",
+   "clamp": false,
+   "hit": {
+    "name": "None",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 0
+   }
+  },
+  {
+   "name": "Landing",
+   "bone": "Root",
+   "offset": [
+    -1.0,
+    0.6,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 117,
+   "end": 117,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing",
+    "damage": 18,
+    "bkb": 9.75,
+    "kbs": 0.9,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

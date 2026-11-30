@@ -1,0 +1,194 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Uspecial",
+ "animation": "AN_May_USpecial",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 118,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 9,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 10,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Special Fall",
+   "start": 32,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 47,
+   "length": 30,
+   "iasa": 25
+  },
+  {
+   "name": "Tether Startup",
+   "start": 80,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Tether Travel",
+   "start": 85,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Tether Recovery",
+   "start": 97,
+   "length": 21,
+   "iasa": 12
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.5,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Hit 1 Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.5,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Hit 2 Early Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.4,
+   "start": 10,
+   "end": 13,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2 Early",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 1.08,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Hit 2 Early Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 10,
+   "end": 13,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2 Early",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 1.08,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Hit 2 Late Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 14,
+   "end": 17,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2 Late",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.89,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Hit 2 Late Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 14,
+   "end": 17,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2 Late",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.89,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

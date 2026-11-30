@@ -1,0 +1,19 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Intro",
+ "animation": "AN_Gal_Intro",
+ "fps": 60.0,
+ "animFrames": 120,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Intro",
+   "start": 0,
+   "length": 120,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Gal_Default.glb"
+}

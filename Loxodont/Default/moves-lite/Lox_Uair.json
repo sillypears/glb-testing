@@ -1,0 +1,95 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Uair",
+ "animation": "AN_Lox_UAir",
+ "fps": 60.0,
+ "animFrames": 50,
+ "frames": 49,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 33,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Axe Mid",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.5,
+   "start": 10,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 4.0,
+    "kbs": 0.7,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Axe Head Early",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 10,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet Early",
+    "damage": 9,
+    "bkb": 4.2,
+    "kbs": 0.92,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Axe Head Late",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 12,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet Late",
+    "damage": 8,
+    "bkb": 3.0,
+    "kbs": 0.85,
+    "angle": 55
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

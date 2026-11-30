@@ -1,0 +1,179 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Uspecial",
+ "animation": "AN_Fle_USpecial",
+ "fps": 60.0,
+ "animFrames": 124,
+ "frames": 124,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Rising Active",
+   "start": 10,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Rising Recovery",
+   "start": 12,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Stalled",
+   "start": 16,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Launch Active",
+   "start": 29,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Travel Active",
+   "start": 30,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Travel Grounded",
+   "start": 30,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 44,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Looping Special Fall",
+   "start": 57,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 88,
+   "length": 36,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Rising Chest",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 10,
+   "end": 11,
+   "window": "Rising Active",
+   "clamp": true,
+   "hit": {
+    "name": "Rising",
+    "damage": 4,
+    "bkb": 12.0,
+    "kbs": 0.3,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Rising Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 10,
+   "end": 11,
+   "window": "Rising Active",
+   "clamp": true,
+   "hit": {
+    "name": "Rising",
+    "damage": 4,
+    "bkb": 12.0,
+    "kbs": 0.3,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Launch Sour",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 29,
+   "end": 29,
+   "window": "Launch Active",
+   "clamp": true,
+   "hit": {
+    "name": "Travel",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.85,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Launch",
+   "bone": "Ankle_R",
+   "offset": [
+    -0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 29,
+   "end": 29,
+   "window": "Launch Active",
+   "clamp": true,
+   "hit": {
+    "name": "Launch",
+    "damage": 12,
+    "bkb": 6.5,
+    "kbs": 0.9,
+    "angle": 145
+   }
+  },
+  {
+   "name": "Travel",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 30,
+   "end": 43,
+   "window": "Travel Active",
+   "clamp": true,
+   "hit": {
+    "name": "Travel",
+    "damage": 9,
+    "bkb": 6.5,
+    "kbs": 0.85,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

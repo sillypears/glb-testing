@@ -1,0 +1,86 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_Dstrong",
+ "animation": "AN_Kra_DStrong",
+ "fps": 60.0,
+ "animFrames": 114,
+ "frames": 117,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 4,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 64,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 72,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 75,
+   "length": 42,
+   "iasa": 36
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweetspot",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.3,
+    -0.5
+   ],
+   "radius": 0.3,
+   "start": 72,
+   "end": 74,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 14,
+    "bkb": 7.0,
+    "kbs": 1.2,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Sour Center",
+   "bone": "Root",
+   "offset": [
+    1.25,
+    0.6,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 72,
+   "end": 74,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 12,
+    "bkb": 6.0,
+    "kbs": 1.15,
+    "angle": 60
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

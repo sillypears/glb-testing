@@ -1,0 +1,200 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Bair",
+ "animation": "AN_Ran_BAir",
+ "fps": 60.0,
+ "animFrames": 45,
+ "frames": 44,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 4,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 20,
+   "length": 24,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Butt",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 4,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Reverse",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Early Reverse",
+   "bone": "Knee_L",
+   "offset": [
+    -0.12,
+    -0.12,
+    0.25
+   ],
+   "radius": 0.35000000000000003,
+   "start": 4,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Reverse",
+    "damage": 5,
+    "bkb": 3.0,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Early Knee",
+   "bone": "Knee_R",
+   "offset": [
+    0.15,
+    0.0,
+    0.15
+   ],
+   "radius": 0.35000000000000003,
+   "start": 4,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Sourspot",
+    "damage": 6,
+    "bkb": 4.0,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Early Tipper",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 4,
+   "end": 6,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Sweetspot",
+    "damage": 8,
+    "bkb": 5.0,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Butt",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Reverse",
+    "damage": 3,
+    "bkb": 2.0,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Reverse",
+   "bone": "Knee_L",
+   "offset": [
+    -0.12,
+    -0.12,
+    0.25
+   ],
+   "radius": 0.3,
+   "start": 7,
+   "end": 19,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Reverse",
+    "damage": 3,
+    "bkb": 2.0,
+    "kbs": 0.45,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Knee",
+   "bone": "Knee_R",
+   "offset": [
+    0.15,
+    0.0,
+    0.15
+   ],
+   "radius": 0.3,
+   "start": 7,
+   "end": 19,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Sourspot",
+    "damage": 4,
+    "bkb": 3.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Late Tipper",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 7,
+   "end": 19,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Sweetspot",
+    "damage": 6,
+    "bkb": 3.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

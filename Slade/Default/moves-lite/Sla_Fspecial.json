@@ -1,0 +1,1208 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Fspecial",
+ "animation": "AN_Sla_FSpecial",
+ "fps": 60.0,
+ "animFrames": 971,
+ "frames": 965,
+ "windows": [
+  {
+   "name": "Startup 1",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 6,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 1",
+   "start": 9,
+   "length": 36,
+   "iasa": 21
+  },
+  {
+   "name": "Startup 2 F",
+   "start": 100,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2 F",
+   "start": 112,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2 F",
+   "start": 115,
+   "length": 40,
+   "iasa": 23
+  },
+  {
+   "name": "Startup 2 D",
+   "start": 200,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2 D",
+   "start": 208,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 2 D",
+   "start": 210,
+   "length": 38,
+   "iasa": 17
+  },
+  {
+   "name": "Startup 3 F",
+   "start": 300,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3 F",
+   "start": 310,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3 F",
+   "start": 314,
+   "length": 46,
+   "iasa": 25
+  },
+  {
+   "name": "Startup 3 D",
+   "start": 400,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3 D",
+   "start": 414,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3 D",
+   "start": 418,
+   "length": 52,
+   "iasa": 27
+  },
+  {
+   "name": "Startup 3 B",
+   "start": 500,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3 B",
+   "start": 502,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 3 B",
+   "start": 514,
+   "length": 48,
+   "iasa": 25
+  },
+  {
+   "name": "Startup 4 F",
+   "start": 600,
+   "length": 22,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4 F",
+   "start": 622,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 4 F",
+   "start": 626,
+   "length": 49,
+   "iasa": 30
+  },
+  {
+   "name": "Startup 4 D",
+   "start": 700,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4 D 1",
+   "start": 711,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 4 D 1",
+   "start": 714,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4 D 2",
+   "start": 717,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 4 D 2",
+   "start": 720,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4 D 3",
+   "start": 723,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 4 D 3",
+   "start": 726,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4 D 4",
+   "start": 729,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between 4 D 4",
+   "start": 732,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4 D 5",
+   "start": 735,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 4 D",
+   "start": 738,
+   "length": 47,
+   "iasa": 24
+  },
+  {
+   "name": "Startup 4 B",
+   "start": 800,
+   "length": 17,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4 B",
+   "start": 817,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 4 B",
+   "start": 820,
+   "length": 55,
+   "iasa": 28
+  },
+  {
+   "name": "Startup 4 U",
+   "start": 900,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4 U",
+   "start": 913,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery 4 U",
+   "start": 918,
+   "length": 47,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Arm 1",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 6,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Inner",
+    "damage": 3,
+    "bkb": 6.35,
+    "kbs": 0.1,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Tip 1",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 6,
+   "end": 6,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Outer",
+    "damage": 3,
+    "bkb": 6.35,
+    "kbs": 0.1,
+    "angle": 95
+   }
+  },
+  {
+   "name": "Base 1",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 6,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1 Inner",
+    "damage": 3,
+    "bkb": 6.35,
+    "kbs": 0.1,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Arm 2F",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 112,
+   "end": 112,
+   "window": "Active 2 F",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2F Inner",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.45,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Tip 2F",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 112,
+   "end": 112,
+   "window": "Active 2 F",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2F Outer",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.45,
+    "angle": 100
+   }
+  },
+  {
+   "name": "Base 2F",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 112,
+   "end": 112,
+   "window": "Active 2 F",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2F Inner",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.45,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Arm 2D",
+   "bone": "Root",
+   "offset": [
+    0.4,
+    0.3,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 208,
+   "end": 208,
+   "window": "Active 2 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2D Ground",
+    "damage": 3,
+    "bkb": 5.5,
+    "kbs": 0.2,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip 2D",
+   "bone": "Root",
+   "offset": [
+    1.6,
+    0.3,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 208,
+   "end": 208,
+   "window": "Active 2 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2D Ground",
+    "damage": 3,
+    "bkb": 5.5,
+    "kbs": 0.2,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base 2D",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 208,
+   "end": 208,
+   "window": "Active 2 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2D Ground",
+    "damage": 3,
+    "bkb": 5.5,
+    "kbs": 0.2,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Arm 2D Air",
+   "bone": "Root",
+   "offset": [
+    0.4,
+    0.3,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 208,
+   "end": 208,
+   "window": "Active 2 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2D Air",
+    "damage": 3,
+    "bkb": 3.5,
+    "kbs": 0.2,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Tip 2D Air",
+   "bone": "Root",
+   "offset": [
+    1.6,
+    0.3,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 208,
+   "end": 208,
+   "window": "Active 2 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2D Air",
+    "damage": 3,
+    "bkb": 3.5,
+    "kbs": 0.2,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Base 2D Air",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    0.3,
+    0.0
+   ],
+   "radius": 0.35000000000000003,
+   "start": 208,
+   "end": 208,
+   "window": "Active 2 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2D Air",
+    "damage": 3,
+    "bkb": 3.5,
+    "kbs": 0.2,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Arm 3F",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 310,
+   "end": 310,
+   "window": "Active 3 F",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3F",
+    "damage": 8,
+    "bkb": 4.2,
+    "kbs": 0.95,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip 3F",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 310,
+   "end": 310,
+   "window": "Active 3 F",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3F",
+    "damage": 8,
+    "bkb": 4.2,
+    "kbs": 0.95,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base 3F",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 310,
+   "end": 310,
+   "window": "Active 3 F",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3F",
+    "damage": 8,
+    "bkb": 4.2,
+    "kbs": 0.95,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder 3F",
+   "bone": "Scapula_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 310,
+   "end": 310,
+   "window": "Active 3 F",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3F",
+    "damage": 8,
+    "bkb": 4.2,
+    "kbs": 0.95,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arm 3D Ground",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 414,
+   "end": 414,
+   "window": "Active 3 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3D Ground",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip 3D Ground",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 414,
+   "end": 414,
+   "window": "Active 3 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3D Ground",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base 3D Ground",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 414,
+   "end": 414,
+   "window": "Active 3 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3D Ground",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.25,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Arm 3D",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 414,
+   "end": 414,
+   "window": "Active 3 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3D",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.65,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Tip 3D",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 414,
+   "end": 414,
+   "window": "Active 3 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3D",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.65,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Base 3D",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 414,
+   "end": 414,
+   "window": "Active 3 D",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3D",
+    "damage": 7,
+    "bkb": 6.0,
+    "kbs": 0.65,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Arm 4F",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 622,
+   "end": 622,
+   "window": "Active 4 F",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4F",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 1.2,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip 4F",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 622,
+   "end": 622,
+   "window": "Active 4 F",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4F",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 1.2,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base 4F",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 622,
+   "end": 622,
+   "window": "Active 4 F",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4F",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 1.2,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arm 4D Multi",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 711,
+   "end": 711,
+   "window": "Active 4 D 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Tip 4D Multi",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 711,
+   "end": 711,
+   "window": "Active 4 D 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Base 4D Multi",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 711,
+   "end": 711,
+   "window": "Active 4 D 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Arm 4D Multi",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 717,
+   "end": 717,
+   "window": "Active 4 D 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Tip 4D Multi",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 717,
+   "end": 717,
+   "window": "Active 4 D 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Base 4D Multi",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 717,
+   "end": 717,
+   "window": "Active 4 D 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Arm 4D Multi",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 723,
+   "end": 723,
+   "window": "Active 4 D 3",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Tip 4D Multi",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 723,
+   "end": 723,
+   "window": "Active 4 D 3",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Base 4D Multi",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 723,
+   "end": 723,
+   "window": "Active 4 D 3",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Arm 4D Multi",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 729,
+   "end": 729,
+   "window": "Active 4 D 4",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Tip 4D Multi",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 729,
+   "end": 729,
+   "window": "Active 4 D 4",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Base 4D Multi",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 729,
+   "end": 729,
+   "window": "Active 4 D 4",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 4D Multi",
+    "damage": 2,
+    "bkb": 2.0,
+    "kbs": 0.0,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Arm 4D Final",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 735,
+   "end": 735,
+   "window": "Active 4 D 5",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4D Final",
+    "damage": 4,
+    "bkb": 4.6,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Tip 4D Final",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 735,
+   "end": 735,
+   "window": "Active 4 D 5",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4D Final",
+    "damage": 4,
+    "bkb": 4.6,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Base 4D Final",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 735,
+   "end": 735,
+   "window": "Active 4 D 5",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4D Final",
+    "damage": 4,
+    "bkb": 4.6,
+    "kbs": 0.5,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Arm 4B",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 817,
+   "end": 817,
+   "window": "Active 4 B",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4B",
+    "damage": 10,
+    "bkb": 5.5,
+    "kbs": 0.95,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Tip 4B",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 817,
+   "end": 817,
+   "window": "Active 4 B",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4B",
+    "damage": 10,
+    "bkb": 5.5,
+    "kbs": 0.95,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Base 4B",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 817,
+   "end": 817,
+   "window": "Active 4 B",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4B",
+    "damage": 10,
+    "bkb": 5.5,
+    "kbs": 0.95,
+    "angle": 40
+   }
+  },
+  {
+   "name": "Arm 4U",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 913,
+   "end": 913,
+   "window": "Active 4 U",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4U",
+    "damage": 10,
+    "bkb": 6.75,
+    "kbs": 1.0,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Tip 4U",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.4,
+   "start": 913,
+   "end": 913,
+   "window": "Active 4 U",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4U",
+    "damage": 10,
+    "bkb": 6.75,
+    "kbs": 1.0,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Base 4U",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 913,
+   "end": 913,
+   "window": "Active 4 U",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 4U",
+    "damage": 10,
+    "bkb": 6.75,
+    "kbs": 1.0,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

@@ -1,0 +1,128 @@
+{
+ "character": "Gouie",
+ "skin": "Default",
+ "move": "Big_GetupAttack",
+ "animation": "AN_Big_GetupAttack",
+ "fps": 60.0,
+ "animFrames": 58,
+ "frames": 58,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 13,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between",
+   "start": 15,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 23,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 25,
+   "length": 33,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Front",
+   "bone": "Root",
+   "offset": [
+    1.5,
+    0.4,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 13,
+   "end": 13,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Root",
+   "offset": [
+    -1.5,
+    0.4,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 13,
+   "end": 13,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Front",
+   "bone": "Root",
+   "offset": [
+    1.5,
+    0.4,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 23,
+   "end": 23,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Root",
+   "offset": [
+    -1.5,
+    0.4,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 23,
+   "end": 23,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Gattack",
+    "damage": 6,
+    "bkb": 9.0,
+    "kbs": 0.25,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gou_Default.glb"
+}

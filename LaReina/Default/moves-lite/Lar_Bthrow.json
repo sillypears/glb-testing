@@ -1,0 +1,65 @@
+{
+ "character": "LaReina",
+ "skin": "Default",
+ "move": "Lar_Bthrow",
+ "animation": "AN_Lar_BThrow",
+ "fps": 60.0,
+ "animFrames": 75,
+ "frames": 75,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Spinning Active",
+   "start": 12,
+   "length": 28,
+   "iasa": -1
+  },
+  {
+   "name": "Throw Startup",
+   "start": 40,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 44,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 45,
+   "length": 30,
+   "iasa": 23
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Swing",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 12,
+   "end": 12,
+   "window": "Spinning Active",
+   "clamp": true,
+   "hit": {
+    "name": "Swing KB",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Lar_Default.glb"
+}

@@ -1,0 +1,92 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Fstrong",
+ "animation": "AN_Wra_FStrong",
+ "fps": 60.0,
+ "animFrames": 155,
+ "frames": 157,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 8,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 68,
+   "length": 5,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 73,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 75,
+   "length": 42,
+   "iasa": 37
+  },
+  {
+   "name": "Landing",
+   "start": 117,
+   "length": 40,
+   "iasa": 35
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sour Back",
+   "bone": "Elbow_R",
+   "offset": [
+    0.05,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 73,
+   "end": 76,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 10,
+    "bkb": 5.5,
+    "kbs": 0.8,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Sweetspot",
+   "bone": "MiddleFinger1_R",
+   "offset": [
+    0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 73,
+   "end": 74,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 14,
+    "bkb": 5.5,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

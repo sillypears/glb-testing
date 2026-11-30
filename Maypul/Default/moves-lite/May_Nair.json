@@ -1,0 +1,158 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Nair",
+ "animation": "AN_May_NAir",
+ "fps": 60.0,
+ "animFrames": 36,
+ "frames": 36,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 8,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 21,
+   "iasa": 15
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Front",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.58,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Early Back",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.58,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Early Mid",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.58,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Late Front",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.05
+   ],
+   "radius": 0.45,
+   "start": 10,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 4.25,
+    "kbs": 0.48,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Late Back",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.05
+   ],
+   "radius": 0.45,
+   "start": 10,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 4.25,
+    "kbs": 0.48,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Late Mid",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 10,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 4,
+    "bkb": 4.25,
+    "kbs": 0.48,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

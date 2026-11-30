@@ -1,0 +1,134 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_LedgeSpecial",
+ "animation": "AN_Wra_LedgeSpecial",
+ "fps": 60.0,
+ "animFrames": 129,
+ "frames": 133,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Rising",
+   "start": 45,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Stalled",
+   "start": 60,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Falling Active",
+   "start": 80,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Active",
+   "start": 90,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 93,
+   "length": 40,
+   "iasa": 33
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Dive",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 80,
+   "end": 88,
+   "window": "Falling Active",
+   "clamp": true,
+   "hit": {
+    "name": "Landing KB",
+    "damage": 12,
+    "bkb": 10.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Center",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.5,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 90,
+   "end": 92,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing KB",
+    "damage": 12,
+    "bkb": 10.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Front",
+   "bone": "Root",
+   "offset": [
+    0.9,
+    0.5,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 90,
+   "end": 92,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing KB",
+    "damage": 12,
+    "bkb": 10.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Back",
+   "bone": "Root",
+   "offset": [
+    -0.9,
+    0.5,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 90,
+   "end": 92,
+   "window": "Landing Active",
+   "clamp": false,
+   "hit": {
+    "name": "Landing KB",
+    "damage": 12,
+    "bkb": 10.0,
+    "kbs": 0.65,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

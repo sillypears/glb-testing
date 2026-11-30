@@ -1,0 +1,80 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Fthrow",
+ "animation": "AN_Zet_FThrow",
+ "fps": 60.0,
+ "animFrames": 73,
+ "frames": 73,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 31,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 31,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 33,
+   "length": 40,
+   "iasa": 30
+  },
+  {
+   "name": "Consume Active",
+   "start": 32,
+   "length": 1,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Fthrow",
+   "bone": "Head_M",
+   "offset": [
+    0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 31,
+   "end": 32,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Normal",
+    "damage": 6,
+    "bkb": 10.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Consume",
+   "bone": "Head_M",
+   "offset": [
+    0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 32,
+   "end": 32,
+   "window": "Consume Active",
+   "clamp": true,
+   "hit": {
+    "name": "Empowered",
+    "damage": 7,
+    "bkb": 10.5,
+    "kbs": 0.7,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

@@ -1,0 +1,74 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Bthrow",
+ "animation": "AN_Ran_BThrow",
+ "fps": 60.0,
+ "animFrames": 63,
+ "frames": 63,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 15,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 16,
+   "length": 47,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Ankle",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.4
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Bthrow",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.6,
+    "angle": 115
+   }
+  },
+  {
+   "name": "Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Bthrow",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.6,
+    "angle": 115
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

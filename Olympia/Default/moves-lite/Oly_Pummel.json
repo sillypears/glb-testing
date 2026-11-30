@@ -1,0 +1,152 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Pummel",
+ "animation": "AN_Oly_Pummel",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 43,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 10,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 11,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 14,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 15,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 18,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Between 3",
+   "start": 19,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active 4",
+   "start": 22,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 23,
+   "length": 20,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 10,
+   "end": 10,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 14,
+   "end": 14,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 18,
+   "end": 18,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 22,
+   "end": 22,
+   "window": "Active 4",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 2,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

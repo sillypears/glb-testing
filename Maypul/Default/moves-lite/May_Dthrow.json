@@ -1,0 +1,65 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Dthrow",
+ "animation": "AN_May_DThrow",
+ "fps": 60.0,
+ "animFrames": 72,
+ "frames": 72,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 20,
+   "iasa": -1
+  },
+  {
+   "name": "Spinning Active",
+   "start": 20,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Slam Startup",
+   "start": 29,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Slam Active",
+   "start": 36,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 37,
+   "length": 35,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Swing",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 20,
+   "end": 20,
+   "window": "Spinning Active",
+   "clamp": true,
+   "hit": {
+    "name": "Swing KB",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 0.6,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

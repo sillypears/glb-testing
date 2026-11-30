@@ -1,0 +1,326 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Nspecial",
+ "animation": "AN_Wra_NSpecial",
+ "fps": 60.0,
+ "animFrames": 100,
+ "frames": 100,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop 1",
+   "start": 7,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop 2",
+   "start": 12,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active Loop 3",
+   "start": 17,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 23,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Final Active",
+   "start": 24,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 27,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Grounded Recovery",
+   "start": 45,
+   "length": 18,
+   "iasa": 18
+  },
+  {
+   "name": "Special Fall",
+   "start": 63,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Special Land",
+   "start": 76,
+   "length": 24,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Multi Front",
+   "bone": "Root",
+   "offset": [
+    0.85,
+    1.15,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 7,
+   "end": 11,
+   "window": "Active Loop 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 125
+   }
+  },
+  {
+   "name": "Multi Back",
+   "bone": "Root",
+   "offset": [
+    -0.85,
+    1.15,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 7,
+   "end": 11,
+   "window": "Active Loop 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 125
+   }
+  },
+  {
+   "name": "Multi Bottom",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 7,
+   "end": 11,
+   "window": "Active Loop 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Bottom",
+    "damage": 1,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Multi Front",
+   "bone": "Root",
+   "offset": [
+    0.85,
+    1.15,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 16,
+   "window": "Active Loop 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 125
+   }
+  },
+  {
+   "name": "Multi Back",
+   "bone": "Root",
+   "offset": [
+    -0.85,
+    1.15,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 16,
+   "window": "Active Loop 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 125
+   }
+  },
+  {
+   "name": "Multi Bottom",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 16,
+   "window": "Active Loop 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Bottom",
+    "damage": 1,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Multi Front",
+   "bone": "Root",
+   "offset": [
+    0.85,
+    1.15,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 17,
+   "end": 21,
+   "window": "Active Loop 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 125
+   }
+  },
+  {
+   "name": "Multi Back",
+   "bone": "Root",
+   "offset": [
+    -0.85,
+    1.15,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 17,
+   "end": 21,
+   "window": "Active Loop 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit",
+    "damage": 1,
+    "bkb": 6.0,
+    "kbs": 0.0,
+    "angle": 125
+   }
+  },
+  {
+   "name": "Multi Bottom",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 17,
+   "end": 21,
+   "window": "Active Loop 3",
+   "clamp": false,
+   "hit": {
+    "name": "Multihit Bottom",
+    "damage": 1,
+    "bkb": 8.0,
+    "kbs": 0.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Final Front",
+   "bone": "Root",
+   "offset": [
+    0.65,
+    1.25,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 24,
+   "end": 26,
+   "window": "Final Active",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.65,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Final Back",
+   "bone": "Root",
+   "offset": [
+    -0.65,
+    1.25,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 24,
+   "end": 26,
+   "window": "Final Active",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.65,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Final Bottom",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.45,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 24,
+   "end": 26,
+   "window": "Final Active",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 5.0,
+    "kbs": 0.65,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

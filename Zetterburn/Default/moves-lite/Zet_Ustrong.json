@@ -1,0 +1,140 @@
+{
+ "character": "Zetterburn",
+ "skin": "Default",
+ "move": "Zet_Ustrong",
+ "animation": "AN_Zet_UStrong",
+ "fps": 60.0,
+ "animFrames": 158,
+ "frames": 157,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 7,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 67,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 70,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 73,
+   "length": 40,
+   "iasa": 34
+  },
+  {
+   "name": "Consume Active",
+   "start": 113,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Consume Recovery",
+   "start": 116,
+   "length": 41,
+   "iasa": 32
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Ustrong Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.4,
+   "start": 70,
+   "end": 74,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Ustrong KB",
+    "damage": 12,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Ustrong Elbow",
+   "bone": "Elbow_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 70,
+   "end": 74,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Ustrong KB",
+    "damage": 12,
+    "bkb": 8.0,
+    "kbs": 1.0,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Consume High",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 113,
+   "end": 113,
+   "window": "Consume Active",
+   "clamp": false,
+   "hit": {
+    "name": "Consume",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 1.15,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Consume Low",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 113,
+   "end": 113,
+   "window": "Consume Active",
+   "clamp": false,
+   "hit": {
+    "name": "Consume",
+    "damage": 6,
+    "bkb": 8.0,
+    "kbs": 1.15,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Zet_Default.glb"
+}

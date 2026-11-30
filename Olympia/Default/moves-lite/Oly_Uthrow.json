@@ -1,0 +1,74 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Uthrow",
+ "animation": "AN_Oly_UThrow",
+ "fps": 60.0,
+ "animFrames": 44,
+ "frames": 44,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 11,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 11,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 12,
+   "length": 32,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 11,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 4,
+    "bkb": 10.6,
+    "kbs": 0.6,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Shoulder",
+   "bone": "Shoulder_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 11,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 4,
+    "bkb": 10.6,
+    "kbs": 0.6,
+    "angle": 90
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

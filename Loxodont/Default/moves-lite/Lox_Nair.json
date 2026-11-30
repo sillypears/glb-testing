@@ -1,0 +1,182 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Nair",
+ "animation": "AN_Lox_NAir",
+ "fps": 60.0,
+ "animFrames": 56,
+ "frames": 56,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 1,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 8,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 10,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 14,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 16,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 18,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 22,
+   "length": 34,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Axe Mid 1",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.55,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 4,
+    "bkb": 4.0,
+    "kbs": 0.2,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Axe Head 1",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 1",
+    "damage": 4,
+    "bkb": 4.0,
+    "kbs": 0.2,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Axe Mid 2",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.55,
+   "start": 14,
+   "end": 15,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 4,
+    "bkb": 7.0,
+    "kbs": 0.45,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Axe Head 2",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 14,
+   "end": 15,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 2",
+    "damage": 4,
+    "bkb": 7.0,
+    "kbs": 0.45,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Axe Mid 3",
+   "bone": "AxeHandleUpper2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.55,
+   "start": 18,
+   "end": 21,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3",
+    "damage": 5,
+    "bkb": 7.0,
+    "kbs": 0.55,
+    "angle": 50
+   }
+  },
+  {
+   "name": "Axe Head 3",
+   "bone": "AxeHead_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.65,
+   "start": 18,
+   "end": 21,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Hit 3",
+    "damage": 5,
+    "bkb": 7.0,
+    "kbs": 0.55,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

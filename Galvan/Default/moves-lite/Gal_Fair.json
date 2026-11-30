@@ -1,0 +1,164 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Fair",
+ "animation": "AN_Gal_FAir",
+ "fps": 60.0,
+ "animFrames": 47,
+ "frames": 47,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 13,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Reinforced Active",
+   "start": 13,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 28,
+   "iasa": 17
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist Normal",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal",
+    "damage": 10,
+    "bkb": 4.0,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow Normal",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal",
+    "damage": 10,
+    "bkb": 4.0,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder Normal",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 13,
+   "end": 13,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Normal",
+    "damage": 10,
+    "bkb": 4.0,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Wrist Reinforced",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 13,
+   "end": 13,
+   "window": "Reinforced Active",
+   "clamp": false,
+   "hit": {
+    "name": "Reinforced",
+    "damage": 12,
+    "bkb": 5.5,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Elbow Reinforced",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 13,
+   "end": 13,
+   "window": "Reinforced Active",
+   "clamp": false,
+   "hit": {
+    "name": "Reinforced",
+    "damage": 12,
+    "bkb": 5.5,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Shoulder Reinforced",
+   "bone": "Shoulder_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 13,
+   "end": 13,
+   "window": "Reinforced Active",
+   "clamp": false,
+   "hit": {
+    "name": "Reinforced",
+    "damage": 12,
+    "bkb": 5.5,
+    "kbs": 1.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

@@ -1,0 +1,53 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Pummel",
+ "animation": "AN_Cla_Pummel",
+ "fps": 60.0,
+ "animFrames": 31,
+ "frames": 31,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 10,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 11,
+   "length": 20,
+   "iasa": 20
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Pummel",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.85,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 10,
+   "end": 10,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Pummel",
+    "damage": 8,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Cla_Default.glb"
+}

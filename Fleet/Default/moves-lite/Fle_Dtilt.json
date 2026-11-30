@@ -1,0 +1,74 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Dtilt",
+ "animation": "AN_Fle_DTilt",
+ "fps": 60.0,
+ "animFrames": 34,
+ "frames": 34,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 12,
+   "length": 22,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweet",
+    "damage": 6,
+    "bkb": 7.0,
+    "kbs": 0.4,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Tip",
+   "bone": "BowLimb3_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.4,
+    "angle": 40
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

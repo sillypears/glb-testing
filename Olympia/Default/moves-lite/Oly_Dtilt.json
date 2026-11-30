@@ -1,0 +1,95 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Dtilt",
+ "animation": "AN_Oly_DTilt",
+ "fps": 60.0,
+ "animFrames": 32,
+ "frames": 32,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 4,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 6,
+   "length": 26,
+   "iasa": 13
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.3,
+   "start": 4,
+   "end": 4,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Inner",
+    "damage": 4,
+    "bkb": 4.0,
+    "kbs": 0.5,
+    "angle": 75
+   }
+  },
+  {
+   "name": "Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.08
+   ],
+   "radius": 0.3,
+   "start": 4,
+   "end": 4,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Mid",
+    "damage": 4,
+    "bkb": 4.0,
+    "kbs": 0.5,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Ankle",
+   "bone": "Ankle_L",
+   "offset": [
+    -0.05,
+    -0.1,
+    0.0
+   ],
+   "radius": 0.3,
+   "start": 4,
+   "end": 4,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Outer",
+    "damage": 4,
+    "bkb": 4.0,
+    "kbs": 0.5,
+    "angle": 65
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}

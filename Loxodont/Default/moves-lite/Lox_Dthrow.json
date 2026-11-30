@@ -1,0 +1,80 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Dthrow",
+ "animation": "AN_Lox_DThrow",
+ "fps": 60.0,
+ "animFrames": 76,
+ "frames": 76,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 21,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 40,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 41,
+   "length": 35,
+   "iasa": 23
+  },
+  {
+   "name": "Lava Active",
+   "start": 40,
+   "length": 1,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Lava Front",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.7,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 40,
+   "end": 40,
+   "window": "Lava Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lava Hit",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.375,
+    "angle": 72
+   }
+  },
+  {
+   "name": "Lava Back",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 40,
+   "end": 40,
+   "window": "Lava Active",
+   "clamp": false,
+   "hit": {
+    "name": "Lava Hit",
+    "damage": 4,
+    "bkb": 8.0,
+    "kbs": 0.375,
+    "angle": 72
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

@@ -1,0 +1,134 @@
+{
+ "character": "Wrastor",
+ "skin": "Default",
+ "move": "Wra_Ustrong",
+ "animation": "AN_Wra_UStrong",
+ "fps": 60.0,
+ "animFrames": 157,
+ "frames": 157,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 10,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 70,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 76,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 78,
+   "length": 40,
+   "iasa": 34
+  },
+  {
+   "name": "Landing",
+   "start": 120,
+   "length": 37,
+   "iasa": 32
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Sweetspot",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    1.95,
+    -0.6
+   ],
+   "radius": 0.3,
+   "start": 76,
+   "end": 77,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sweetspot",
+    "damage": 13,
+    "bkb": 6.25,
+    "kbs": 1.05,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Sour Center",
+   "bone": "Spine1_M",
+   "offset": [
+    0.0,
+    1.55,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 76,
+   "end": 79,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Sour Front",
+   "bone": "Spine1_M",
+   "offset": [
+    0.8,
+    1.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 76,
+   "end": 79,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 85
+   }
+  },
+  {
+   "name": "Sour Back",
+   "bone": "Spine1_M",
+   "offset": [
+    -0.8,
+    1.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 76,
+   "end": 79,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sourspot",
+    "damage": 9,
+    "bkb": 6.0,
+    "kbs": 1.0,
+    "angle": 85
+   }
+  }
+ ],
+ "baseModel": "SK_Wra_Default.glb"
+}

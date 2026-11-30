@@ -1,0 +1,200 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Fair",
+ "animation": "AN_Ran_FAir",
+ "fps": 60.0,
+ "animFrames": 38,
+ "frames": 46,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 7,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 10,
+   "length": 36,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Fair Sour Tiny",
+   "bone": "Root",
+   "offset": [
+    0.1,
+    1.7,
+    -0.4
+   ],
+   "radius": 0.15,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Fair Sour",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.65,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Fair Sweet Knee Early",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.35
+   ],
+   "radius": 0.5,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fair Sweet",
+    "damage": 9,
+    "bkb": 4.0,
+    "kbs": 0.85,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Fair Sweet Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fair Sweet",
+    "damage": 9,
+    "bkb": 4.0,
+    "kbs": 0.85,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Fair Sour Top",
+   "bone": "Root",
+   "offset": [
+    0.1,
+    1.4,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Fair Sour",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.65,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Fair Sour Front",
+   "bone": "Root",
+   "offset": [
+    0.6,
+    1.08,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 7,
+   "end": 7,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Fair Sour",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.65,
+    "angle": 60
+   }
+  },
+  {
+   "name": "Fair Spike",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.6
+   ],
+   "radius": 0.25,
+   "start": 8,
+   "end": 9,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Fair Spike",
+    "damage": 10,
+    "bkb": 4.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Fair Sweet Knee Late",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    -0.3,
+    0.35
+   ],
+   "radius": 0.5,
+   "start": 8,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fair Sweet",
+    "damage": 9,
+    "bkb": 4.0,
+    "kbs": 0.85,
+    "angle": 30
+   }
+  },
+  {
+   "name": "Fair Sweet Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 9,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fair Sweet",
+    "damage": 9,
+    "bkb": 4.0,
+    "kbs": 0.85,
+    "angle": 30
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

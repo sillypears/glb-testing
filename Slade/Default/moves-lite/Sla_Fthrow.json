@@ -1,0 +1,53 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Fthrow",
+ "animation": "AN_Sla_FThrow",
+ "fps": 60.0,
+ "animFrames": 60,
+ "frames": 60,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 18,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 18,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 19,
+   "length": 41,
+   "iasa": 28
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tail",
+   "bone": "Tail4_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 18,
+   "end": 18,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Fthrow",
+    "damage": 4,
+    "bkb": 6.0,
+    "kbs": 0.4,
+    "angle": 50
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

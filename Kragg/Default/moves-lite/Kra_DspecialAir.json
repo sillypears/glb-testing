@@ -1,0 +1,53 @@
+{
+ "character": "Kragg",
+ "skin": "Default",
+ "move": "Kra_DspecialAir",
+ "animation": "AN_Kra_DSpecial",
+ "fps": 60.0,
+ "animFrames": 51,
+ "frames": 57,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 19,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 19,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 22,
+   "length": 35,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Horn",
+   "bone": "Horn2_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 19,
+   "end": 21,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Spike",
+    "damage": 14,
+    "bkb": 5.0,
+    "kbs": 0.5,
+    "angle": 290
+   }
+  }
+ ],
+ "baseModel": "SK_Kra_Default.glb"
+}

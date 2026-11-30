@@ -1,0 +1,61 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_LedgeSpecial",
+ "animation": "AN_Fle_LedgeSpecial",
+ "fps": 60.0,
+ "animFrames": 89,
+ "frames": 89,
+ "windows": [
+  {
+   "name": "Pre-Aim Startup",
+   "start": 0,
+   "length": 30,
+   "iasa": -1
+  },
+  {
+   "name": "Aim Back",
+   "start": 40,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Aim Up",
+   "start": 43,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Aim Forward",
+   "start": 46,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active Back",
+   "start": 49,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active Up",
+   "start": 51,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Active Forward",
+   "start": 53,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 55,
+   "length": 34,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Fle_Default.glb"
+}

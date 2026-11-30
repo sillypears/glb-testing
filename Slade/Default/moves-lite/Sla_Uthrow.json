@@ -1,0 +1,53 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Uthrow",
+ "animation": "AN_Sla_UThrow",
+ "fps": 60.0,
+ "animFrames": 74,
+ "frames": 74,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 17,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 17,
+   "length": 1,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 56,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Kick",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.25
+   ],
+   "radius": 0.65,
+   "start": 17,
+   "end": 17,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 4,
+    "bkb": 5.85,
+    "kbs": 0.75,
+    "angle": 78
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

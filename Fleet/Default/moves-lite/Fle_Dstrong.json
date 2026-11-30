@@ -1,0 +1,107 @@
+{
+ "character": "Fleet",
+ "skin": "Default",
+ "move": "Fle_Dstrong",
+ "animation": "AN_Fle_DStrong",
+ "fps": 60.0,
+ "animFrames": 119,
+ "frames": 120,
+ "windows": [
+  {
+   "name": "Pre-Charge",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Charge",
+   "start": 6,
+   "length": 60,
+   "iasa": -1
+  },
+  {
+   "name": "Post-Charge",
+   "start": 66,
+   "length": 10,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 76,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 92,
+   "length": 28,
+   "iasa": 18
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Early Front",
+   "bone": "Root",
+   "offset": [
+    1.2,
+    0.6,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 76,
+   "end": 78,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 12,
+    "bkb": 7.5,
+    "kbs": 1.15,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Early Back",
+   "bone": "Root",
+   "offset": [
+    0.45,
+    0.6,
+    0.0
+   ],
+   "radius": 0.75,
+   "start": 76,
+   "end": 78,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 12,
+    "bkb": 7.5,
+    "kbs": 1.15,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Late",
+   "bone": "Root",
+   "offset": [
+    1.0,
+    0.6,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 79,
+   "end": 91,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 8,
+    "bkb": 7.0,
+    "kbs": 0.7,
+    "angle": 65
+   }
+  }
+ ],
+ "baseModel": "SK_Fle_Default.glb"
+}

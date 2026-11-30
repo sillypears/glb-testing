@@ -1,0 +1,25 @@
+{
+ "character": "Absa",
+ "skin": "Default",
+ "move": "Abs_Nspecial",
+ "animation": "AN_Abs_NSpecial",
+ "fps": 60.0,
+ "animFrames": 45,
+ "frames": 45,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 15,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 30,
+   "iasa": 5
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Abs_Default.glb"
+}

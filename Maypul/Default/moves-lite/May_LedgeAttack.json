@@ -1,0 +1,170 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_LedgeAttack",
+ "animation": "AN_May_LedgeAttack",
+ "fps": 60.0,
+ "animFrames": 68,
+ "frames": 68,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 25,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 25,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 28,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 32,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 35,
+   "length": 33,
+   "iasa": 25
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Whip Far",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 25,
+   "end": 27,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 3,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 1 Mid",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    1.0,
+    0.4
+   ],
+   "radius": 0.6,
+   "start": 25,
+   "end": 27,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 3,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 1 Near",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    2.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 25,
+   "end": 27,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 3,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Whip Far",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.7000000000000001,
+   "start": 32,
+   "end": 34,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 3,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 2 Mid",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    1.25,
+    0.6
+   ],
+   "radius": 0.6,
+   "start": 32,
+   "end": 34,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 3,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Hit 2 Near",
+   "bone": "Grab_M",
+   "offset": [
+    0.0,
+    2.5,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 32,
+   "end": 34,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Lattack",
+    "damage": 3,
+    "bkb": 8.0,
+    "kbs": 0.3,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

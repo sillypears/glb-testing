@@ -1,0 +1,95 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Utilt",
+ "animation": "AN_Sla_UTilt",
+ "fps": 60.0,
+ "animFrames": 48,
+ "frames": 47,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 7,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 13,
+   "length": 34,
+   "iasa": 24
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Arm",
+   "bone": "Elbow_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.7,
+    "angle": 52
+   }
+  },
+  {
+   "name": "Tip",
+   "bone": "Weapon2_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 8,
+    "bkb": 7.85,
+    "kbs": 0.8,
+    "angle": 110
+   }
+  },
+  {
+   "name": "Base",
+   "bone": "Weapon1_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 6,
+   "end": 6,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 6,
+    "bkb": 6.0,
+    "kbs": 0.7,
+    "angle": 52
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

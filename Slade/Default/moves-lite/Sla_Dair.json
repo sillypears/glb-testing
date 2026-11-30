@@ -1,0 +1,281 @@
+{
+ "character": "Slade",
+ "skin": "Default",
+ "move": "Sla_Dair",
+ "animation": "AN_Sla_DAir",
+ "fps": 60.0,
+ "animFrames": 201,
+ "frames": 180,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 12,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 12,
+   "length": 52,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 64,
+   "length": 41,
+   "iasa": 15
+  },
+  {
+   "name": "Active Dive",
+   "start": 12,
+   "length": 52,
+   "iasa": -1
+  },
+  {
+   "name": "Active Landing",
+   "start": 120,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Landing Recovery",
+   "start": 123,
+   "length": 57,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Tip Early",
+   "bone": "Root",
+   "offset": [
+    0.08,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.5,
+    "kbs": 1.1,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Base Early",
+   "bone": "Root",
+   "offset": [
+    0.08,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early",
+    "damage": 13,
+    "bkb": 6.5,
+    "kbs": 1.1,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Spike Early",
+   "bone": "Root",
+   "offset": [
+    0.08,
+    0.8,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 12,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Early Spike",
+    "damage": 12,
+    "bkb": 5.5,
+    "kbs": 0.55,
+    "angle": 280
+   }
+  },
+  {
+   "name": "Tip Late",
+   "bone": "Root",
+   "offset": [
+    0.08,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.92,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Base Late",
+   "bone": "Root",
+   "offset": [
+    0.08,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late",
+    "damage": 8,
+    "bkb": 6.0,
+    "kbs": 0.92,
+    "angle": 65
+   }
+  },
+  {
+   "name": "Spike Late",
+   "bone": "Root",
+   "offset": [
+    0.08,
+    0.8,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 15,
+   "end": 15,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Late Spike",
+    "damage": 7,
+    "bkb": 5.0,
+    "kbs": 0.5,
+    "angle": 280
+   }
+  },
+  {
+   "name": "Tip Dive",
+   "bone": "Root",
+   "offset": [
+    0.08,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 12,
+   "end": 12,
+   "window": "Active Dive",
+   "clamp": false,
+   "hit": {
+    "name": "Dive",
+    "damage": 9,
+    "bkb": 5.0,
+    "kbs": 0.45,
+    "angle": 280
+   }
+  },
+  {
+   "name": "Base Dive",
+   "bone": "Root",
+   "offset": [
+    0.08,
+    0.35,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 12,
+   "end": 12,
+   "window": "Active Dive",
+   "clamp": false,
+   "hit": {
+    "name": "Dive",
+    "damage": 9,
+    "bkb": 5.0,
+    "kbs": 0.45,
+    "angle": 280
+   }
+  },
+  {
+   "name": "Top Dive",
+   "bone": "Root",
+   "offset": [
+    0.08,
+    0.8,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 12,
+   "end": 12,
+   "window": "Active Dive",
+   "clamp": false,
+   "hit": {
+    "name": "Dive",
+    "damage": 9,
+    "bkb": 5.0,
+    "kbs": 0.45,
+    "angle": 280
+   }
+  },
+  {
+   "name": "Landing Sweet",
+   "bone": "Root",
+   "offset": [
+    -0.3,
+    0.35,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 120,
+   "end": 120,
+   "window": "Active Landing",
+   "clamp": false,
+   "hit": {
+    "name": "Landing Sweet",
+    "damage": 7,
+    "bkb": 6.5,
+    "kbs": 0.92,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Landing Sour",
+   "bone": "Root",
+   "offset": [
+    -2.15,
+    0.2,
+    0.0
+   ],
+   "radius": 0.25,
+   "start": 120,
+   "end": 120,
+   "window": "Active Landing",
+   "clamp": false,
+   "hit": {
+    "name": "Landing Sour",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.7,
+    "angle": 70
+   }
+  }
+ ],
+ "baseModel": "SK_Sla_Default.glb"
+}

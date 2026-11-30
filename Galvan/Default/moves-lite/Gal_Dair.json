@@ -1,0 +1,116 @@
+{
+ "character": "Galvan",
+ "skin": "Default",
+ "move": "Gal_Dair",
+ "animation": "AN_Gal_DAir",
+ "fps": 60.0,
+ "animFrames": 61,
+ "frames": 61,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 9,
+   "length": 16,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 25,
+   "length": 36,
+   "iasa": 26
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Ankle Early",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 9,
+    "bkb": 4.0,
+    "kbs": 0.5,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Hip Early",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 9,
+   "end": 11,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Early",
+    "damage": 9,
+    "bkb": 4.0,
+    "kbs": 0.5,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Ankle Late",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 6,
+    "bkb": 3.5,
+    "kbs": 0.4,
+    "angle": 285
+   }
+  },
+  {
+   "name": "Hip Late",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 12,
+   "end": 12,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Late",
+    "damage": 6,
+    "bkb": 3.5,
+    "kbs": 0.4,
+    "angle": 285
+   }
+  }
+ ],
+ "baseModel": "SK_Gal_Default.glb"
+}

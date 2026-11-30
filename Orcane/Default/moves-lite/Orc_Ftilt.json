@@ -1,0 +1,95 @@
+{
+ "character": "Orcane",
+ "skin": "Default",
+ "move": "Orc_Ftilt",
+ "animation": "AN_Orc_Ftilt",
+ "fps": 60.0,
+ "animFrames": 34,
+ "frames": 40,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 9,
+   "iasa": -1
+  },
+  {
+   "name": "Active ",
+   "start": 7,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 10,
+   "length": 30,
+   "iasa": 22
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Back",
+   "bone": "Head_M",
+   "offset": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 7,
+   "end": 9,
+   "window": "Active ",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 8,
+    "bkb": 4.5,
+    "kbs": 0.86,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Front",
+   "bone": "Head_M",
+   "offset": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 7,
+   "end": 9,
+   "window": "Active ",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 0.96,
+    "angle": 45
+   }
+  },
+  {
+   "name": "Mid",
+   "bone": "Head_M",
+   "offset": [
+    -0.2,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 7,
+   "end": 9,
+   "window": "Active ",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 10,
+    "bkb": 4.5,
+    "kbs": 0.96,
+    "angle": 45
+   }
+  }
+ ],
+ "baseModel": "SK_Orc_Default.glb"
+}

@@ -1,0 +1,31 @@
+{
+ "character": "Etalus",
+ "skin": "Default",
+ "move": "Eta_Fair",
+ "animation": "AN_Eta_FAir",
+ "fps": 60.0,
+ "animFrames": 92,
+ "frames": 42,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Blocking",
+   "start": 7,
+   "length": 28,
+   "iasa": -1
+  },
+  {
+   "name": "Block Recovery",
+   "start": 32,
+   "length": 10,
+   "iasa": 5
+  }
+ ],
+ "hitboxes": [],
+ "baseModel": "SK_Eta_Default.glb"
+}

@@ -1,0 +1,599 @@
+{
+ "character": "Maypul",
+ "skin": "Default",
+ "move": "May_Uair",
+ "animation": "AN_May_UAir",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 46,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 8,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 8,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1",
+   "start": 10,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 12,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 2",
+   "start": 14,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 18,
+   "length": 3,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 21,
+   "length": 25,
+   "iasa": 17
+  },
+  {
+   "name": "Active 1 (Tether)",
+   "start": 8,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Between 1 (Tether)",
+   "start": 10,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2 (Tether)",
+   "start": 12,
+   "length": 2,
+   "iasa": -1
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Multihit Top L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 3.3,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Multihit Top R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 3.3,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Multihit Tip L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.45
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 3.3,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Multihit Tip R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.45
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 3.3,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Multihit Body",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 3.3,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Multihit Top L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 3.3,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Multihit Top R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 3.3,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Multihit Tip L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.45
+   ],
+   "radius": 0.4,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 3.3,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Multihit Tip R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.45
+   ],
+   "radius": 0.4,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 3.3,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Multihit Body",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit",
+    "damage": 2,
+    "bkb": 3.3,
+    "kbs": 0.0,
+    "angle": 130
+   }
+  },
+  {
+   "name": "Final Top L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 18,
+   "end": 20,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Final",
+    "damage": 5,
+    "bkb": 5.5,
+    "kbs": 0.9,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Final Top R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 18,
+   "end": 20,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Final",
+    "damage": 5,
+    "bkb": 5.5,
+    "kbs": 0.9,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Final Tip L",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.45
+   ],
+   "radius": 0.4,
+   "start": 18,
+   "end": 20,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Final",
+    "damage": 5,
+    "bkb": 5.5,
+    "kbs": 0.9,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Final Tip R",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.45
+   ],
+   "radius": 0.4,
+   "start": 18,
+   "end": 20,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Final",
+    "damage": 5,
+    "bkb": 5.5,
+    "kbs": 0.9,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Final Body",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.6,
+   "start": 18,
+   "end": 20,
+   "window": "Active 3",
+   "clamp": true,
+   "hit": {
+    "name": "Final",
+    "damage": 5,
+    "bkb": 5.5,
+    "kbs": 0.9,
+    "angle": 90
+   }
+  },
+  {
+   "name": "Multihit Top L (Tether)",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1 (Tether)",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Tether",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  },
+  {
+   "name": "Multihit Top R (Tether)",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1 (Tether)",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Tether",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  },
+  {
+   "name": "Multihit Tip L (Tether)",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.45
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1 (Tether)",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Tether",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  },
+  {
+   "name": "Multihit Tip R (Tether)",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.45
+   ],
+   "radius": 0.4,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1 (Tether)",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Tether",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  },
+  {
+   "name": "Multihit Body (Tether)",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 8,
+   "end": 9,
+   "window": "Active 1 (Tether)",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Tether",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  },
+  {
+   "name": "Multihit Top L (Tether)",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2 (Tether)",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Tether",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  },
+  {
+   "name": "Multihit Top R (Tether)",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2 (Tether)",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Tether",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  },
+  {
+   "name": "Multihit Tip L (Tether)",
+   "bone": "Wrist_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.45
+   ],
+   "radius": 0.4,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2 (Tether)",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Tether",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  },
+  {
+   "name": "Multihit Tip R (Tether)",
+   "bone": "Wrist_R",
+   "offset": [
+    0.0,
+    0.0,
+    -0.45
+   ],
+   "radius": 0.4,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2 (Tether)",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Tether",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  },
+  {
+   "name": "Multihit Body (Tether)",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.8,
+   "start": 12,
+   "end": 13,
+   "window": "Active 2 (Tether)",
+   "clamp": true,
+   "hit": {
+    "name": "Multihit Tether",
+    "damage": 2,
+    "bkb": 5.0,
+    "kbs": 0.0,
+    "angle": 160
+   }
+  }
+ ],
+ "baseModel": "SK_May_Default.glb"
+}

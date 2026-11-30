@@ -1,0 +1,194 @@
+{
+ "character": "Clairen",
+ "skin": "Default",
+ "move": "Cla_Dspecial",
+ "animation": "AN_Cla_DSpecial",
+ "fps": 60.0,
+ "animFrames": 100,
+ "frames": 100,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 6,
+   "length": 17,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 23,
+   "length": 47,
+   "iasa": 31
+  },
+  {
+   "name": "Attack Startup",
+   "start": 72,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 76,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 80,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 3",
+   "start": 84,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Attack Recovery",
+   "start": 88,
+   "length": 12,
+   "iasa": 6
+  },
+  {
+   "name": "Cooldown",
+   "start": 23,
+   "length": 20,
+   "iasa": 8
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Projectile Killer 1",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 3.0,
+   "start": 76,
+   "end": 79,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Projectile Killer KB",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 362
+   }
+  },
+  {
+   "name": "Multihit 1",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 2.95,
+   "start": 76,
+   "end": 79,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Multihits",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 362
+   }
+  },
+  {
+   "name": "Projectile Killer 2",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 3.9,
+   "start": 80,
+   "end": 83,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Projectile Killer KB",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 362
+   }
+  },
+  {
+   "name": "Multihit 5",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 3.85,
+   "start": 80,
+   "end": 83,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Multihits",
+    "damage": 3,
+    "bkb": 4.0,
+    "kbs": 0.0,
+    "angle": 362
+   }
+  },
+  {
+   "name": "Projectile Killer 3",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 5.15,
+   "start": 84,
+   "end": 87,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Projectile Killer KB",
+    "damage": 0,
+    "bkb": 0.0,
+    "kbs": 0.0,
+    "angle": 362
+   }
+  },
+  {
+   "name": "Final",
+   "bone": "Root",
+   "offset": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "radius": 5.1000000000000005,
+   "start": 84,
+   "end": 87,
+   "window": "Active 3",
+   "clamp": false,
+   "hit": {
+    "name": "Final Hit",
+    "damage": 3,
+    "bkb": 6.0,
+    "kbs": 0.3,
+    "angle": 362
+   }
+  }
+ ],
+ "baseModel": "SK_Cla_Default.glb"
+}

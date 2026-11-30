@@ -1,0 +1,170 @@
+{
+ "character": "Ranno",
+ "skin": "Default",
+ "move": "Ran_Uair",
+ "animation": "AN_Ran_UAir",
+ "fps": 60.0,
+ "animFrames": 43,
+ "frames": 44,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 1",
+   "start": 4,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Between Hits",
+   "start": 8,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Active 2",
+   "start": 12,
+   "length": 6,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 26,
+   "iasa": 16
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Hit 1 Ankle",
+   "bone": "Ankle_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 4,
+   "end": 7,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1 High",
+    "damage": 3,
+    "bkb": 4.5,
+    "kbs": 0.0,
+    "angle": 82
+   }
+  },
+  {
+   "name": "Hit 1 Knee",
+   "bone": "Knee_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 4,
+   "end": 7,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1 Mid",
+    "damage": 3,
+    "bkb": 5.5,
+    "kbs": 0.0,
+    "angle": 82
+   }
+  },
+  {
+   "name": "Hit 1 Hip",
+   "bone": "Hip_R",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 4,
+   "end": 7,
+   "window": "Active 1",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 1 Low",
+    "damage": 3,
+    "bkb": 6.5,
+    "kbs": 0.0,
+    "angle": 82
+   }
+  },
+  {
+   "name": "Hit 2 Hip",
+   "bone": "Hip_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.45,
+   "start": 12,
+   "end": 17,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 2 Sour",
+    "damage": 4,
+    "bkb": 5.0,
+    "kbs": 0.75,
+    "angle": 70
+   }
+  },
+  {
+   "name": "Hit 2 Ankle",
+   "bone": "Ankle_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.55,
+   "start": 12,
+   "end": 17,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 2 Sweet",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.9,
+    "angle": 80
+   }
+  },
+  {
+   "name": "Hit 2 Knee",
+   "bone": "Knee_L",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.5,
+   "start": 12,
+   "end": 17,
+   "window": "Active 2",
+   "clamp": false,
+   "hit": {
+    "name": "Hit 2 Sweet",
+    "damage": 5,
+    "bkb": 5.0,
+    "kbs": 0.9,
+    "angle": 80
+   }
+  }
+ ],
+ "baseModel": "SK_Ran_Default.glb"
+}

@@ -1,0 +1,53 @@
+{
+ "character": "Loxodont",
+ "skin": "Default",
+ "move": "Lox_Uthrow",
+ "animation": "AN_Lox_UThrow",
+ "fps": 60.0,
+ "animFrames": 57,
+ "frames": 57,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 13,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 13,
+   "length": 2,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 15,
+   "length": 42,
+   "iasa": 30
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Uthrow",
+   "bone": "Root",
+   "offset": [
+    0.8,
+    1.7,
+    0.0
+   ],
+   "radius": 0.9,
+   "start": 13,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Uthrow",
+    "damage": 5,
+    "bkb": 10.0,
+    "kbs": 0.4,
+    "angle": 100
+   }
+  }
+ ],
+ "baseModel": "SK_Lox_Default.glb"
+}

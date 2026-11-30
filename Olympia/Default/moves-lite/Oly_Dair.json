@@ -1,0 +1,95 @@
+{
+ "character": "Olympia",
+ "skin": "Default",
+ "move": "Oly_Dair",
+ "animation": "AN_Oly_DAir",
+ "fps": 60.0,
+ "animFrames": 48,
+ "frames": 48,
+ "windows": [
+  {
+   "name": "Startup",
+   "start": 0,
+   "length": 14,
+   "iasa": -1
+  },
+  {
+   "name": "Active",
+   "start": 14,
+   "length": 4,
+   "iasa": -1
+  },
+  {
+   "name": "Recovery",
+   "start": 18,
+   "length": 30,
+   "iasa": 21
+  }
+ ],
+ "hitboxes": [
+  {
+   "name": "Wrist Sweet",
+   "bone": "Wrist_L",
+   "offset": [
+    0.15,
+    0.0,
+    0.05
+   ],
+   "radius": 0.3,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sweet",
+    "damage": 12,
+    "bkb": 6.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Wrist Sour",
+   "bone": "Wrist_L",
+   "offset": [
+    0.15,
+    0.0,
+    -0.15
+   ],
+   "radius": 0.55,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": true,
+   "hit": {
+    "name": "Sour",
+    "damage": 10,
+    "bkb": 4.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  },
+  {
+   "name": "Chest",
+   "bone": "Chest_M",
+   "offset": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "radius": 0.4,
+   "start": 14,
+   "end": 14,
+   "window": "Active",
+   "clamp": false,
+   "hit": {
+    "name": "Sour",
+    "damage": 10,
+    "bkb": 4.0,
+    "kbs": 0.6,
+    "angle": 270
+   }
+  }
+ ],
+ "baseModel": "SK_Oly_Default.glb"
+}
